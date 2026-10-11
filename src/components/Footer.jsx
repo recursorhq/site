@@ -20,7 +20,10 @@ const footerServices = [
 
 export default function Footer({ onOpenQuote }) {
   const scrollToTop = () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    window.scrollTo({
+      top: 0,
+      behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth',
+    });
   };
 
   return (
@@ -144,16 +147,28 @@ export default function Footer({ onOpenQuote }) {
         </div>
 
         {/* Bottom copyright row */}
-        <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
-          <p>© {new Date().getFullYear()} Bytesoft. All rights reserved.</p>
-          <button
-            type="button"
-            onClick={scrollToTop}
-            className="inline-flex items-center gap-1.5 py-1 px-3 rounded-full hover:bg-slate-100 hover:text-slate-900 transition-colors"
-          >
-            <span>Back to top</span>
-            <ChevronUp size={14} />
-          </button>
+        <div className="mt-6 flex flex-col items-center justify-between gap-5 rounded-2xl border border-slate-200/70 bg-slate-50/80 px-5 py-4 sm:flex-row sm:gap-4 sm:px-6">
+          <p className="text-center text-xs leading-relaxed text-slate-500 sm:text-left">
+            <span className="block font-semibold text-slate-700 sm:inline">© {new Date().getFullYear()} Bytesoft.</span>
+            <span className="sm:ml-1.5">All rights reserved.</span>
+          </p>
+          <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-3">
+            <button
+              type="button"
+              onClick={scrollToTop}
+              className="group inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-slate-200 bg-white px-4 text-xs font-medium text-slate-600 transition-colors hover:border-slate-300 hover:bg-slate-100 hover:text-slate-900 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
+            >
+              <span>Back to top</span>
+              <ChevronUp size={15} aria-hidden="true" className="motion-safe:transition-transform motion-safe:group-hover:-translate-y-0.5" />
+            </button>
+            <a
+              href="mailto:bytesofthq@gmail.com"
+              className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-primary bg-primary px-4 text-xs font-semibold text-white transition-colors hover:border-blue-800 hover:bg-blue-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
+            >
+              <Mail size={14} aria-hidden="true" />
+              <span>Email Us</span>
+            </a>
+          </div>
         </div>
       </div>
     </footer>
