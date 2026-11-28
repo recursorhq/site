@@ -149,7 +149,7 @@ export default function Services() {
       answer: "Absolutely. From day one, you own 100% of the intellectual property, source code, designs, and architectural assets. There are zero licensing lock-ins, proprietary framework traps, or hidden transfer fees."
     },
     {
-      question: "How does Bytesoft approach data privacy and security with AI workflows?",
+      question: "How does Recursor approach data privacy and security with AI workflows?",
       answer: "We engineer private, enterprise-grade AI architectures. Your proprietary business data and customer records are never used to train public foundation models. We implement role-based access control (RBAC), private vector databases, and SOC2/HIPAA-aligned data encryption in transit and at rest."
     },
     {
@@ -187,7 +187,7 @@ export default function Services() {
           </h1>
 
           <p className="text-slate-600 text-sm sm:text-base max-w-2xl mx-auto mt-4 leading-relaxed">
-            From production-grade web and mobile applications to autonomous AI agent workflows, Bytesoft engineers robust digital systems with zero technical debt and 100% intellectual property ownership.
+            From production-grade web and mobile applications to autonomous AI agent workflows, Recursor engineers robust digital systems with zero technical debt and 100% intellectual property ownership.
           </p>
 
           <div ref={statsRef} className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-3xl mx-auto mt-10 pt-8 border-t border-slate-100">

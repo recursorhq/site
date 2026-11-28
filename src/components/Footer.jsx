@@ -33,8 +33,8 @@ export default function Footer({ onOpenQuote }) {
           
           {/* Brand Info */}
           <div className="col-span-2 lg:col-span-4 lg:pr-8">
-            <Link to="/" className="inline-flex rounded-lg" aria-label="Bytesoft home">
-              <img src="/bs-logo.jpg" alt="Bytesoft" className="h-11 w-auto object-contain" />
+            <Link to="/" className="inline-flex rounded-lg" aria-label="Recursor home">
+              <img src="/recursor-logo-full.png" alt="Recursor" className="h-9 sm:h-10 w-auto object-contain" />
             </Link>
             <p className="text-sm leading-relaxed text-slate-500 max-w-sm mt-4">
               Web development, strategic SEO, AI engineering, and digital marketing to help your business scale online.
@@ -47,7 +47,7 @@ export default function Footer({ onOpenQuote }) {
             {/* Social Icons */}
             <div className="flex items-center gap-2.5 mt-5">
               <a
-                href="https://www.linkedin.com/company/bytesofthq"
+                href="https://www.linkedin.com/company/recursorhq"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-9 h-9 rounded-full bg-slate-50 border border-slate-200/80 text-slate-600 flex items-center justify-center hover:text-primary hover:border-blue-200 hover:bg-blue-50 transition-colors"
@@ -58,7 +58,7 @@ export default function Footer({ onOpenQuote }) {
                 </svg>
               </a>
               <a
-                href="https://www.instagram.com/bytesofthq"
+                href="https://www.instagram.com/recursorhq"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-9 h-9 rounded-full bg-slate-50 border border-slate-200/80 text-slate-600 flex items-center justify-center hover:text-primary hover:border-blue-200 hover:bg-blue-50 transition-colors"
@@ -69,7 +69,7 @@ export default function Footer({ onOpenQuote }) {
                 </svg>
               </a>
               <a
-                href="https://www.facebook.com/bytesofthq"
+                href="https://www.facebook.com/recursorhq"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-9 h-9 rounded-full bg-slate-50 border border-slate-200/80 text-slate-600 flex items-center justify-center hover:text-primary hover:border-blue-200 hover:bg-blue-50 transition-colors"
@@ -116,11 +116,11 @@ export default function Footer({ onOpenQuote }) {
               <h2 className="text-sm font-semibold text-slate-900 mb-4">Get in touch</h2>
               <div className="space-y-3 text-sm">
                 <a
-                  href="mailto:bytesofthq@gmail.com"
+                  href="mailto:recursorhq@gmail.com"
                   className="flex items-center gap-2.5 text-slate-600 hover:text-primary transition-colors"
                 >
                   <Mail size={15} className="text-primary shrink-0" />
-                  <span className="break-all font-medium">bytesofthq@gmail.com</span>
+                  <span className="break-all font-medium">recursorhq@gmail.com</span>
                 </a>
                 <a
                   href="tel:+919214749997"
@@ -149,7 +149,7 @@ export default function Footer({ onOpenQuote }) {
         {/* Bottom copyright row */}
         <div className="mt-6 flex flex-col items-center justify-between gap-5 rounded-2xl border border-slate-200/70 bg-slate-50/80 px-5 py-4 sm:flex-row sm:gap-4 sm:px-6">
           <p className="text-center text-xs leading-relaxed text-slate-500 sm:text-left">
-            <span className="block font-semibold text-slate-700 sm:inline">© {new Date().getFullYear()} Bytesoft.</span>
+            <span className="block font-semibold text-slate-700 sm:inline">© {new Date().getFullYear()} Recursor Technologies.</span>
             <span className="sm:ml-1.5">All rights reserved.</span>
           </p>
           <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-3">
@@ -162,7 +162,7 @@ export default function Footer({ onOpenQuote }) {
               <ChevronUp size={15} aria-hidden="true" className="motion-safe:transition-transform motion-safe:group-hover:-translate-y-0.5" />
             </button>
             <a
-              href="mailto:bytesofthq@gmail.com"
+              href="mailto:recursorhq@gmail.com"
               className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-primary bg-primary px-4 text-xs font-semibold text-white transition-colors hover:border-blue-800 hover:bg-blue-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
             >
               <Mail size={14} aria-hidden="true" />

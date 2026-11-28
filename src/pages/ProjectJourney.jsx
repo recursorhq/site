@@ -251,7 +251,7 @@ function StageVisual({ type }) {
             </div>
             <div className="p-2.5 bg-slate-950 rounded-xl border border-slate-800 flex items-center justify-between">
               <span className="text-slate-400">Private Staging URL:</span>
-              <span className="font-bold text-emerald-400">staging.bytesoft.app</span>
+              <span className="font-bold text-emerald-400">staging.recursor.app</span>
             </div>
             <div className="p-2.5 bg-slate-950 rounded-xl border border-slate-800 flex items-center justify-between">
               <span className="text-slate-400">CI/CD Pipeline:</span>
@@ -302,7 +302,7 @@ function StageVisual({ type }) {
             </div>
             <div className="text-slate-400 flex items-center gap-2 pt-1">
               <span className="text-primary font-bold">$</span>
-              <span>docker build -t bytesoft/core:v1.2.0 --no-cache</span>
+              <span>docker build -t recursor/core:v1.2.0 --no-cache</span>
             </div>
             <div className="text-emerald-400 pl-4">
               ✓ Multi-stage container built (312MB) — 0 security CVEs
@@ -471,7 +471,7 @@ export default function ProjectJourney() {
           </div>
 
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-[1.15] max-w-4xl mx-auto">
-            How Bytesoft Builds, Tests &{' '}
+            How Recursor Builds, Tests &{' '}
             <span className="text-primary underline decoration-blue-200 decoration-wavy underline-offset-8">
               Deploys Your Software.
             </span>

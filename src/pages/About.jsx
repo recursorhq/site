@@ -28,7 +28,7 @@ export default function About() {
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 border border-blue-200/80 text-primary text-xs font-semibold uppercase tracking-wider mb-5">
             <Sparkles size={13} className="text-primary" />
-            About Bytesoft
+            About Recursor
           </div>
 
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-[1.15]">
@@ -71,7 +71,7 @@ export default function About() {
             <div className="relative w-full">
               <img
                 src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
-                alt="Bytesoft Team Collaboration"
+                alt="Recursor Team Collaboration"
                 className="rounded-2xl shadow-sm border border-slate-100 object-cover w-full h-72 sm:h-[360px] lg:h-[400px]"
               />
 
@@ -92,7 +92,7 @@ export default function About() {
                 <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-slate-900">Our Mission</h2>
               </div>
               <p className="text-sm sm:text-base text-slate-500 leading-relaxed mb-4 md:mb-6">
-                At Bytesoft, we believe that the internet is the most powerful tool for business growth in human history. Yet, too many companies are held back by slow, outdated, and uninspired digital infrastructure.
+                At Recursor Technologies, we believe that the internet is the most powerful tool for business growth in human history. Yet, too many companies are held back by slow, outdated, and uninspired digital infrastructure.
               </p>
               <p className="text-sm sm:text-base text-slate-500 leading-relaxed mb-6 md:mb-8">
                 Our mission is simple: <strong className="text-slate-900 font-semibold">We don't just build websites; we architect digital growth platforms.</strong> By combining cutting-edge software engineering with strategic digital insights, we build digital assets that help businesses grow and succeed online.

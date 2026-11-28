@@ -94,10 +94,10 @@ export default function Contact() {
                   For scopes, RFPs, and partnership requests. We review all inbound mail within 2 hours during business hours.
                 </p>
                 <a
-                  href="mailto:bytesofthq@gmail.com"
+                  href="mailto:recursorhq@gmail.com"
                   className="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:text-secondary transition-colors"
                 >
-                  <span>bytesofthq@gmail.com</span>
+                  <span>recursorhq@gmail.com</span>
                   <ArrowRight size={14} />
                 </a>
               </div>
@@ -207,7 +207,7 @@ export default function Contact() {
                   Have a specific question not covered here? Feel free to reach out directly or drop us a line below.
                 </p>
                 <a
-                  href="mailto:contact@bytesofthq.com"
+                  href="mailto:recursorhq@gmail.com"
                   className="inline-flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-xl bg-primary text-white text-xs font-semibold hover:bg-blue-900 transition-colors shadow-xs"
                 >
                   <Mail size={13} />

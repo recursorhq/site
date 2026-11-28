@@ -73,7 +73,7 @@ const testimonials = [
     projectId: "track-my-bus"
   },
   {
-    quote: "Bytesoft built us a clean, professional website that truly represents our brand. Our dealer inquiries have gone up noticeably since the launch. Great team to work with.",
+    quote: "Recursor built us a clean, professional website that truly represents our brand. Our dealer inquiries have gone up noticeably since the launch. Great team to work with.",
     name: "Team Bharat Almirah",
     role: "Management Team",
     org: "Bharat Almirah, India",
@@ -217,7 +217,7 @@ export default function Home() {
 
             {/* Supporting Copy */}
             <p className="text-base sm:text-lg text-slate-600 mb-8 leading-relaxed">
-              Bytesoft engineers high-velocity digital products, mission-critical software, and enterprise AI workflows that help modern organizations operate with agility, connect with customers, and drive measurable growth.
+              Recursor engineers high-velocity digital products, mission-critical software, and enterprise AI workflows that help modern organizations operate with agility, connect with customers, and drive measurable growth.
             </p>
 
             {/* Action Buttons */}
@@ -266,7 +266,7 @@ export default function Home() {
                 WebkitMaskImage: "radial-gradient(ellipse 78% 74% at 48% 52%, #000 62%, transparent 92%)",
                 maskImage: "radial-gradient(ellipse 78% 74% at 48% 52%, #000 62%, transparent 92%)"
               }}
-              aria-label="Bytesoft Delivery Framework: 01 Discover, 02 Design, 03 Build"
+              aria-label="Recursor Delivery Framework: 01 Discover, 02 Design, 03 Build"
             >
               {/* Background ambient glow */}
               <div className="absolute left-[18%] top-[18%] h-56 w-56 rounded-full bg-blue-100/40 blur-3xl" />
@@ -703,7 +703,7 @@ export default function Home() {
       </section>
 
       {/* =========================================================================
-          SECTION: WHY CLIENTS CHOOSE BYTESOFT (Stats & Advantages)
+          SECTION: WHY CLIENTS CHOOSE RECURSOR (Stats & Advantages)
           ========================================================================= */}
       <section className="py-16 md:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -712,7 +712,7 @@ export default function Home() {
               <Star size={13} className="text-secondary" />
               <span>Proven Track Record</span>
             </div>
-            <h2 className="text-3xl sm:text-4xl font-bold text-slate-900 mb-3">Why Teams Choose Bytesoft</h2>
+            <h2 className="text-3xl sm:text-4xl font-bold text-slate-900 mb-3">Why Teams Choose Recursor</h2>
             <p className="text-slate-500 max-w-2xl mx-auto text-sm sm:text-base">
               Reliable execution, thoughtful software architecture, and a clear commitment to your business outcomes.
             </p>
@@ -768,7 +768,7 @@ export default function Home() {
               <div>
                 <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 border border-blue-100 text-primary text-xs font-semibold mb-3">
                   <Sparkles size={12} className="text-secondary" />
-                  <span>How Bytesoft Builds</span>
+                  <span>How Recursor Builds</span>
                 </div>
 
                 <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-slate-900 mb-3 leading-tight">
@@ -795,7 +795,7 @@ export default function Home() {
                 </div>
               </div>
 
-              {/* Clean Bytesoft Architecture Stream Widget */}
+              {/* Clean Recursor Architecture Stream Widget */}
               <div className="bg-[#f8faff] border border-blue-100/90 p-4 sm:p-5 rounded-2xl space-y-2.5 shadow-xs relative overflow-hidden">
                 <div
                   className="absolute inset-0 bg-[radial-gradient(#cbd5e1_1px,transparent_1px)] [background-size:16px_16px] opacity-40 pointer-events-none"
@@ -988,7 +988,7 @@ export default function Home() {
             {/* Right Contact Tiles */}
             <div className="relative z-10 space-y-3">
               <a
-                href="mailto:bytesofthq@gmail.com"
+                href="mailto:recursorhq@gmail.com"
                 className="flex items-center gap-4 p-4 rounded-2xl bg-slate-50/80 hover:bg-blue-50/70 border border-slate-100 hover:border-blue-100 transition-all group"
               >
                 <div className="w-10 h-10 rounded-xl bg-white shadow-sm border border-slate-100 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-all shrink-0">
@@ -997,7 +997,7 @@ export default function Home() {
                 <div className="min-w-0">
                   <p className="text-[11px] font-semibold text-slate-400 uppercase tracking-wider">Email Us</p>
                   <p className="text-sm font-semibold text-slate-800 group-hover:text-primary transition-colors truncate">
-                    bytesofthq@gmail.com
+                    recursorhq@gmail.com
                   </p>
                 </div>
               </a>

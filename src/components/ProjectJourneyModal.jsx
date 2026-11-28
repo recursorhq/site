@@ -145,7 +145,7 @@ export default function ProjectJourneyModal({ isOpen, onClose, onOpenContact }) 
     if (stageIndex === 4) {
       setBuildLogs([]);
       const logs = [
-        "Initializing repository: github.com/bytesoft/" + projectSpec.category.toLowerCase() + "-core",
+        "Initializing repository: github.com/recursor/" + projectSpec.category.toLowerCase() + "-core",
         "Configuring security policies & CORS middleware...",
         "Connecting primary database (" + projectSpec.database + ")...",
         "Synthesizing API endpoints & GraphQL schema...",
@@ -240,7 +240,7 @@ export default function ProjectJourneyModal({ isOpen, onClose, onOpenContact }) 
             <div>
               <div className="flex items-center gap-2">
                 <span className="text-sm font-bold text-white tracking-wide">
-                  Bytesoft Interactive Project Journey
+                  Recursor Interactive Project Journey
                 </span>
                 <span className="hidden sm:inline-flex text-[10px] uppercase font-mono px-2 py-0.5 rounded bg-blue-500/20 text-blue-300 border border-blue-500/30">
                   Simulation Engine
@@ -327,7 +327,7 @@ export default function ProjectJourneyModal({ isOpen, onClose, onOpenContact }) 
                 Tell Us What You Want to Build
               </h2>
               <p className="text-slate-400 text-sm sm:text-base max-w-xl mx-auto">
-                Type any software or AI system concept below, or pick a preset domain to see how Bytesoft engineers the complete solution.
+                Type any software or AI system concept below, or pick a preset domain to see how Recursor engineers the complete solution.
               </p>
 
               {/* Command Input Bar */}
@@ -547,7 +547,7 @@ export default function ProjectJourneyModal({ isOpen, onClose, onOpenContact }) 
                     <span className="w-3 h-3 rounded-full bg-rose-500/80" />
                     <span className="w-3 h-3 rounded-full bg-amber-500/80" />
                     <span className="w-3 h-3 rounded-full bg-emerald-500/80" />
-                    <span className="ml-2 text-slate-400">bytesoft-build-pipeline: active</span>
+                    <span className="ml-2 text-slate-400">recursor-build-pipeline: active</span>
                   </div>
                   <span className="text-emerald-400">Compiling v1.0.0</span>
                 </div>
@@ -628,7 +628,7 @@ export default function ProjectJourneyModal({ isOpen, onClose, onOpenContact }) 
                 Humans Decide. Systems Execute.
               </h3>
               <p className="text-slate-400 text-xs sm:text-sm max-w-lg mx-auto">
-                Bytesoft engineers reliable software architectures with explicit approval gates, role permissions, and full audit logs.
+                Recursor engineers reliable software architectures with explicit approval gates, role permissions, and full audit logs.
               </p>
 
               <div className="bg-slate-950 p-5 rounded-2xl border border-slate-800 text-left space-y-3">
@@ -677,7 +677,7 @@ export default function ProjectJourneyModal({ isOpen, onClose, onOpenContact }) 
               </div>
 
               <p className="text-center text-[11px] text-slate-500">
-                * Illustrative QA test matrix representing standard Bytesoft verification pipelines.
+                * Illustrative QA test matrix representing standard Recursor verification pipelines.
               </p>
             </div>
           )}
@@ -748,7 +748,7 @@ export default function ProjectJourneyModal({ isOpen, onClose, onOpenContact }) 
               {/* Conversion CTA Box */}
               <div className="bg-gradient-to-r from-blue-950 via-slate-900 to-indigo-950 p-6 rounded-2xl border border-blue-500/40 text-center space-y-4 shadow-xl">
                 <div>
-                  <h4 className="text-lg sm:text-xl font-bold text-white">Your Idea. Engineered by Bytesoft.</h4>
+                  <h4 className="text-lg sm:text-xl font-bold text-white">Your Idea. Engineered by Recursor.</h4>
                   <p className="text-xs sm:text-sm text-slate-300 max-w-lg mx-auto mt-1">
                     Every great digital product starts as an idea. Let's discuss your real timeline, architecture, and transparent fixed-price milestones.
                   </p>

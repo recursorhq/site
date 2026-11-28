@@ -136,7 +136,7 @@ export default function ProjectJourneyStudio({ onStartProject }) {
     if (stageIndex === 4) {
       setBuildLogs([]);
       const logs = [
-        `Initializing repository: github.com/bytesoft/${selectedPreset.id}-system`,
+        `Initializing repository: github.com/recursor/${selectedPreset.id}-system`,
         "Configuring security policies & CORS middleware...",
         `Connecting primary database (${selectedPreset.database})...`,
         "Synthesizing API endpoints & GraphQL schema...",
@@ -236,7 +236,7 @@ export default function ProjectJourneyStudio({ onStartProject }) {
           <div>
             <div className="flex items-center gap-2">
               <span className="text-sm font-bold text-slate-900">
-                Bytesoft Project Lifecycle Studio
+                Recursor Project Lifecycle Studio
               </span>
               <span className="text-[10px] font-semibold uppercase px-2 py-0.5 rounded-full bg-blue-50 text-primary border border-blue-100">
                 Interactive Simulation
@@ -325,7 +325,7 @@ export default function ProjectJourneyStudio({ onStartProject }) {
               Tell Us What You Want to Build
             </h3>
             <p className="text-slate-500 text-sm sm:text-base max-w-lg mx-auto">
-              Type your project concept or select a pre-configured architecture below to watch Bytesoft transform it into a production system.
+              Type your project concept or select a pre-configured architecture below to watch Recursor transform it into a production system.
             </p>
 
             {/* Input Bar */}
@@ -543,7 +543,7 @@ export default function ProjectJourneyStudio({ onStartProject }) {
                   <span className="w-2.5 h-2.5 rounded-full bg-rose-500" />
                   <span className="w-2.5 h-2.5 rounded-full bg-amber-500" />
                   <span className="w-2.5 h-2.5 rounded-full bg-emerald-500" />
-                  <span className="ml-2 text-slate-300">bytesoft-build-engine</span>
+                  <span className="ml-2 text-slate-300">recursor-build-engine</span>
                 </div>
                 <span className="text-emerald-400 font-semibold">Compiling v1.0.0</span>
               </div>
@@ -624,7 +624,7 @@ export default function ProjectJourneyStudio({ onStartProject }) {
               Humans Decide. Systems Execute.
             </h3>
             <p className="text-slate-500 text-xs sm:text-sm max-w-lg mx-auto">
-              Bytesoft builds governed software systems with explicit approval gates, role-based access control, and full auditability.
+              Recursor builds governed software systems with explicit approval gates, role-based access control, and full auditability.
             </p>
 
             <div className="bg-white p-5 rounded-2xl border border-slate-200 text-left space-y-3 shadow-xs">
@@ -716,7 +716,7 @@ export default function ProjectJourneyStudio({ onStartProject }) {
                 <span>System Deployed & Operational</span>
               </div>
               <h3 className="text-2xl sm:text-3xl font-bold text-slate-900">
-                Your Idea. Engineered by Bytesoft.
+                Your Idea. Engineered by Recursor.
               </h3>
               <p className="text-slate-500 text-xs sm:text-sm">
                 Live simulation telemetry for: <span className="text-primary font-bold">{selectedPreset.title}</span>
@@ -742,7 +742,7 @@ export default function ProjectJourneyStudio({ onStartProject }) {
               <div>
                 <h4 className="text-xl sm:text-2xl font-bold">Ready to turn your idea into a real system?</h4>
                 <p className="text-xs sm:text-sm text-blue-100/90 max-w-lg mx-auto mt-1 leading-relaxed">
-                  Bytesoft builds digital products, software platforms, and intelligent business systems. Reach out today for a fixed-price proposal and direct consultation.
+                  Recursor Technologies builds digital products, software platforms, and intelligent business systems. Reach out today for a fixed-price proposal and direct consultation.
                 </p>
               </div>
 

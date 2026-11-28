@@ -61,11 +61,11 @@ export default function Layout() {
         : 'bg-[#f6f8fc]'
         }`}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 sm:h-22 lg:h-24 flex items-center justify-between gap-4">
-          <Link to="/" className="flex items-center shrink-0 group py-1" aria-label="Bytesoft home">
+          <Link to="/" className="flex items-center shrink-0 group py-1" aria-label="Recursor home">
             <img
-              src="/bs-logo.jpg"
-              alt="Bytesoft"
-              className="h-10 sm:h-12 lg:h-14 w-auto object-contain transition-transform group-hover:scale-105 duration-300"
+              src="/recursor-logo-full.png"
+              alt="Recursor"
+              className="h-8 sm:h-9 lg:h-10 w-auto object-contain transition-transform group-hover:scale-105 duration-300"
             />
           </Link>
 
@@ -120,7 +120,7 @@ export default function Layout() {
       <div className={`fixed bottom-5 right-5 flex flex-col items-end gap-3 z-40 transition-all duration-300 ${isMobileMenuOpen || isModalOpen ? 'opacity-0 pointer-events-none' : 'opacity-100'}`}>
         {/* Email Button */}
         <a
-          href="mailto:bytesofthq@gmail.com"
+          href="mailto:recursorhq@gmail.com"
           className="group bg-primary text-white p-3.5 rounded-full shadow-xl hover:bg-blue-800 transition-all duration-300 hover:scale-110 flex items-center justify-center relative"
           aria-label="Email Us"
         >
@@ -163,7 +163,7 @@ export default function Layout() {
         >
           {/* Header */}
           <div className="h-20 px-5 sm:px-6 flex items-center justify-between border-b border-slate-200/80 bg-white/70 backdrop-blur-sm shrink-0">
-            <img src="/bs-logo.jpg" alt="Bytesoft" className="h-10 sm:h-11 w-auto object-contain" />
+            <img src="/recursor-logo-full.png" alt="Recursor" className="h-8 sm:h-9 w-auto object-contain" />
             <button
               onClick={() => setIsMobileMenuOpen(false)}
               className="w-10 h-10 rounded-full bg-white border border-slate-200/80 shadow-sm flex items-center justify-center text-slate-600 hover:text-slate-900 hover:border-slate-300 transition-all active:scale-95"
@@ -225,7 +225,7 @@ export default function Layout() {
             {/* Quick Contact Buttons */}
             <div className="grid grid-cols-2 gap-2">
               <a
-                href="mailto:bytesofthq@gmail.com"
+                href="mailto:recursorhq@gmail.com"
                 className="flex items-center justify-center gap-2 py-2 px-3 rounded-xl bg-slate-50 border border-slate-100 text-xs font-medium text-slate-600 hover:text-primary hover:bg-blue-50/50 transition-colors"
               >
                 <Mail size={13} className="text-primary" />
@@ -241,7 +241,7 @@ export default function Layout() {
             </div>
 
             <p className="text-center text-[11px] text-slate-400 pt-1">
-              Lucknow, India · bytesofthq@gmail.com
+              Lucknow, India · recursorhq@gmail.com
             </p>
           </div>
         </div>
