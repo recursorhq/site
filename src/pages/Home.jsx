@@ -33,6 +33,7 @@ import {
 import { Link } from 'react-router-dom';
 import { useState, useEffect } from 'react';
 import { projectsData } from '../data/projects';
+import { useSeo, SITE_URL } from '../utils/seo';
 
 // Helper to safely extract tech tags from any techStack shape (object or array)
 const getTechTags = (techStack) => {
@@ -158,6 +159,19 @@ const blueprints = [
 ];
 
 export default function Home() {
+  useSeo({
+    title: 'Recursor | Software & Web Development in Lucknow',
+    description:
+      'Recursor Technologies is a software development company and IT consultancy in Lucknow, India building custom web apps, mobile platforms, and AI systems.',
+    path: '/',
+    jsonLd: {
+      '@context': 'https://schema.org',
+      '@type': 'WebSite',
+      name: 'Recursor Technologies',
+      url: `${SITE_URL}/`,
+    },
+  });
+
   const [activeTestimonial, setActiveTestimonial] = useState(0);
   const [isPaused, setIsPaused] = useState(false);
   const [activeServiceTab, setActiveServiceTab] = useState('digital');
@@ -217,7 +231,7 @@ export default function Home() {
 
             {/* Supporting Copy */}
             <p className="text-base sm:text-lg text-slate-600 mb-8 leading-relaxed">
-              Recursor engineers high-velocity digital products, mission-critical software, and enterprise AI workflows that help modern organizations operate with agility, connect with customers, and drive measurable growth.
+              Recursor Technologies is a software development company and IT consultancy in Lucknow, India. We engineer high-velocity web platforms, custom software development solutions, and enterprise AI workflows that help modern organizations operate with agility and drive measurable growth.
             </p>
 
             {/* Action Buttons */}

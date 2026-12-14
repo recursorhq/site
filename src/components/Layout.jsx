@@ -56,7 +56,13 @@ export default function Layout() {
 
   return (
     <div className="min-h-screen flex flex-col font-sans bg-[#f6f8fc] overflow-x-clip">
-      <nav className={`sticky top-0 w-full z-50 transition-all duration-300 ${isScrolled
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[200] focus:bg-primary focus:text-white focus:px-4 focus:py-2 focus:rounded-lg focus:shadow-lg focus:text-sm focus:font-semibold"
+      >
+        Skip to main content
+      </a>
+      <nav aria-label="Primary navigation" className={`sticky top-0 w-full z-50 transition-all duration-300 ${isScrolled
         ? 'bg-[#f6f8fc]/95 backdrop-blur-xl shadow-xs border-b border-slate-200/60'
         : 'bg-[#f6f8fc]'
         }`}>
@@ -109,7 +115,7 @@ export default function Layout() {
       </nav>
 
       {/* Main Content */}
-      <main key={location.pathname} className="flex-grow page-transition">
+      <main id="main-content" tabIndex={-1} key={location.pathname} className="flex-grow page-transition focus:outline-none">
         <Outlet />
       </main>
 

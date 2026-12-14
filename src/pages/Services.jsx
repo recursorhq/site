@@ -1,4 +1,6 @@
 import { useState, useEffect, useRef } from 'react';
+import { Link } from 'react-router-dom';
+import { useSeo, SITE_URL } from '../utils/seo';
 import {
   MonitorSmartphone,
   LineChart,
@@ -28,9 +30,26 @@ import {
   Activity,
   Network
 } from 'lucide-react';
-import { Link } from 'react-router-dom';
 
 export default function Services() {
+  useSeo({
+    title: 'Services | Web, Software & IT Consultancy Lucknow',
+    description:
+      'Custom software development, web development, mobile apps, AI workflows, and IT solutions in Lucknow, India by Recursor Technologies.',
+    path: '/services',
+    jsonLd: {
+      '@context': 'https://schema.org',
+      '@type': 'Service',
+      serviceType: 'Custom Software Development, Web Development & IT Consultancy',
+      provider: {
+        '@type': 'Organization',
+        name: 'Recursor Technologies',
+        url: `${SITE_URL}/`,
+      },
+      areaServed: ['Lucknow', 'Uttar Pradesh', 'India'],
+    },
+  });
+
   const [activeServiceTab, setActiveServiceTab] = useState('digital');
   const [counters, setCounters] = useState({
     projects: 0,
@@ -187,7 +206,7 @@ export default function Services() {
           </h1>
 
           <p className="text-slate-600 text-sm sm:text-base max-w-2xl mx-auto mt-4 leading-relaxed">
-            From production-grade web and mobile applications to autonomous AI agent workflows, Recursor engineers robust digital systems with zero technical debt and 100% intellectual property ownership.
+            As a web development company and IT consultancy in Lucknow, Recursor delivers custom software development, mobile applications, autonomous AI workflows, and end-to-end IT solutions in Lucknow and worldwide with 100% intellectual property ownership.
           </p>
 
           <div ref={statsRef} className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-3xl mx-auto mt-10 pt-8 border-t border-slate-100">
@@ -543,6 +562,12 @@ export default function Services() {
             <Link to="/our-work" className="bg-white border border-slate-200 text-slate-800 font-semibold px-7 py-3.5 rounded-full hover:border-primary hover:text-primary transition-colors text-sm sm:text-base">
               Explore Shipped Work
             </Link>
+          </div>
+          <div className="mt-6 flex flex-wrap justify-center gap-x-5 gap-y-2 text-xs font-medium text-slate-500">
+            <span>Featured Case Studies:</span>
+            <Link to="/our-work/campus-quest" className="text-primary hover:underline">Campus Quest (EdTech)</Link>
+            <Link to="/our-work/smart-hospital" className="text-primary hover:underline">Smart Hospital System</Link>
+            <Link to="/our-work/bharat-almirah" className="text-primary hover:underline">Bharat Almirah</Link>
           </div>
         </div>
       </section>

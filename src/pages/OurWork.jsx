@@ -2,8 +2,22 @@ import { useState, useEffect, useRef } from 'react';
 import { ArrowRight, ExternalLink, Star, Sparkles } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { projectsData } from '../data/projects';
+import { useSeo, SITE_URL } from '../utils/seo';
 
 export default function OurWork() {
+  useSeo({
+    title: 'Our Work | Software & Web Case Studies | Recursor',
+    description:
+      'Explore Recursor Technologies portfolio of custom software development, web platforms, healthcare apps, and AI systems built in Lucknow, India.',
+    path: '/our-work',
+    jsonLd: {
+      '@context': 'https://schema.org',
+      '@type': 'CollectionPage',
+      name: 'Recursor Technologies Portfolio & Case Studies',
+      url: `${SITE_URL}/our-work`,
+    },
+  });
+
   const [activeFilter, setActiveFilter] = useState('All');
   const [counters, setCounters] = useState({
     projects: 0,
@@ -160,7 +174,7 @@ export default function OurWork() {
                   {/* Title Preview */}
                   <div className="absolute bottom-4 left-4 right-4 flex justify-between items-end">
                     <div>
-                      <h3 className="text-xl font-bold text-white tracking-tight">{project.name}</h3>
+                      <h2 className="text-xl font-bold text-white tracking-tight">{project.name}</h2>
                     </div>
                   </div>
                 </div>

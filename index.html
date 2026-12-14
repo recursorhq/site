@@ -3,15 +3,66 @@
 
 <head>
   <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-THRMHW3T"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { dataLayer.push(arguments); }
-    gtag('js', new Date());
-  </script>
+  <script src="/gtm-init.js"></script>
   <meta charset="UTF-8" />
-  <link rel="icon" type="image/png" href="/recursor-logo.png" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Recursor | Recursor Technologies</title>
+  <title>Recursor | Software &amp; Web Development in Lucknow</title>
+  <meta name="description" content="Recursor Technologies is a software development company and IT consultancy in Lucknow, India building custom web apps, mobile platforms, and AI systems." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://recursor.in/" />
+  <link rel="icon" type="image/png" href="/recursor-logo.png" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Recursor Technologies" />
+  <meta property="og:locale" content="en_IN" />
+  <meta property="og:url" content="https://recursor.in/" />
+  <meta property="og:title" content="Recursor | Software &amp; Web Development in Lucknow" />
+  <meta property="og:description" content="Recursor Technologies is a software development company and IT consultancy in Lucknow, India building custom web apps, mobile platforms, and AI systems." />
+  <meta property="og:image" content="https://recursor.in/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Recursor Technologies — Software Development, Web Engineering &amp; AI Solutions in Lucknow" />
+
+  <!-- X (Twitter) Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Recursor | Software &amp; Web Development in Lucknow" />
+  <meta name="twitter:description" content="Recursor Technologies is a software development company and IT consultancy in Lucknow, India building custom web apps, mobile platforms, and AI systems." />
+  <meta name="twitter:image" content="https://recursor.in/og-image.png" />
+  <meta name="twitter:image:alt" content="Recursor Technologies — Software Development, Web Engineering &amp; AI Solutions in Lucknow" />
+
+  <!-- Structured Data (Organization & LocalBusiness) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": ["Organization", "ProfessionalService"],
+      "name": "Recursor Technologies",
+      "alternateName": "Recursor",
+      "url": "https://recursor.in/",
+      "logo": "https://recursor.in/recursor-logo-full.png",
+      "image": "https://recursor.in/og-image.png",
+      "description": "Software development company, web engineering studio, and IT consultancy in Lucknow, India delivering custom software development, mobile applications, and AI workflows.",
+      "email": "recursorhq@gmail.com",
+      "telephone": "+91-9214749997",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Lucknow",
+        "addressRegion": "Uttar Pradesh",
+        "addressCountry": "IN"
+      },
+      "areaServed": [
+        { "@type": "City", "name": "Lucknow" },
+        { "@type": "State", "name": "Uttar Pradesh" },
+        { "@type": "Country", "name": "India" }
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/company/recursorhq",
+        "https://www.instagram.com/recursorhq",
+        "https://www.facebook.com/recursorhq"
+      ]
+    }
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -20,7 +71,47 @@
 </head>
 
 <body>
-  <div id="root"></div>
+  <div id="root">
+    <!-- Static semantic fallback for non-JS crawlers; replaced on mount by React -->
+    <header>
+      <nav aria-label="Primary Navigation">
+        <a href="/">Recursor Technologies</a>
+        <a href="/services">Services</a>
+        <a href="/project-journey">Project Journey</a>
+        <a href="/our-work">Our Work</a>
+        <a href="/about">About</a>
+        <a href="/contact">Contact</a>
+      </nav>
+    </header>
+    <main>
+      <h1>Engineering Digital Experiences &amp; Intelligent Systems.</h1>
+      <p>
+        Recursor Technologies is a software development company and IT consultancy in Lucknow, India.
+        We engineer high-velocity web platforms, custom software development solutions, mobile applications,
+        and enterprise AI workflows for organizations in Lucknow and worldwide.
+      </p>
+      <h2>Custom Software Development &amp; Web Engineering in Lucknow</h2>
+      <p>
+        Our senior engineering team builds scalable SaaS platforms, responsive business websites,
+        e-commerce engines, healthcare software, and technical SEO foundations with 100% IP and code ownership.
+      </p>
+      <h2>AI Integration &amp; IT Solutions in Lucknow</h2>
+      <p>
+        From autonomous AI agents and enterprise knowledge search (RAG) to cloud architecture and
+        ongoing SLA support, we deliver reliable IT solutions tailored to your business goals.
+      </p>
+      <ul>
+        <li><a href="/services">Explore our software and IT consultancy services</a></li>
+        <li><a href="/our-work">View our portfolio and case studies</a></li>
+        <li><a href="/project-journey">See how Recursor builds and ships software</a></li>
+        <li><a href="/about">Learn about Recursor Technologies in Lucknow</a></li>
+        <li><a href="/contact">Contact our engineering team</a></li>
+      </ul>
+    </main>
+    <footer>
+      <p>Recursor Technologies — Lucknow, Uttar Pradesh, India | recursorhq@gmail.com | +91 9214749997</p>
+    </footer>
+  </div>
   <script type="module" src="/src/main.jsx"></script>
 </body>
 

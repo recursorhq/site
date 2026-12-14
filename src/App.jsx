@@ -7,6 +7,7 @@ import Contact from './pages/Contact';
 import OurWork from './pages/OurWork';
 import ProjectDetail from './pages/ProjectDetail';
 import ProjectJourney from './pages/ProjectJourney';
+import NotFound from './pages/NotFound';
 
 function App() {
   return (
@@ -20,6 +21,7 @@ function App() {
           <Route path="our-work" element={<OurWork />} />
           <Route path="our-work/:id" element={<ProjectDetail />} />
           <Route path="project-journey" element={<ProjectJourney />} />
+          <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>
     </Router>

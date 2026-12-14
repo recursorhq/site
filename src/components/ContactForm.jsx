@@ -37,12 +37,14 @@ export default function ContactForm() {
   return (
     <form ref={form} className="space-y-5" onSubmit={sendEmail}>
       <div>
-        <label className="block text-xs font-semibold uppercase tracking-wider text-slate-600 mb-2">
+        <label htmlFor="contact-name" className="block text-xs font-semibold uppercase tracking-wider text-slate-600 mb-2">
           Full Name <span className="text-secondary">*</span>
         </label>
         <input
+          id="contact-name"
           type="text"
           name="name"
+          autoComplete="name"
           placeholder="e.g. Sarah Jenkins"
           className="w-full px-4 py-3 rounded-xl bg-slate-50/70 border border-slate-200/80 focus:outline-none focus:border-primary focus:bg-white focus:ring-2 focus:ring-primary/10 text-slate-800 text-sm transition-all"
           required
@@ -51,24 +53,28 @@ export default function ContactForm() {
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
         <div>
-          <label className="block text-xs font-semibold uppercase tracking-wider text-slate-600 mb-2">
+          <label htmlFor="contact-email" className="block text-xs font-semibold uppercase tracking-wider text-slate-600 mb-2">
             Email Address <span className="text-secondary">*</span>
           </label>
           <input
+            id="contact-email"
             type="email"
             name="email"
+            autoComplete="email"
             placeholder="sarah@company.com"
             className="w-full px-4 py-3 rounded-xl bg-slate-50/70 border border-slate-200/80 focus:outline-none focus:border-primary focus:bg-white focus:ring-2 focus:ring-primary/10 text-slate-800 text-sm transition-all"
             required
           />
         </div>
         <div>
-          <label className="block text-xs font-semibold uppercase tracking-wider text-slate-600 mb-2">
+          <label htmlFor="contact-phone" className="block text-xs font-semibold uppercase tracking-wider text-slate-600 mb-2">
             Phone Number <span className="text-secondary">*</span>
           </label>
           <input
+            id="contact-phone"
             type="tel"
             name="phone"
+            autoComplete="tel"
             placeholder="+91 98765 43210"
             className="w-full px-4 py-3 rounded-xl bg-slate-50/70 border border-slate-200/80 focus:outline-none focus:border-primary focus:bg-white focus:ring-2 focus:ring-primary/10 text-slate-800 text-sm transition-all"
             required
@@ -77,11 +83,12 @@ export default function ContactForm() {
       </div>
 
       <div>
-        <label className="block text-xs font-semibold uppercase tracking-wider text-slate-600 mb-2">
+        <label htmlFor="contact-service" className="block text-xs font-semibold uppercase tracking-wider text-slate-600 mb-2">
           Service Required
         </label>
         <div className="relative">
           <select
+            id="contact-service"
             name="software_type"
             className="w-full px-4 py-3 rounded-xl bg-slate-50/70 border border-slate-200/80 focus:outline-none focus:border-primary focus:bg-white focus:ring-2 focus:ring-primary/10 text-slate-800 text-sm transition-all appearance-none pr-10 cursor-pointer"
             required
@@ -101,10 +108,11 @@ export default function ContactForm() {
       </div>
 
       <div>
-        <label className="block text-xs font-semibold uppercase tracking-wider text-slate-600 mb-2">
+        <label htmlFor="contact-message" className="block text-xs font-semibold uppercase tracking-wider text-slate-600 mb-2">
           Project Details <span className="text-secondary">*</span>
         </label>
         <textarea
+          id="contact-message"
           name="message"
           rows="4"
           placeholder="Briefly describe your objectives, estimated timeline, and current requirements..."

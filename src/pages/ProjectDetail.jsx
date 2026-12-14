@@ -2,10 +2,34 @@ import { useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { ArrowLeft, ExternalLink, CheckCircle2, Layers, ShieldCheck, Zap, Server, Layout as LayoutIcon, Wrench, Star } from 'lucide-react';
 import { projectsData } from '../data/projects';
+import { useSeo, SITE_URL } from '../utils/seo';
 
 export default function ProjectDetail() {
   const { id } = useParams();
   const project = projectsData.find(p => p.id === id);
+
+  const rawTitle = project ? `${project.name} | Case Study | Recursor` : 'Project Not Found | Recursor';
+  const seoTitle = rawTitle.length > 60 ? `${project.name} | Recursor` : rawTitle;
+
+  useSeo({
+    title: seoTitle,
+    description: project
+      ? project.shortDescription
+      : 'The requested project case study could not be found on Recursor Technologies.',
+    path: project ? `/our-work/${project.id}` : '/our-work',
+    robots: project ? 'index, follow' : 'noindex, follow',
+    jsonLd: project
+      ? {
+          '@context': 'https://schema.org',
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+            { '@type': 'ListItem', position: 2, name: 'Our Work', item: `${SITE_URL}/our-work` },
+            { '@type': 'ListItem', position: 3, name: project.name, item: `${SITE_URL}/our-work/${project.id}` },
+          ],
+        }
+      : null,
+  });
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -221,6 +245,22 @@ export default function ProjectDetail() {
                 </ul>
               </div>
             )}
+
+            {/* Contextual Internal Links */}
+            <div className="bg-white rounded-3xl p-5 sm:p-8 shadow-sm border border-slate-100">
+              <h2 className="text-lg font-bold text-slate-900 mb-2">Need a similar solution?</h2>
+              <p className="text-sm text-slate-600 mb-4">
+                Explore our custom software development services or discuss your project with our team in Lucknow.
+              </p>
+              <div className="flex flex-wrap gap-3">
+                <Link to="/contact" className="inline-flex items-center gap-1.5 bg-primary text-white text-xs font-semibold px-4 py-2.5 rounded-full hover:bg-blue-900 transition-colors">
+                  Start a Project
+                </Link>
+                <Link to="/services" className="inline-flex items-center gap-1.5 bg-slate-50 border border-slate-200 text-slate-700 text-xs font-semibold px-4 py-2.5 rounded-full hover:border-primary hover:text-primary transition-colors">
+                  View Services
+                </Link>
+              </div>
+            </div>
           </div>
 
         </div>

@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
+import { useSeo } from '../utils/seo';
 import {
   ArrowRight,
   ArrowLeft,
@@ -416,6 +417,13 @@ function StageVisual({ type }) {
    MAIN COMPONENT — PROJECT JOURNEY PAGE
 ═══════════════════════════════════════════════ */
 export default function ProjectJourney() {
+  useSeo({
+    title: 'Project Journey | How Recursor Builds Software',
+    description:
+      'Discover Recursor Technologies 5-stage software engineering lifecycle from discovery and UI/UX prototyping to CI/CD deployment and SLA governance.',
+    path: '/project-journey',
+  });
+
   const [activeStageIndex, setActiveStageIndex] = useState(0);
   const [isAutoPlay, setIsAutoPlay] = useState(true);
   const [autoProgress, setAutoProgress] = useState(0);

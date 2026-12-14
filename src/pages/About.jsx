@@ -1,7 +1,20 @@
 import { ArrowRight, Sparkles, Target, ShieldCheck, Zap, Award, Globe, Search, PenTool, Code, Rocket, CheckCircle2, Server, Smartphone, Database, Layout } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import { useSeo, SITE_URL } from '../utils/seo';
 
 export default function About() {
+  useSeo({
+    title: 'About Recursor | IT & Software Company in Lucknow',
+    description:
+      'Learn about Recursor Technologies, a software development company and IT consultancy in Lucknow, India building scalable web, mobile, and AI systems.',
+    path: '/about',
+    jsonLd: {
+      '@context': 'https://schema.org',
+      '@type': 'AboutPage',
+      name: 'About Recursor Technologies',
+      url: `${SITE_URL}/about`,
+    },
+  });
   const values = [
     {
       icon: <Zap size={20} className="text-primary" />,
@@ -92,7 +105,7 @@ export default function About() {
                 <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-slate-900">Our Mission</h2>
               </div>
               <p className="text-sm sm:text-base text-slate-500 leading-relaxed mb-4 md:mb-6">
-                At Recursor Technologies, we believe that the internet is the most powerful tool for business growth in human history. Yet, too many companies are held back by slow, outdated, and uninspired digital infrastructure.
+                At Recursor Technologies, a software development company and IT consultancy in Lucknow, India, we believe that the internet is the most powerful tool for business growth in human history. Yet, too many companies are held back by slow, outdated, and uninspired digital infrastructure.
               </p>
               <p className="text-sm sm:text-base text-slate-500 leading-relaxed mb-6 md:mb-8">
                 Our mission is simple: <strong className="text-slate-900 font-semibold">We don't just build websites; we architect digital growth platforms.</strong> By combining cutting-edge software engineering with strategic digital insights, we build digital assets that help businesses grow and succeed online.
@@ -205,7 +218,7 @@ export default function About() {
                   <div className="w-10 h-10 bg-blue-50 text-primary rounded-xl flex items-center justify-center mb-3 md:mb-4 transition-colors">
                     {tech.icon}
                   </div>
-                  <h4 className="font-bold text-slate-900 text-sm md:text-base mb-1">{tech.name}</h4>
+                  <h3 className="font-bold text-slate-900 text-sm md:text-base mb-1">{tech.name}</h3>
                   <p className="text-xs text-slate-500">{tech.tags}</p>
                 </div>
               ))}
@@ -223,9 +236,17 @@ export default function About() {
           <p className="text-slate-500 mb-6">
             Whether you are looking to build a new platform from scratch or scale an existing product, our team is ready to deliver.
           </p>
-          <Link to="/contact" className="inline-flex items-center gap-2 bg-primary text-white font-semibold px-6 py-3 rounded-full hover:bg-blue-900">
-            Get In Touch <ArrowRight size={16} />
-          </Link>
+          <div className="flex flex-wrap items-center justify-center gap-3">
+            <Link to="/contact" className="inline-flex items-center gap-2 bg-primary text-white font-semibold px-6 py-3 rounded-full hover:bg-blue-900">
+              Get In Touch <ArrowRight size={16} />
+            </Link>
+            <Link to="/services" className="inline-flex items-center gap-2 bg-white border border-slate-200 text-slate-700 font-semibold px-6 py-3 rounded-full hover:border-primary hover:text-primary transition-colors">
+              Explore Services
+            </Link>
+            <Link to="/our-work" className="inline-flex items-center gap-2 bg-white border border-slate-200 text-slate-700 font-semibold px-6 py-3 rounded-full hover:border-primary hover:text-primary transition-colors">
+              View Case Studies
+            </Link>
+          </div>
         </div>
       </section>
 

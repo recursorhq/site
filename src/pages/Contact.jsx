@@ -1,8 +1,23 @@
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { Mail, Phone, MapPin, HelpCircle, ChevronDown, ChevronUp, Building2, Sparkles, ArrowRight } from 'lucide-react';
 import ContactForm from '../components/ContactForm';
+import { useSeo, SITE_URL } from '../utils/seo';
 
 export default function Contact() {
+  useSeo({
+    title: 'Contact Recursor | Software & IT Consultancy Lucknow',
+    description:
+      'Contact Recursor Technologies in Lucknow, India for custom software development, web development, mobile apps, and AI consultancy. Get a response within 2 hours.',
+    path: '/contact',
+    jsonLd: {
+      '@context': 'https://schema.org',
+      '@type': 'ContactPage',
+      name: 'Contact Recursor Technologies',
+      url: `${SITE_URL}/contact`,
+    },
+  });
+
   const [openFaq, setOpenFaq] = useState(0);
 
   const faqs = [
@@ -78,6 +93,7 @@ export default function Contact() {
 
             {/* Left Column: Contact Channels & Operational Details */}
             <div className="lg:col-span-5 space-y-5">
+              <h2 className="sr-only">Contact Channels</h2>
 
               {/* Email & Direct Inquiry */}
               <div className="bg-white p-6 sm:p-7 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all">
@@ -143,9 +159,17 @@ export default function Contact() {
                 <p className="text-xs sm:text-[13px] text-slate-500 leading-relaxed mb-3">
                   Lucknow, Uttar Pradesh, India. Operating as a remote-first engineering agency serving global clients across multiple time zones.
                 </p>
-                <div className="flex items-center gap-2 text-xs font-medium text-slate-600">
+                <div className="flex items-center gap-2 text-xs font-medium text-slate-600 mb-3">
                   <span className="w-1.5 h-1.5 rounded-full bg-secondary shrink-0" />
                   <span>Available for scheduled Google Meet / Zoom discovery calls</span>
+                </div>
+                <div className="flex flex-wrap gap-3 pt-3 border-t border-slate-100 text-xs font-semibold">
+                  <Link to="/services" className="text-primary hover:text-secondary transition-colors">
+                    Explore Services →
+                  </Link>
+                  <Link to="/our-work" className="text-primary hover:text-secondary transition-colors">
+                    View Case Studies →
+                  </Link>
                 </div>
               </div>
 
