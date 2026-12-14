@@ -563,7 +563,17 @@ export default function Services() {
               Explore Shipped Work
             </Link>
           </div>
-          <div className="mt-6 flex flex-wrap justify-center gap-x-5 gap-y-2 text-xs font-medium text-slate-500">
+          <div className="mt-6 flex flex-wrap justify-center gap-x-4 gap-y-2 text-xs font-medium text-slate-500">
+            <span>Dedicated Guides:</span>
+            <Link to="/it-consultancy-lucknow" className="text-primary hover:underline">IT Consultancy in Lucknow</Link>
+            <Link to="/software-development" className="text-primary hover:underline">Software Development</Link>
+            <Link to="/web-development" className="text-primary hover:underline">Web Development</Link>
+            <Link to="/custom-software-development" className="text-primary hover:underline">Custom Software</Link>
+            <Link to="/ai-integration" className="text-primary hover:underline">AI Integration</Link>
+            <Link to="/business-automation" className="text-primary hover:underline">Business Automation</Link>
+            <Link to="/it-solutions-small-businesses" className="text-primary hover:underline">Small Business IT</Link>
+          </div>
+          <div className="mt-3 flex flex-wrap justify-center gap-x-5 gap-y-2 text-xs font-medium text-slate-500">
             <span>Featured Case Studies:</span>
             <Link to="/our-work/campus-quest" className="text-primary hover:underline">Campus Quest (EdTech)</Link>
             <Link to="/our-work/smart-hospital" className="text-primary hover:underline">Smart Hospital System</Link>

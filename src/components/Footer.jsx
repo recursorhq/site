@@ -6,16 +6,19 @@ const footerNavLinks = [
   { path: '/services', label: 'Services' },
   { path: '/project-journey', label: 'Project Journey' },
   { path: '/our-work', label: 'Our Work' },
+  { path: '/blog', label: 'Blog' },
   { path: '/about', label: 'About' },
   { path: '/contact', label: 'Contact' },
 ];
 
 const footerServices = [
-  'Web Design & Development',
-  'Search Optimization',
-  'App Development',
-  'AI Integration',
-  'UI/UX Design',
+  { path: '/it-consultancy-lucknow', label: 'IT Consultancy in Lucknow' },
+  { path: '/software-development', label: 'Software Development' },
+  { path: '/web-development', label: 'Web Development' },
+  { path: '/custom-software-development', label: 'Custom Software' },
+  { path: '/ai-integration', label: 'AI Integration' },
+  { path: '/business-automation', label: 'Business Automation' },
+  { path: '/it-solutions-small-businesses', label: 'Small Business IT' },
 ];
 
 export default function Footer({ onOpenQuote }) {
@@ -87,9 +90,9 @@ export default function Footer({ onOpenQuote }) {
             <h2 className="text-sm font-semibold text-slate-900 mb-4">Services</h2>
             <ul className="space-y-1.5 text-sm text-slate-500">
               {footerServices.map((service) => (
-                <li key={service}>
-                  <Link to="/services" className="inline-block py-1 hover:text-primary transition-colors">
-                    {service}
+                <li key={service.path}>
+                  <Link to={service.path} className="inline-block py-1 hover:text-primary transition-colors">
+                    {service.label}
                   </Link>
                 </li>
               ))}

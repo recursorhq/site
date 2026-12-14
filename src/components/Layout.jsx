@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { Link, Outlet, useLocation } from 'react-router-dom';
-import { MessageSquare, MessageSquareMore, Phone, Mail, Menu, X, Home, Briefcase, Info, LayoutTemplate, ChevronRight, Sparkles, ArrowRight } from 'lucide-react';
+import { MessageSquare, MessageSquareMore, Phone, Mail, Menu, X, Home, Briefcase, Info, LayoutTemplate, ChevronRight, Sparkles, ArrowRight, BookOpen } from 'lucide-react';
 import ContactForm from './ContactForm';
 import Footer from './Footer';
 
@@ -9,6 +9,7 @@ const navLinks = [
   { path: '/services', label: 'Services', icon: LayoutTemplate },
   { path: '/project-journey', label: 'Project Journey', icon: Sparkles },
   { path: '/our-work', label: 'Our Work', icon: Briefcase },
+  { path: '/blog', label: 'Blog', icon: BookOpen },
   { path: '/about', label: 'About', icon: Info },
   { path: '/contact', label: 'Contact', icon: Mail }
 ];

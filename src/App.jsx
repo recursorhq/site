@@ -7,7 +7,11 @@ import Contact from './pages/Contact';
 import OurWork from './pages/OurWork';
 import ProjectDetail from './pages/ProjectDetail';
 import ProjectJourney from './pages/ProjectJourney';
+import ServiceDetail from './pages/ServiceDetail';
+import Blog from './pages/Blog';
+import BlogDetail from './pages/BlogDetail';
 import NotFound from './pages/NotFound';
+import { servicesData } from './data/servicesData';
 
 function App() {
   return (
@@ -21,6 +25,15 @@ function App() {
           <Route path="our-work" element={<OurWork />} />
           <Route path="our-work/:id" element={<ProjectDetail />} />
           <Route path="project-journey" element={<ProjectJourney />} />
+          <Route path="blog" element={<Blog />} />
+          <Route path="blog/:slug" element={<BlogDetail />} />
+          {servicesData.map((svc) => (
+            <Route
+              key={svc.slug}
+              path={svc.slug}
+              element={<ServiceDetail slug={svc.slug} />}
+            />
+          ))}
           <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>

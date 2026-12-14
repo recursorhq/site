@@ -87,23 +87,23 @@ const testimonials = [
 
 // Dual-pillar Service Architecture: Digital & Software + AI & Intelligent Technology
 const digitalServices = [
-  { icon: MonitorSmartphone, title: "Web Design & Development", desc: "Custom, high-velocity web platforms, enterprise portals, and SaaS applications built for sub-second speeds and massive scale." },
-  { icon: Smartphone, title: "Mobile App Development", desc: "Production-ready native and cross-platform iOS & Android apps with fluid 60fps animations and offline-first reliability." },
-  { icon: Store, title: "E-Commerce Platforms", desc: "High-converting headless storefronts, custom checkout funnels, and real-time enterprise ERP inventory synchronization." },
-  { icon: HeartPulse, title: "Healthcare Software", desc: "HIPAA-compliant patient portals, clinical management workflows, and secure EHR/EMR FHIR interoperability." },
-  { icon: LineChart, title: "Search Optimization (SEO)", desc: "Data-driven technical SEO audits and structured schema engineering that capture qualified commercial search intent." },
-  { icon: Users, title: "Digital Growth & Strategy", desc: "Targeted digital marketing campaigns, content engines, and attribution analytics that build authentic brand authority." },
-  { icon: Palette, title: "UI/UX Architecture & Design", desc: "User-centered design architecture, interactive click-through prototypes, and production Figma design systems." },
-  { icon: Code2, title: "Custom Cloud & Backend Systems", desc: "Resilient microservices, high-throughput REST/GraphQL APIs, and autoscaling cloud infrastructure with zero downtime." }
+  { icon: MonitorSmartphone, title: "Web Design & Development", path: "/web-development", desc: "Custom, high-velocity web platforms, enterprise portals, and SaaS applications built for sub-second speeds and massive scale." },
+  { icon: Smartphone, title: "Mobile App Development", path: "/software-development", desc: "Production-ready native and cross-platform iOS & Android apps with fluid 60fps animations and offline-first reliability." },
+  { icon: Store, title: "E-Commerce Platforms", path: "/web-development", desc: "High-converting headless storefronts, custom checkout funnels, and real-time enterprise ERP inventory synchronization." },
+  { icon: HeartPulse, title: "Healthcare Software", path: "/custom-software-development", desc: "HIPAA-compliant patient portals, clinical management workflows, and secure EHR/EMR FHIR interoperability." },
+  { icon: LineChart, title: "Search Optimization (SEO)", path: "/it-solutions-small-businesses", desc: "Data-driven technical SEO audits and structured schema engineering that capture qualified commercial search intent." },
+  { icon: Users, title: "IT Consultancy & Strategy", path: "/it-consultancy-lucknow", desc: "Practical IT consultancy, architecture planning, and digital growth roadmaps for startups and growing businesses." },
+  { icon: Palette, title: "UI/UX Architecture & Design", path: "/web-development", desc: "User-centered design architecture, interactive click-through prototypes, and production Figma design systems." },
+  { icon: Code2, title: "Custom Cloud & Backend Systems", path: "/custom-software-development", desc: "Resilient microservices, high-throughput REST/GraphQL APIs, and autoscaling cloud infrastructure with zero downtime." }
 ];
 
 const intelligentServices = [
-  { icon: Bot, title: "AI Integration & Workflows", desc: "Embedding state-of-the-art LLM intelligence directly into existing enterprise databases and operational business pipelines." },
-  { icon: Cpu, title: "Autonomous AI Agents", desc: "Task-oriented, deterministic autonomous agents that execute multi-step workflows, tool calls, and API transactions with strict guardrails." },
-  { icon: FileSearch, title: "Document Intelligence", desc: "Automated multi-modal OCR extraction, contract parsing, invoice processing, and structured schema validation." },
-  { icon: Layers, title: "Enterprise Knowledge (RAG)", desc: "Private vector database search across internal documentation, SOPs, and proprietary databases with zero data leakage." },
-  { icon: Activity, title: "Predictive Analytics & ML", desc: "Custom machine learning models for demand forecasting, customer churn prediction, anomaly detection, and operational optimization." },
-  { icon: Network, title: "Voice & Conversational AI", desc: "Next-generation conversational agents and voice systems designed for intelligent triage and natural customer dialog." }
+  { icon: Bot, title: "AI Integration & Workflows", path: "/ai-integration", desc: "Embedding state-of-the-art LLM intelligence directly into existing enterprise databases and operational business pipelines." },
+  { icon: Cpu, title: "Autonomous AI Agents", path: "/business-automation", desc: "Task-oriented, deterministic autonomous agents that execute multi-step workflows, tool calls, and API transactions with strict guardrails." },
+  { icon: FileSearch, title: "Document Intelligence", path: "/ai-integration", desc: "Automated multi-modal OCR extraction, contract parsing, invoice processing, and structured schema validation." },
+  { icon: Layers, title: "Enterprise Knowledge (RAG)", path: "/ai-integration", desc: "Private vector database search across internal documentation, SOPs, and proprietary databases with zero data leakage." },
+  { icon: Activity, title: "Predictive Analytics & ML", path: "/software-development", desc: "Custom machine learning models for demand forecasting, customer churn prediction, anomaly detection, and operational optimization." },
+  { icon: Network, title: "Business Automation Systems", path: "/business-automation", desc: "Event-driven API integrations and automated approval pipelines that eliminate repetitive manual operations." }
 ];
 
 // Trust & Value Proposition
@@ -160,9 +160,9 @@ const blueprints = [
 
 export default function Home() {
   useSeo({
-    title: 'Recursor | Software & Web Development in Lucknow',
+    title: 'Recursor | IT Consultancy & IT Company in Lucknow',
     description:
-      'Recursor Technologies is a software development company and IT consultancy in Lucknow, India building custom web apps, mobile platforms, and AI systems.',
+      'Recursor Technologies is an IT consultancy and IT company in Lucknow delivering software development, web engineering, AI workflows, and IT services.',
     path: '/',
     jsonLd: {
       '@context': 'https://schema.org',
@@ -231,7 +231,7 @@ export default function Home() {
 
             {/* Supporting Copy */}
             <p className="text-base sm:text-lg text-slate-600 mb-8 leading-relaxed">
-              Recursor Technologies is a software development company and IT consultancy in Lucknow, India. We engineer high-velocity web platforms, custom software development solutions, and enterprise AI workflows that help modern organizations operate with agility and drive measurable growth.
+              Recursor Technologies is an IT consultancy and IT company in Lucknow delivering software development, web engineering, and AI-powered IT services in Lucknow and worldwide with 100% IP ownership.
             </p>
 
             {/* Action Buttons */}
@@ -427,8 +427,8 @@ export default function Home() {
                       <p className="text-xs sm:text-sm text-slate-500 leading-relaxed">{service.desc}</p>
                     </div>
                     <div className="mt-4 pt-3 border-t border-slate-50">
-                      <Link to="/services" className="text-xs font-semibold text-primary hover:text-secondary inline-flex items-center gap-1">
-                        Learn more <ArrowRight size={12} />
+                      <Link to={service.path || "/services"} className="text-xs font-semibold text-primary hover:text-secondary inline-flex items-center gap-1">
+                        Explore {service.title} <ArrowRight size={12} />
                       </Link>
                     </div>
                   </div>
@@ -456,8 +456,8 @@ export default function Home() {
                     </div>
                     <div className="mt-5 pt-3 border-t border-slate-100 flex items-center justify-between">
                       <span className="text-[11px] font-medium text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded">Production-Ready</span>
-                      <Link to="/services" className="text-xs font-semibold text-primary hover:text-secondary inline-flex items-center gap-1">
-                        View details <ArrowRight size={12} />
+                      <Link to={service.path || "/services"} className="text-xs font-semibold text-primary hover:text-secondary inline-flex items-center gap-1">
+                        Explore {service.title} <ArrowRight size={12} />
                       </Link>
                     </div>
                   </div>
