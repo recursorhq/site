@@ -1,9 +1,17 @@
 import { useParams, Link } from 'react-router-dom';
-import { ArrowLeft, ArrowRight, Calendar, ChevronRight, Clock } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Calendar, ChevronRight, Clock, List } from 'lucide-react';
 import { getBlogBySlug, blogPosts } from '../data/blogData';
 import { projectsData } from '../data/projects';
-import { useSeo, SITE_URL } from '../utils/seo';
+import { useSeo, SITE_URL, DEFAULT_OG_IMAGE } from '../utils/seo';
 import NotFound from './NotFound';
+
+function slugifyHeading(text = '') {
+  return text
+    .toLowerCase()
+    .replace(/[^a-z0-9\s-]/g, '')
+    .trim()
+    .replace(/\s+/g, '-');
+}
 
 export default function BlogDetail() {
   const { slug } = useParams();
@@ -19,20 +27,30 @@ export default function BlogDetail() {
       ? [
           {
             '@context': 'https://schema.org',
-            '@type': 'Article',
+            '@type': 'BlogPosting',
             headline: post.h1,
             description: post.description,
+            image: DEFAULT_OG_IMAGE,
             datePublished: post.publishedAt,
+            dateModified: post.publishedAt,
             author: {
               '@type': 'Organization',
               name: 'Recursor Technologies',
+              url: `${SITE_URL}/`,
             },
             publisher: {
               '@type': 'Organization',
               name: 'Recursor Technologies',
               url: `${SITE_URL}/`,
+              logo: {
+                '@type': 'ImageObject',
+                url: `${SITE_URL}/recursor-logo-full.png`,
+              },
             },
-            mainEntityOfPage: `${SITE_URL}${post.path}`,
+            mainEntityOfPage: {
+              '@type': 'WebPage',
+              '@id': `${SITE_URL}${post.path}`,
+            },
           },
           {
             '@context': 'https://schema.org',
@@ -51,11 +69,26 @@ export default function BlogDetail() {
     return <NotFound />;
   }
 
-  const relatedProjects = post.relatedProjectIds
+  const normalizedSections = post.richSections
+    ? post.richSections
+    : (post.sections || []).map((s) => ({
+        id: slugifyHeading(s.heading),
+        heading: s.heading,
+        paragraphs: [s.body],
+      }));
+
+  const tocItems = normalizedSections.map((s) => ({
+    id: s.id || slugifyHeading(s.heading),
+    heading: s.heading,
+  }));
+
+  const relatedProjects = (post.relatedProjectIds || [])
     .map((id) => projectsData.find((p) => p.id === id))
     .filter(Boolean);
 
-  const otherPosts = blogPosts.filter((p) => p.slug !== post.slug).slice(0, 2);
+  const otherPosts = post.relatedBlogSlugs
+    ? post.relatedBlogSlugs.map((bSlug) => getBlogBySlug(bSlug)).filter(Boolean)
+    : blogPosts.filter((p) => p.slug !== post.slug).slice(0, 3);
 
   return (
     <div className="bg-[#f6f8fc]">
@@ -75,45 +108,187 @@ export default function BlogDetail() {
                 {post.category}
               </span>
               <span className="inline-flex items-center gap-1.5">
-                <Calendar size={13} />
-                {post.publishedAt}
+                <Calendar size={13} aria-hidden="true" />
+                <time dateTime={post.publishedAt}>{post.publishedAt}</time>
               </span>
               <span className="inline-flex items-center gap-1.5">
-                <Clock size={13} />
+                <Clock size={13} aria-hidden="true" />
                 {post.readTime}
               </span>
+              <span className="text-slate-500">By Recursor Technologies</span>
             </div>
 
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-[1.15] mb-5">
               {post.h1}
             </h1>
-            <p className="text-base sm:text-lg text-slate-600 leading-relaxed">
-              {post.excerpt}
-            </p>
+
+            {post.introParagraphs ? (
+              <div className="space-y-4 text-base sm:text-lg text-slate-600 leading-relaxed">
+                {post.introParagraphs.map((para) => (
+                  <p key={para}>{para}</p>
+                ))}
+              </div>
+            ) : (
+              <p className="text-base sm:text-lg text-slate-600 leading-relaxed">
+                {post.excerpt}
+              </p>
+            )}
           </div>
         </header>
 
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16 space-y-8">
-          <div className="bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-10 space-y-8">
-            {post.sections.map((section) => (
-              <section key={section.heading}>
-                <h2 className="text-xl sm:text-2xl font-bold text-slate-900 mb-3">
-                  {section.heading}
-                </h2>
-                <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
-                  {section.body}
-                </p>
-              </section>
-            ))}
+          {/* Auto-derived Table of Contents from H2 headings */}
+          {tocItems.length > 0 && (
+            <nav
+              aria-label="Table of contents"
+              className="bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-7 shadow-xs"
+            >
+              <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-primary mb-3">
+                <List size={15} aria-hidden="true" />
+                <span>Table of Contents</span>
+              </div>
+              <ol className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2 text-sm text-slate-700 list-decimal list-inside">
+                {tocItems.map((item) => (
+                  <li key={item.id}>
+                    <a
+                      href={`#${item.id}`}
+                      className="hover:text-primary hover:underline transition-colors"
+                    >
+                      {item.heading}
+                    </a>
+                  </li>
+                ))}
+              </ol>
+            </nav>
+          )}
+
+          {/* Article Body */}
+          <div className="bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-10 space-y-10">
+            {normalizedSections.map((section) => {
+              const sectionId = section.id || slugifyHeading(section.heading);
+              return (
+                <section key={sectionId} className="space-y-4">
+                  <h2
+                    id={sectionId}
+                    className="scroll-mt-28 text-xl sm:text-2xl font-bold text-slate-900"
+                  >
+                    {section.heading}
+                  </h2>
+
+                  {section.paragraphs?.map((p) => (
+                    <p key={p} className="text-slate-600 text-sm sm:text-base leading-relaxed">
+                      {p}
+                    </p>
+                  ))}
+
+                  {section.bullets && (
+                    <ul className="list-disc pl-6 space-y-2 text-slate-600 text-sm sm:text-base">
+                      {section.bullets.map((item) => (
+                        <li key={item}>{item}</li>
+                      ))}
+                    </ul>
+                  )}
+
+                  {section.orderedList && (
+                    <ol className="list-decimal pl-6 space-y-2 text-slate-600 text-sm sm:text-base">
+                      {section.orderedList.map((item) => (
+                        <li key={item}>{item}</li>
+                      ))}
+                    </ol>
+                  )}
+
+                  {section.table && (
+                    <div className="overflow-x-auto rounded-xl border border-slate-200 my-4">
+                      <table className="w-full text-left border-collapse text-sm">
+                        <thead className="bg-slate-50 border-b border-slate-200">
+                          <tr>
+                            {section.table.headers.map((header) => (
+                              <th
+                                key={header}
+                                scope="col"
+                                className="px-4 py-3 font-semibold text-slate-900"
+                              >
+                                {header}
+                              </th>
+                            ))}
+                          </tr>
+                        </thead>
+                        <tbody className="divide-y divide-slate-100">
+                          {section.table.rows.map((row, idx) => (
+                            <tr key={idx} className="bg-white">
+                              {row.map((cell, cIdx) => (
+                                <td key={cIdx} className="px-4 py-3 text-slate-600">
+                                  {cell}
+                                </td>
+                              ))}
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  )}
+
+                  {section.subsections && (
+                    <div className="space-y-6 pt-2">
+                      {section.subsections.map((sub) => (
+                        <div key={sub.heading} className="space-y-2.5">
+                          <h3 className="text-lg font-bold text-slate-900">{sub.heading}</h3>
+                          {sub.paragraphs?.map((p) => (
+                            <p key={p} className="text-slate-600 text-sm sm:text-base leading-relaxed">
+                              {p}
+                            </p>
+                          ))}
+                          {sub.bullets && (
+                            <ul className="list-disc pl-6 space-y-1.5 text-slate-600 text-sm sm:text-base">
+                              {sub.bullets.map((item) => (
+                                <li key={item}>{item}</li>
+                              ))}
+                            </ul>
+                          )}
+                          {sub.afterParagraphs?.map((p) => (
+                            <p key={p} className="text-slate-600 text-sm sm:text-base leading-relaxed">
+                              {p}
+                            </p>
+                          ))}
+                          {sub.serviceLink && (
+                            <p className="pt-1">
+                              <Link
+                                to={sub.serviceLink.path}
+                                className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-primary hover:text-secondary transition-colors"
+                              >
+                                <span>{sub.serviceLink.label}</span>
+                                <ArrowRight size={13} />
+                              </Link>
+                            </p>
+                          )}
+                        </div>
+                      ))}
+                    </div>
+                  )}
+
+                  {section.afterParagraphs?.map((p) => (
+                    <p key={p} className="text-slate-600 text-sm sm:text-base leading-relaxed">
+                      {p}
+                    </p>
+                  ))}
+
+                  {section.note && (
+                    <p className="text-xs sm:text-sm text-slate-500 italic bg-slate-50 border border-slate-200/80 rounded-xl p-4">
+                      {section.note}
+                    </p>
+                  )}
+                </section>
+              );
+            })}
           </div>
 
-          {/* Associated Services */}
+          {/* Associated Services & Case Studies */}
           <div className="bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-8">
             <h2 className="text-xl font-bold text-slate-900 mb-3">
               Related Recursor Services
             </h2>
             <p className="text-sm text-slate-600 mb-4">
-              Looking for hands-on engineering support? Explore our dedicated service pages:
+              Looking for hands-on engineering support in Lucknow or remotely? Explore our dedicated service pages:
             </p>
             <div className="flex flex-wrap gap-3">
               {post.relatedServices.map((svc) => (
@@ -138,34 +313,58 @@ export default function BlogDetail() {
             </div>
           </div>
 
-          {/* More Articles */}
+          {/* Related Articles */}
           {otherPosts.length > 0 && (
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              {otherPosts.map((other) => (
-                <Link
-                  key={other.slug}
-                  to={other.path}
-                  className="bg-white rounded-2xl border border-slate-200/80 p-5 hover:border-primary transition-colors"
-                >
-                  <span className="text-xs font-semibold text-primary">{other.category}</span>
-                  <h3 className="text-base font-bold text-slate-900 mt-1 mb-2">{other.h1}</h3>
-                  <span className="text-xs font-semibold text-primary inline-flex items-center gap-1">
-                    Read article <ArrowRight size={12} />
-                  </span>
-                </Link>
-              ))}
+            <div>
+              <h2 className="text-xl font-bold text-slate-900 mb-4">Related Guides</h2>
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                {otherPosts.map((other) => (
+                  <Link
+                    key={other.slug}
+                    to={other.path}
+                    className="bg-white rounded-2xl border border-slate-200/80 p-5 hover:border-primary transition-colors flex flex-col justify-between"
+                  >
+                    <div>
+                      <span className="text-xs font-semibold text-primary">{other.category}</span>
+                      <h3 className="text-base font-bold text-slate-900 mt-1 mb-2 leading-snug">
+                        {other.h1}
+                      </h3>
+                    </div>
+                    <span className="text-xs font-semibold text-primary inline-flex items-center gap-1 mt-2">
+                      Read article <ArrowRight size={12} />
+                    </span>
+                  </Link>
+                ))}
+              </div>
             </div>
           )}
 
-          <div className="flex items-center justify-between pt-4">
-            <Link to="/blog" className="inline-flex items-center gap-2 text-sm font-semibold text-slate-600 hover:text-primary">
-              <ArrowLeft size={16} />
-              <span>Back to Blog</span>
-            </Link>
-            <Link to="/contact" className="inline-flex items-center gap-2 bg-primary text-white text-sm font-semibold px-6 py-3 rounded-full hover:bg-blue-900">
-              <span>Talk to Our Team</span>
-              <ArrowRight size={16} />
-            </Link>
+          {/* End-of-article CTA */}
+          <div className="bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <h2 className="text-lg sm:text-xl font-bold text-slate-900 mb-1">
+                Planning a software, web, or AI project?
+              </h2>
+              <p className="text-sm text-slate-600">
+                Talk to Recursor Technologies in Lucknow for clear architecture and fixed-scope delivery.
+              </p>
+            </div>
+            <div className="flex flex-wrap items-center gap-3 shrink-0">
+              <Link
+                to="/blog"
+                className="inline-flex items-center gap-2 text-sm font-semibold text-slate-600 hover:text-primary px-3 py-2"
+              >
+                <ArrowLeft size={16} />
+                <span>All Articles</span>
+              </Link>
+              <Link
+                to="/contact"
+                className="inline-flex items-center gap-2 bg-primary text-white text-sm font-semibold px-6 py-3 rounded-full hover:bg-blue-900 transition-colors"
+              >
+                <span>Contact Us</span>
+                <ArrowRight size={16} />
+              </Link>
+            </div>
           </div>
         </div>
       </article>

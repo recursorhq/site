@@ -1,4 +1,6 @@
-export const blogPosts = [
+import { lucknowBlogPosts } from './lucknowBlogPosts.js';
+
+const baseBlogPosts = [
   {
     slug: 'how-to-choose-it-consultancy-in-lucknow',
     path: '/blog/how-to-choose-it-consultancy-in-lucknow',
@@ -144,5 +146,7 @@ export const blogPosts = [
     ],
   },
 ];
+
+export const blogPosts = [...lucknowBlogPosts, ...baseBlogPosts];
 
 export const getBlogBySlug = (slug) => blogPosts.find((post) => post.slug === slug);
