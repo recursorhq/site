@@ -1,4 +1,5 @@
 import { lucknowBlogPosts } from './lucknowBlogPosts.js';
+import { aiCareerBlogPosts } from './aiCareerBlogPosts.js';
 
 const baseBlogPosts = [
   {
@@ -147,6 +148,6 @@ const baseBlogPosts = [
   },
 ];
 
-export const blogPosts = [...lucknowBlogPosts, ...baseBlogPosts];
+export const blogPosts = [...aiCareerBlogPosts, ...lucknowBlogPosts, ...baseBlogPosts];
 
 export const getBlogBySlug = (slug) => blogPosts.find((post) => post.slug === slug);

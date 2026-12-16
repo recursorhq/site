@@ -1,5 +1,6 @@
+import { useState } from 'react';
 import { useParams, Link } from 'react-router-dom';
-import { ArrowLeft, ArrowRight, Calendar, ChevronRight, Clock, List } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Calendar, ChevronRight, Clock, ExternalLink, List, Share2 } from 'lucide-react';
 import { getBlogBySlug, blogPosts } from '../data/blogData';
 import { projectsData } from '../data/projects';
 import { useSeo, SITE_URL, DEFAULT_OG_IMAGE } from '../utils/seo';
@@ -16,6 +17,7 @@ function slugifyHeading(text = '') {
 export default function BlogDetail() {
   const { slug } = useParams();
   const post = getBlogBySlug(slug);
+  const [copied, setCopied] = useState(false);
 
   useSeo({
     title: post ? post.title : 'Article Not Found | Recursor',
@@ -132,6 +134,18 @@ export default function BlogDetail() {
               <p className="text-base sm:text-lg text-slate-600 leading-relaxed">
                 {post.excerpt}
               </p>
+            )}
+
+            {post.image && (
+              <div className="mt-8 overflow-hidden rounded-2xl border border-slate-200/80 bg-slate-50">
+                <img
+                  src={post.image}
+                  alt={post.imageAlt || post.h1}
+                  width={1200}
+                  height={630}
+                  className="w-full h-auto object-cover"
+                />
+              </div>
             )}
           </div>
         </header>
@@ -280,6 +294,64 @@ export default function BlogDetail() {
                 </section>
               );
             })}
+
+            {post.externalReferences && post.externalReferences.length > 0 && (
+              <section className="pt-6 border-t border-slate-200/80 space-y-3">
+                <h2 className="text-lg font-bold text-slate-900">Sources &amp; Authoritative References</h2>
+                <ul className="space-y-2 text-sm">
+                  {post.externalReferences.map((ref) => (
+                    <li key={ref.url}>
+                      <a
+                        href={ref.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 text-primary hover:underline"
+                      >
+                        <span>{ref.label}</span>
+                        <ExternalLink size={13} aria-hidden="true" />
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
+
+            {/* Social Sharing */}
+            <div className="pt-6 border-t border-slate-200/80 flex flex-wrap items-center justify-between gap-3">
+              <span className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-slate-500">
+                <Share2 size={14} aria-hidden="true" />
+                Share this article
+              </span>
+              <div className="flex flex-wrap items-center gap-2">
+                <a
+                  href={`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(`${SITE_URL}${post.path}`)}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-xs font-semibold px-3.5 py-1.5 rounded-full bg-slate-50 border border-slate-200 text-slate-700 hover:border-primary hover:text-primary transition-colors"
+                >
+                  LinkedIn
+                </a>
+                <a
+                  href={`https://twitter.com/intent/tweet?url=${encodeURIComponent(`${SITE_URL}${post.path}`)}&text=${encodeURIComponent(post.h1)}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-xs font-semibold px-3.5 py-1.5 rounded-full bg-slate-50 border border-slate-200 text-slate-700 hover:border-primary hover:text-primary transition-colors"
+                >
+                  X (Twitter)
+                </a>
+                <button
+                  type="button"
+                  onClick={() => {
+                    navigator.clipboard?.writeText(`${SITE_URL}${post.path}`);
+                    setCopied(true);
+                    setTimeout(() => setCopied(false), 2000);
+                  }}
+                  className="text-xs font-semibold px-3.5 py-1.5 rounded-full bg-slate-50 border border-slate-200 text-slate-700 hover:border-primary hover:text-primary transition-colors cursor-pointer"
+                >
+                  {copied ? 'Link Copied' : 'Copy Link'}
+                </button>
+              </div>
+            </div>
           </div>
 
           {/* Associated Services & Case Studies */}
