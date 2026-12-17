@@ -33,8 +33,7 @@ export default function BlogDetail() {
             headline: post.h1,
             description: post.description,
             image: DEFAULT_OG_IMAGE,
-            datePublished: post.publishedAt,
-            dateModified: post.publishedAt,
+            ...(post.publishedAt ? { datePublished: post.publishedAt, dateModified: post.publishedAt } : {}),
             author: {
               '@type': 'Organization',
               name: 'Recursor Technologies',
@@ -109,10 +108,12 @@ export default function BlogDetail() {
               <span className="bg-blue-50 text-primary font-semibold px-3 py-1 rounded-full">
                 {post.category}
               </span>
-              <span className="inline-flex items-center gap-1.5">
-                <Calendar size={13} aria-hidden="true" />
-                <time dateTime={post.publishedAt}>{post.publishedAt}</time>
-              </span>
+              {post.publishedAt && (
+                <span className="inline-flex items-center gap-1.5">
+                  <Calendar size={13} aria-hidden="true" />
+                  <time dateTime={post.publishedAt}>{post.publishedAt}</time>
+                </span>
+              )}
               <span className="inline-flex items-center gap-1.5">
                 <Clock size={13} aria-hidden="true" />
                 {post.readTime}

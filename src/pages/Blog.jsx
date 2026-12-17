@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, BookOpen, ChevronRight, Sparkles } from 'lucide-react';
 import { blogPosts } from '../data/blogData';
@@ -5,6 +6,13 @@ import { servicesData } from '../data/servicesData';
 import { useSeo, SITE_URL } from '../utils/seo';
 
 export default function Blog() {
+  const [activeCategory, setActiveCategory] = useState('All');
+  const categories = ['All', ...new Set(blogPosts.map((post) => post.category))];
+  const filteredPosts =
+    activeCategory === 'All'
+      ? blogPosts
+      : blogPosts.filter((post) => post.category === activeCategory);
+
   useSeo({
     title: 'Engineering & IT Blog | Recursor Technologies Lucknow',
     description:
@@ -58,9 +66,28 @@ export default function Blog() {
 
       <section className="py-14 md:py-18">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 mb-8">Latest Articles</h2>
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8">
+            <h2 className="text-2xl sm:text-3xl font-bold text-slate-900">Latest Articles</h2>
+            <div className="flex flex-wrap items-center gap-1.5">
+              {categories.map((cat) => (
+                <button
+                  key={cat}
+                  type="button"
+                  onClick={() => setActiveCategory(cat)}
+                  aria-pressed={activeCategory === cat}
+                  className={`px-3.5 py-1.5 rounded-full text-xs font-semibold transition-colors cursor-pointer ${
+                    activeCategory === cat
+                      ? 'bg-primary text-white shadow-xs'
+                      : 'bg-white border border-slate-200 text-slate-600 hover:border-primary hover:text-primary'
+                  }`}
+                >
+                  {cat}
+                </button>
+              ))}
+            </div>
+          </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {blogPosts.map((post) => (
+            {filteredPosts.map((post) => (
               <article
                 key={post.slug}
                 className="bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-8 shadow-xs flex flex-col justify-between"
