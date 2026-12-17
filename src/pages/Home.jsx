@@ -379,7 +379,7 @@ export default function Home() {
               What We Build & Engineer
             </h2>
             <p className="text-slate-500 max-w-2xl mx-auto text-sm sm:text-base leading-relaxed">
-              Explore our production software engineering capabilities alongside enterprise AI architectures designed for measurable commercial impact.
+              Recursor Technologies delivers custom software solutions, business software solutions, software consulting, and digital transformation services—from IT solutions for small businesses to software development services in Uttar Pradesh and worldwide.
             </p>
 
             {/* Toggle Tabs */}

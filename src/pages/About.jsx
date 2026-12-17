@@ -108,7 +108,7 @@ export default function About() {
                 At Recursor Technologies, a software development company and IT consultancy in Lucknow, India, we believe that the internet is the most powerful tool for business growth in human history. Yet, too many companies are held back by slow, outdated, and uninspired digital infrastructure.
               </p>
               <p className="text-sm sm:text-base text-slate-500 leading-relaxed mb-6 md:mb-8">
-                Our mission is simple: <strong className="text-slate-900 font-semibold">We don't just build websites; we architect digital growth platforms.</strong> By combining cutting-edge software engineering with strategic digital insights, we build digital assets that help businesses grow and succeed online.
+                Our mission is simple: <strong className="text-slate-900 font-semibold">We don't just build websites; we architect digital growth platforms.</strong> Through enterprise software development, digital transformation services, and reliable software development services in Uttar Pradesh, we build digital assets that help businesses modernize and scale.
               </p>
 
               <div className="grid grid-cols-2 gap-4 pt-6 border-t border-slate-100">

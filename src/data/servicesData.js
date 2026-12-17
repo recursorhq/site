@@ -13,7 +13,7 @@ export const servicesData = [
     heroSubtitle:
       'Recursor Technologies provides practical IT consultancy in Lucknow for startups, institutions, and growing enterprises—turning complex technology decisions into clear, maintainable software roadmaps.',
     whatIsIt:
-      'IT consultancy is the practice of aligning technology architecture, software investments, and engineering execution with measurable business goals. Rather than selling one-size-fits-all templates, Recursor evaluates your current workflows, data systems, security posture, and team capacity to design a practical technical blueprint.',
+      'IT consultancy is the practice of aligning software consulting, digital transformation services, and business software solutions with measurable business goals. Rather than selling one-size-fits-all templates, Recursor evaluates your current workflows, data systems, security posture, and team capacity to design a practical technical blueprint.',
     problemsSolved: [
       'Unclear software roadmaps, scope creep, and unpredictable vendor timelines.',
       'Disconnected spreadsheets, manual processes, and legacy systems that slow operations.',
@@ -39,7 +39,10 @@ export const servicesData = [
       { path: '/ai-integration', label: 'AI Integration Services', desc: 'Embed private LLM workflows and enterprise knowledge search into your stack.' },
       { path: '/business-automation', label: 'Business Automation Services', desc: 'Eliminate repetitive manual tasks across teams and tools.' },
     ],
-    relatedBlogSlugs: ['how-to-choose-it-consultancy-in-lucknow'],
+    relatedBlogSlugs: [
+      'how-to-choose-it-consultancy-in-lucknow',
+      'digital-transformation-and-business-process-optimization',
+    ],
     faqs: [
       {
         question: 'What does an IT consultancy engagement with Recursor include?',
@@ -69,7 +72,7 @@ export const servicesData = [
     heroSubtitle:
       'As a full-cycle software development company in Lucknow, Recursor builds reliable web applications, SaaS platforms, backend APIs, and cross-platform mobile software engineered for long-term maintainability.',
     whatIsIt:
-      'End-to-end software development covers the complete lifecycle of planning, designing, coding, testing, deploying, and maintaining production applications. We build systems that handle real operational workloads—from university assessment portals to real-time transit tracking.',
+      'End-to-end software development covers the complete lifecycle of enterprise software development, SaaS application development, custom ERP development, and custom software solutions. As a provider of software development services in Uttar Pradesh and beyond, we build systems that handle real operational workloads—from university assessment portals to real-time transit tracking.',
     problemsSolved: [
       'Fragile off-the-shelf tools that cannot adapt to your organization’s actual workflows.',
       'Slow, monolithic applications that fail under concurrent users or lack mobile support.',
@@ -98,6 +101,7 @@ export const servicesData = [
     relatedBlogSlugs: [
       'how-to-choose-it-consultancy-in-lucknow',
       'custom-software-vs-off-the-shelf-for-growing-businesses',
+      'saas-application-development-guide-for-businesses',
     ],
     faqs: [
       {
@@ -128,7 +132,7 @@ export const servicesData = [
     heroSubtitle:
       'Recursor is a web development company in Lucknow crafting high-speed corporate websites, interactive web applications, and conversion-focused e-commerce platforms built with clean code and technical SEO.',
     whatIsIt:
-      'Modern web development combines responsive UI/UX design, semantic HTML architecture, fast frontend engineering, and technical SEO so your website loads quickly on mobile networks, ranks clearly in search engines, and converts visitors into inquiries.',
+      'Modern web application development combines responsive UI/UX design, semantic HTML architecture, and technical SEO to deliver scalable web applications and SaaS application development platforms that load quickly on mobile networks, rank clearly in search engines, and convert visitors into inquiries.',
     problemsSolved: [
       'Slow, bloated websites that lose mobile visitors and struggle in Google search rankings.',
       'Outdated designs that fail to build trust with prospective customers and dealers.',
@@ -154,7 +158,10 @@ export const servicesData = [
       { path: '/software-development', label: 'Software Development Company in Lucknow', desc: 'Full-stack web portals, APIs, and cloud systems.' },
       { path: '/it-consultancy-lucknow', label: 'IT Consultancy in Lucknow', desc: 'Technical audits, replatforming, and SEO architecture.' },
     ],
-    relatedBlogSlugs: ['what-makes-a-fast-seo-ready-business-website'],
+    relatedBlogSlugs: [
+      'what-makes-a-fast-seo-ready-business-website',
+      'saas-application-development-guide-for-businesses',
+    ],
     faqs: [
       {
         question: 'Are your websites mobile-friendly and SEO-ready?',
@@ -184,7 +191,7 @@ export const servicesData = [
     heroSubtitle:
       'Recursor delivers custom software development tailored to your exact operational workflows—replacing rigid spreadsheets and fragmented tools with secure, scalable applications you own completely.',
     whatIsIt:
-      'Custom software development is the design and engineering of bespoke applications built specifically around your organization’s rules, permissions, data models, and integrations—rather than forcing your team to adapt to generic SaaS constraints.',
+      'Custom software development delivers tailored custom software solutions—including CRM software development, custom ERP development, and inventory management systems—built around your organization’s rules, permissions, and business process optimization goals rather than generic SaaS constraints.',
     problemsSolved: [
       'Teams juggling multiple spreadsheets, WhatsApp threads, and disconnected tools.',
       'Per-seat SaaS licensing costs that grow disproportionately as your team expands.',
@@ -210,7 +217,10 @@ export const servicesData = [
       { path: '/business-automation', label: 'Business Automation Services', desc: 'Connect your custom software with automated operational workflows.' },
       { path: '/it-consultancy-lucknow', label: 'IT Consultancy in Lucknow', desc: 'Validate system architecture and project scope before building.' },
     ],
-    relatedBlogSlugs: ['custom-software-vs-off-the-shelf-for-growing-businesses'],
+    relatedBlogSlugs: [
+      'custom-software-vs-off-the-shelf-for-growing-businesses',
+      'custom-erp-and-crm-software-development-guide',
+    ],
     faqs: [
       {
         question: 'When is custom software better than off-the-shelf SaaS?',
@@ -240,7 +250,7 @@ export const servicesData = [
     heroSubtitle:
       'Recursor provides production-grade AI integration services—embedding private knowledge search (RAG), document intelligence, and deterministic LLM workflows directly into your existing software and databases.',
     whatIsIt:
-      'AI integration connects large language models, machine learning models, and vector search directly to your business applications and internal data—with strict guardrails, access controls, and predictable output schemas.',
+      'AI integration delivers AI-powered business solutions and AI-powered automation by connecting large language models, machine learning models, and vector search directly to your business applications and internal data—with strict guardrails, access controls, and predictable output schemas.',
     problemsSolved: [
       'Employees spending hours searching across scattered PDFs, SOPs, and internal documents.',
       'Manual data entry from invoices, resumes, forms, and scanned documents.',
@@ -266,7 +276,10 @@ export const servicesData = [
       { path: '/it-consultancy-lucknow', label: 'IT Consultancy in Lucknow', desc: 'Assess AI readiness, data privacy, and ROI before implementation.' },
       { path: '/custom-software-development', label: 'Custom Software Development', desc: 'Build custom interfaces and APIs around your AI workflows.' },
     ],
-    relatedBlogSlugs: ['practical-ai-integration-and-workflow-automation-guide'],
+    relatedBlogSlugs: [
+      'practical-ai-integration-and-workflow-automation-guide',
+      'ai-powered-automation-for-small-businesses',
+    ],
     faqs: [
       {
         question: 'Is our company data used to train public AI models?',
@@ -296,7 +309,7 @@ export const servicesData = [
     heroSubtitle:
       'Recursor delivers practical business automation services that connect your forms, databases, notifications, and internal tools—eliminating repetitive manual work and reducing operational errors.',
     whatIsIt:
-      'Business automation replaces manual copy-pasting, email chasing, and repetitive spreadsheet updates with reliable event-driven software workflows, API integrations, and scheduled background jobs.',
+      'Business automation combines workflow automation, AI-powered automation, and business process optimization to replace manual copy-pasting, email chasing, and repetitive spreadsheet updates across inventory management systems, CRMs, and internal portals.',
     problemsSolved: [
       'Leads, orders, or leave requests getting lost in manual email threads or spreadsheets.',
       'Staff spending hours copying data between forms, CRMs, billing tools, and dashboards.',
@@ -322,7 +335,11 @@ export const servicesData = [
       { path: '/custom-software-development', label: 'Custom Software Development', desc: 'Build custom approval portals and internal operations dashboards.' },
       { path: '/it-solutions-small-businesses', label: 'IT Solutions for Small Businesses', desc: 'Streamline daily operations for lean, growing teams.' },
     ],
-    relatedBlogSlugs: ['practical-ai-integration-and-workflow-automation-guide'],
+    relatedBlogSlugs: [
+      'practical-ai-integration-and-workflow-automation-guide',
+      'ai-powered-automation-for-small-businesses',
+      'digital-transformation-and-business-process-optimization',
+    ],
     faqs: [
       {
         question: 'Which workflows are best to automate first?',
@@ -352,7 +369,7 @@ export const servicesData = [
     heroSubtitle:
       'Recursor provides practical, fixed-scope IT solutions for small businesses—helping local companies, clinics, retailers, and growing teams establish a credible web presence and streamline daily operations.',
     whatIsIt:
-      'Small business IT solutions bundle the essential digital building blocks—a fast, search-optimized website, lead capture, lightweight custom tools, workflow automation, and ongoing technical support—without enterprise complexity or bloated retainers.',
+      'Small business IT solutions bundle essential business software solutions—a fast, search-optimized website, lead capture, lightweight CRM software development, workflow automation, and ongoing technical support—without enterprise complexity or bloated retainers.',
     problemsSolved: [
       'Invisible or outdated websites that fail to appear in local Lucknow and regional searches.',
       'Missed customer inquiries due to broken contact forms or unorganized follow-ups.',
@@ -381,6 +398,7 @@ export const servicesData = [
     relatedBlogSlugs: [
       'custom-software-vs-off-the-shelf-for-growing-businesses',
       'what-makes-a-fast-seo-ready-business-website',
+      'ai-powered-automation-for-small-businesses',
     ],
     faqs: [
       {

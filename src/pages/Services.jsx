@@ -236,7 +236,7 @@ export default function Services() {
           <div className="text-center mb-10">
             <h2 className="text-3xl sm:text-4xl font-bold text-slate-900 mb-3">Specialized Capabilities & Disciplines</h2>
             <p className="text-slate-500 max-w-2xl mx-auto text-sm sm:text-base leading-relaxed mb-8">
-              Explore our full-lifecycle engineering practices designed to transform complex business challenges into reliable, high-velocity digital products.
+              Explore our full-lifecycle software consulting, custom software solutions, web application development, and business software solutions designed to turn complex challenges into reliable digital products.
             </p>
 
             {/* Toggle Tabs matching Homepage */}
