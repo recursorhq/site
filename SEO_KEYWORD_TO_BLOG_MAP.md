@@ -1,0 +1,39 @@
+# SEO Keyword-to-Blog Mapping — Recursor Technologies
+
+**Total workbook entries processed:** 27  
+**Exact/near-duplicate entries consolidated:** 20  
+**Distinct informational/evaluative article intents created:** 7  
+
+> Note: Search volume and keyword difficulty metrics are not fabricated because no external keyword tool API is connected. All 27 entries are mapped below without keyword cannibalization against existing service pages or existing blogs.
+
+## 1. Keyword-to-Article Mapping Table
+
+| # | Original Keyword | Normalized Keyword | Classification | Assigned Article Slug | Search Intent | Topic Cluster | Existing Page / Cannibalization Notes |
+|---|---|---|---|---|---|---|---|
+| 1 | `IT consultancy in Lucknow` | `it consultancy in lucknow` | Secondary | `/blog/it-consulting-and-software-consultancy-guide-lucknow` | Evaluative / Informational | IT Consulting (Lucknow) | Commercial intent served by `/it-consultancy-lucknow`; blog covers engagement models & ROI |
+| 2 | `software development company in Lucknow` | `software development company in lucknow` | Secondary | `/blog/software-development-services-lucknow-planning-guide` | Evaluative / Informational | Software Development (Lucknow) | Commercial intent served by `/software-development`; blog covers project planning & budgeting |
+| 3 | `custom software development India` | `custom software development india` | **Primary** | `/blog/custom-software-development-india-architecture-guide` | Informational / Evaluative | Custom Software (India) | Complements `/custom-software-development` with India-wide architecture & IP guidance |
+| 4 | `AI integration services for businesses` | `ai integration services for businesses` | **Primary** | `/blog/ai-integration-and-business-process-automation-india` | Informational / Evaluative | AI & Automation | Complements `/ai-integration` with enterprise architecture & ROI framing |
+| 5 | `business process automation services` | `business process automation services` | Secondary | `/blog/ai-integration-and-business-process-automation-india` | Informational / Evaluative | AI & Automation | Complements `/business-automation` |
+| 6 | `IT consultancy in Lucknow` | `it consultancy in lucknow` | Secondary (Exact dup of #1) | `/blog/it-consulting-and-software-consultancy-guide-lucknow` | Evaluative / Informational | IT Consulting (Lucknow) | Consolidated with #1 |
+| 7 | `Best IT consulting services Lucknow` | `best it consulting services lucknow` | Secondary (Near-dup) | `/blog/it-consulting-and-software-consultancy-guide-lucknow` | Evaluative / Informational | IT Consulting (Lucknow) | Consolidated to avoid cannibalization |
+| 8 | `Software development company Lucknow` | `software development company lucknow` | Secondary (Near-dup of #2) | `/blog/software-development-services-lucknow-planning-guide` | Evaluative / Informational | Software Development (Lucknow) | Consolidated with #2 |
+| 9 | `IT infrastructure services Lucknow` | `it infrastructure services lucknow` | **Primary** | `/blog/it-infrastructure-and-managed-it-services-lucknow` | Informational / Educational | IT Infrastructure & MSP | Educational guide; distinguishes general MSP/infra from Recursor's cloud/software services |
+| 10 | `Digital transformation consultants Lucknow` | `digital transformation consultants lucknow` | Secondary | `/blog/digital-transformation-services-lucknow` | Evaluative / Informational | Digital Transformation | Consolidated into Digital Transformation Lucknow guide |
+| 11 | `best IT consulting company Lucknow` | `best it consulting company lucknow` | Secondary (Near-dup) | `/blog/it-consulting-and-software-consultancy-guide-lucknow` | Evaluative / Informational | IT Consulting (Lucknow) | Consolidated with #1/#7 |
+| 12 | `software development services Lucknow` | `software development services lucknow` | **Primary** | `/blog/software-development-services-lucknow-planning-guide` | Evaluative / Informational | Software Development (Lucknow) | Distinct planning/scoping angle complementing `/software-development` |
+| 13 | `IT solution provider Lucknow` | `it solution provider lucknow` | Secondary | `/blog/software-development-services-lucknow-planning-guide` | Evaluative / Informational | Software Development (Lucknow) | Consolidated into Lucknow software & IT services guide |
+| 14 | `Software consultancy Lucknow` | `software consultancy lucknow` | Secondary | `/blog/it-consulting-and-software-consultancy-guide-lucknow` | Evaluative / Informational | IT Consulting (Lucknow) | Consolidated into IT consulting guide |
+| 15 | `Digital transformation services Lucknow` | `digital transformation services lucknow` | **Primary** | `/blog/digital-transformation-services-lucknow` | Evaluative / Informational | Digital Transformation | Covers roadmap, legacy modernization & process change |
+| 16 | `best IT services Lucknow` | `best it services lucknow` | Secondary | `/blog/software-development-services-lucknow-planning-guide` | Evaluative / Informational | Software Development (Lucknow) | Consolidated with #12/#13 |
+| 17 | `IT consulting firm Lucknow` | `it consulting firm lucknow` | **Primary** | `/blog/it-consulting-and-software-consultancy-guide-lucknow` | Evaluative / Informational | IT Consulting (Lucknow) | Distinct from `/blog/how-to-choose-it-consultancy-in-lucknow` checklist |
+| 18 | `Best IT consulting company Lucknow` | `best it consulting company lucknow` | Secondary (Exact dup of #11) | `/blog/it-consulting-and-software-consultancy-guide-lucknow` | Evaluative / Informational | IT Consulting (Lucknow) | Consolidated with #11 |
+| 19 | `Software development services Lucknow` | `software development services lucknow` | Secondary (Exact dup of #12) | `/blog/software-development-services-lucknow-planning-guide` | Evaluative / Informational | Software Development (Lucknow) | Consolidated with #12 |
+| 20 | `IT solutions provider Lucknow` | `it solutions provider lucknow` | Secondary (Near-dup of #13) | `/blog/software-development-services-lucknow-planning-guide` | Evaluative / Informational | Software Development (Lucknow) | Consolidated with #13 |
+| 21 | `digital transformation consultants Lucknow` | `digital transformation consultants lucknow` | Secondary (Exact dup of #10) | `/blog/digital-transformation-services-lucknow` | Evaluative / Informational | Digital Transformation | Consolidated with #10 |
+| 22 | `Best software development company in Lucknow` | `best software development company in lucknow` | Secondary (Near-dup of #2) | `/blog/software-development-services-lucknow-planning-guide` | Evaluative / Informational | Software Development (Lucknow) | Consolidated with #2 |
+| 23 | `Cyber security consulting Lucknow` | `cyber security consulting lucknow` | **Primary** | `/blog/cyber-security-consulting-lucknow-business-guide` | Informational / Educational | Security & Governance | Educational guide; distinguishes general cybersecurity consulting from Recursor's app security |
+| 24 | `software development company Lucknow` | `software development company lucknow` | Secondary (Exact dup of #8) | `/blog/software-development-services-lucknow-planning-guide` | Evaluative / Informational | Software Development (Lucknow) | Consolidated with #8 |
+| 25 | `digital transformation services Lucknow` | `digital transformation services lucknow` | Secondary (Exact dup of #15) | `/blog/digital-transformation-services-lucknow` | Evaluative / Informational | Digital Transformation | Consolidated with #15 |
+| 26 | `Digital transformation agency Lucknow` | `digital transformation agency lucknow` | Secondary | `/blog/digital-transformation-services-lucknow` | Evaluative / Informational | Digital Transformation | Consolidated with #15 |
+| 27 | `Managed IT services Lucknow` | `managed it services lucknow` | Secondary | `/blog/it-infrastructure-and-managed-it-services-lucknow` | Informational / Educational | IT Infrastructure & MSP | Consolidated with #9 |

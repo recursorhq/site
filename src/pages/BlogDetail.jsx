@@ -33,7 +33,12 @@ export default function BlogDetail() {
             headline: post.h1,
             description: post.description,
             image: DEFAULT_OG_IMAGE,
-            ...(post.publishedAt ? { datePublished: post.publishedAt, dateModified: post.publishedAt } : {}),
+            ...(post.publishedAt
+              ? {
+                  datePublished: post.publishedAt,
+                  dateModified: post.updatedAt || post.publishedAt,
+                }
+              : {}),
             author: {
               '@type': 'Organization',
               name: 'Recursor Technologies',
@@ -112,13 +117,21 @@ export default function BlogDetail() {
                 <span className="inline-flex items-center gap-1.5">
                   <Calendar size={13} aria-hidden="true" />
                   <time dateTime={post.publishedAt}>{post.publishedAt}</time>
+                  {post.updatedAt && post.updatedAt !== post.publishedAt && (
+                    <span className="text-slate-400">· Updated {post.updatedAt}</span>
+                  )}
                 </span>
               )}
               <span className="inline-flex items-center gap-1.5">
                 <Clock size={13} aria-hidden="true" />
                 {post.readTime}
               </span>
-              <span className="text-slate-500">By Recursor Technologies</span>
+              <span className="text-slate-500">
+                By{' '}
+                <a href="https://recursor.in/" className="text-primary hover:underline font-medium">
+                  Recursor Technologies
+                </a>
+              </span>
             </div>
 
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-[1.15] mb-5">
@@ -151,33 +164,58 @@ export default function BlogDetail() {
           </div>
         </header>
 
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16 space-y-8">
-          {/* Auto-derived Table of Contents from H2 headings */}
-          {tocItems.length > 0 && (
-            <nav
-              aria-label="Table of contents"
-              className="bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-7 shadow-xs"
-            >
-              <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-primary mb-3">
-                <List size={15} aria-hidden="true" />
-                <span>Table of Contents</span>
-              </div>
-              <ol className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2 text-sm text-slate-700 list-decimal list-inside">
-                {tocItems.map((item) => (
-                  <li key={item.id}>
-                    <a
-                      href={`#${item.id}`}
-                      className="hover:text-primary hover:underline transition-colors"
-                    >
-                      {item.heading}
-                    </a>
-                  </li>
-                ))}
-              </ol>
-            </nav>
-          )}
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            {/* Sticky Table of Contents Sidebar (Desktop right / Mobile top) */}
+            {tocItems.length > 0 && (
+              <aside className="lg:col-span-4 lg:order-2 lg:sticky lg:top-28 space-y-5">
+                <nav
+                  aria-label="Table of contents"
+                  className="bg-white rounded-2xl border border-slate-200/80 p-6 shadow-xs"
+                >
+                  <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-primary mb-3">
+                    <List size={15} aria-hidden="true" />
+                    <span>Table of Contents</span>
+                  </div>
+                  <ol className="space-y-2 text-sm text-slate-700 list-decimal list-inside">
+                    {tocItems.map((item) => (
+                      <li key={item.id}>
+                        <a
+                          href={`#${item.id}`}
+                          className="hover:text-primary hover:underline transition-colors"
+                        >
+                          {item.heading}
+                        </a>
+                      </li>
+                    ))}
+                  </ol>
+                </nav>
 
-          {/* Article Body */}
+                <div className="hidden lg:block bg-white rounded-2xl border border-slate-200/80 p-6 shadow-xs">
+                  <h2 className="text-sm font-bold text-slate-900 mb-2">
+                    Need engineering guidance?
+                  </h2>
+                  <p className="text-xs text-slate-600 leading-relaxed mb-4">
+                    Discuss your software, web, or AI requirements with{' '}
+                    <a href="https://recursor.in/" className="text-primary font-semibold hover:underline">
+                      Recursor Technologies
+                    </a>{' '}
+                    in Lucknow.
+                  </p>
+                  <Link
+                    to="/contact"
+                    className="inline-flex items-center justify-center gap-1.5 w-full bg-primary text-white text-xs font-semibold px-4 py-2.5 rounded-full hover:bg-blue-900 transition-colors"
+                  >
+                    <span>Schedule a Consultation</span>
+                    <ArrowRight size={13} />
+                  </Link>
+                </div>
+              </aside>
+            )}
+
+            {/* Main Article Column */}
+            <div className={`${tocItems.length > 0 ? 'lg:col-span-8 lg:order-1' : 'lg:col-span-12'} space-y-8`}>
+              {/* Article Body */}
           <div className="bg-white rounded-2xl border border-slate-200/80 p-6 sm:p-10 space-y-10">
             {normalizedSections.map((section) => {
               const sectionId = section.id || slugifyHeading(section.heading);
@@ -419,7 +457,11 @@ export default function BlogDetail() {
                 Planning a software, web, or AI project?
               </h2>
               <p className="text-sm text-slate-600">
-                Talk to Recursor Technologies in Lucknow for clear architecture and fixed-scope delivery.
+                Talk to{' '}
+                <a href="https://recursor.in/" className="text-primary font-semibold hover:underline">
+                  Recursor Technologies
+                </a>{' '}
+                in Lucknow for clear architecture and fixed-scope delivery.
               </p>
             </div>
             <div className="flex flex-wrap items-center gap-3 shrink-0">
@@ -437,6 +479,8 @@ export default function BlogDetail() {
                 <span>Contact Us</span>
                 <ArrowRight size={16} />
               </Link>
+            </div>
+          </div>
             </div>
           </div>
         </div>
