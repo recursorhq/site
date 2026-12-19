@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Mail, Phone, MapPin, HelpCircle, ChevronDown, ChevronUp, Building2, Sparkles, ArrowRight } from 'lucide-react';
+import { Mail, Phone, HelpCircle, ChevronDown, Building2, Sparkles, ArrowRight } from 'lucide-react';
 import ContactForm from '../components/ContactForm';
 import { useSeo, SITE_URL } from '../utils/seo';
 
@@ -8,7 +8,7 @@ export default function Contact() {
   useSeo({
     title: 'Contact Recursor | Software & IT Consultancy Lucknow',
     description:
-      'Contact Recursor Technologies in Lucknow, India for custom software development, web development, mobile apps, and AI consultancy. Get a response within 2 hours.',
+      'Contact Recursor Technologies in Lucknow for custom software, web development, and AI consulting. Request a project quote today.',
     path: '/contact',
     jsonLd: {
       '@context': 'https://schema.org',

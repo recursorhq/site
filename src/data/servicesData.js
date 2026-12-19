@@ -64,7 +64,7 @@ export const servicesData = [
     navLabel: 'Software Development',
     title: 'Software Development Company in Lucknow | Recursor',
     description:
-      'Full-cycle software development company in Lucknow building scalable SaaS platforms, enterprise portals, APIs, and mobile apps with 100% code ownership.',
+      'Software development company in Lucknow building scalable SaaS, web portals, APIs, and mobile apps with full source code ownership.',
     primaryKeyword: 'Software development company in Lucknow',
     badge: 'Software Engineering',
     h1: 'Software Development Company in',
@@ -124,7 +124,7 @@ export const servicesData = [
     navLabel: 'Web Development',
     title: 'Web Development Company in Lucknow | Recursor',
     description:
-      'Web development company in Lucknow building fast, mobile-responsive websites, SaaS web apps, and SEO-ready e-commerce platforms.',
+      'Web development company in Lucknow building fast, mobile-first websites, SaaS web apps, and SEO-ready online stores for growing teams.',
     primaryKeyword: 'Web development company in Lucknow',
     badge: 'Web Engineering & Design',
     h1: 'Web Development Company in',
@@ -301,7 +301,7 @@ export const servicesData = [
     navLabel: 'Business Automation',
     title: 'Business Automation Services | Recursor Technologies',
     description:
-      'Business automation services to eliminate manual data entry, connect CRM/ERP APIs, automate approvals, and streamline operations in Lucknow and globally.',
+      'Business automation services to remove manual data entry, link CRM and ERP APIs, and streamline workflows in Lucknow and globally.',
     primaryKeyword: 'Business automation services',
     badge: 'Workflow Automation',
     h1: 'Business Automation',
