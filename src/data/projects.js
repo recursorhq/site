@@ -200,7 +200,7 @@ export const projectsData = [
   {
     id: "crop-detection",
     name: "CropDetection",
-    shortDescription: "An AI-powered web application designed to help farmers, students, and agriculture enthusiasts identify plants and detect crop diseases using image analysis.",
+    shortDescription: "An AI-powered web app that helps farmers and students identify plants and detect crop diseases from leaf images.",
     image: "https://images.unsplash.com/photo-1586771107445-d3ca888129ff?w=800&q=80",
     category: "AI & ML",
     introduction: "CropDection is an AI-powered web application designed to help farmers, students, and agriculture enthusiasts identify plants and detect crop diseases using image analysis. By simply uploading an image of a plant, the AI analyzes it and provides detailed information about the plant or any detected diseases.",

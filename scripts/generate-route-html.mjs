@@ -320,7 +320,7 @@ function buildRouteMeta() {
   }));
 
   const blogPages = blogPosts.map((post) => {
-    const firstSections = (post.richSections || post.sections || []).slice(0, 2);
+    const firstSections = (post.richSections || post.sections || []).slice(0, 4);
     return {
       path: post.path,
       title: post.title,
@@ -328,11 +328,11 @@ function buildRouteMeta() {
       type: 'article',
       main: {
         h1: post.h1,
-        intro: post.introParagraphs?.length ? post.introParagraphs.slice(0, 2) : [post.excerpt],
+        intro: post.introParagraphs?.length ? post.introParagraphs.slice(0, 3) : [post.excerpt],
         sections: firstSections.map((s) => ({
           heading: s.heading,
-          paragraphs: s.paragraphs ? s.paragraphs.slice(0, 2) : s.body ? [s.body] : [],
-          bullets: s.bullets ? s.bullets.slice(0, 4) : [],
+          paragraphs: s.paragraphs ? s.paragraphs.slice(0, 3) : s.body ? [s.body] : [],
+          bullets: s.bullets ? s.bullets.slice(0, 5) : [],
         })),
         links: [
           ...(post.relatedServices || []).map((s) => ({ path: s.path, label: s.label })),
@@ -345,7 +345,15 @@ function buildRouteMeta() {
 
   const projectPages = projectsData.map((project) => {
     const rawTitle = `${project.name} | Case Study | Recursor`;
-    const title = rawTitle.length > 60 ? `${project.name} | Recursor` : rawTitle;
+    const title =
+      rawTitle.length <= 60
+        ? rawTitle
+        : `${project.name} | Recursor`.length <= 60
+          ? `${project.name} | Recursor`
+          : `${project.name.slice(0, 44).trim()} | Recursor`;
+    const shortHeadingName = project.name.length > 35 ? 'Project' : project.name;
+    const allFeatures = project.features ? Object.values(project.features).flat() : [];
+    const extraBullets = [...(project.realTime || []), ...(project.security || [])].slice(0, 6);
     return {
       path: `/our-work/${project.id}`,
       title,
@@ -356,17 +364,17 @@ function buildRouteMeta() {
         intro: [project.shortDescription, project.introduction].filter(Boolean),
         sections: [
           {
-            heading: `${project.name} Overview & Impact`,
+            heading: `${shortHeadingName} Overview & Impact`,
             paragraphs: [
               project.conclusion ||
                 `Built by Recursor Technologies under our ${project.category} practice for reliable day-to-day use.`,
             ],
-            bullets: project.impact ? project.impact.slice(0, 4) : [],
+            bullets: project.impact ? project.impact.slice(0, 6) : [],
           },
           {
-            heading: `Key Features Built for ${project.name}`,
+            heading: `Key Features Built for ${shortHeadingName}`,
             paragraphs: ['Core features planned, built, and tested for real users.'],
-            bullets: project.features ? Object.values(project.features).flat().slice(0, 5) : [],
+            bullets: [...allFeatures.slice(0, 8), ...extraBullets],
           },
         ],
         links: [

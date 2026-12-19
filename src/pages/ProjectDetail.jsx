@@ -9,7 +9,13 @@ export default function ProjectDetail() {
   const project = projectsData.find(p => p.id === id);
 
   const rawTitle = project ? `${project.name} | Case Study | Recursor` : 'Project Not Found | Recursor';
-  const seoTitle = rawTitle.length > 60 ? `${project.name} | Recursor` : rawTitle;
+  const shortName = project && project.name.length > 44 ? `${project.name.slice(0, 44).trim()}` : project?.name;
+  const seoTitle =
+    rawTitle.length <= 60
+      ? rawTitle
+      : `${project.name} | Recursor`.length <= 60
+        ? `${project.name} | Recursor`
+        : `${shortName} | Recursor`;
 
   useSeo({
     title: seoTitle,

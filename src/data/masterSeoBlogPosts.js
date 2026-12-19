@@ -296,7 +296,7 @@ export const masterSeoBlogPosts = [
   {
     slug: 'ai-integration-and-business-process-automation-india',
     path: '/blog/ai-integration-and-business-process-automation-india',
-    title: 'AI Integration Services for Businesses & Automation | Recursor',
+    title: 'AI Integration & Process Automation Guide | Recursor',
     description:
       'Learn how AI integration services for businesses combine with business process automation services to streamline document workflows and support.',
     category: 'AI & Automation',
@@ -385,7 +385,7 @@ export const masterSeoBlogPosts = [
     path: '/blog/digital-transformation-services-lucknow',
     title: 'Digital Transformation Services Lucknow: SME Roadmap',
     description:
-      'Practical guide to digital transformation services in Lucknow—modernizing legacy workflows, unifying data, and choosing digital transformation consultants.',
+      'Guide to digital transformation services in Lucknow—modernizing legacy workflows, unifying data, and planning phased rollouts.',
     category: 'Digital Transformation',
     readTime: '7 min read',
     publishedAt: '2026-12-19',
@@ -565,7 +565,7 @@ export const masterSeoBlogPosts = [
     path: '/blog/cyber-security-consulting-lucknow-business-guide',
     title: 'Cyber Security Consulting Lucknow: App Security Guide',
     description:
-      'Educational guide to cyber security consulting in Lucknow—protecting web apps, HTTPS/CSP headers, RBAC, and choosing security vs. engineering partners.',
+      'Guide to cyber security consulting in Lucknow covering HTTPS, CSP headers, RBAC, and choosing security vs. engineering teams.',
     category: 'Security & Governance',
     readTime: '7 min read',
     publishedAt: '2026-12-19',

@@ -2,8 +2,8 @@ export const packageBlogPosts = [
   {
     "slug": "website-development-cost-in-india",
     "path": "/blog/website-development-cost-in-india",
-    "title": "Website Development Cost in India 2027: Complete Pricing Guide",
-    "description": "Understand the factors that influence website development cost in India in 2027, including website type, design, features, integrations, hosting and maintenance.",
+    "title": "Website Development Cost in India 2027 | Recursor",
+    "description": "Learn what shapes website development cost in India in 2027, including site type, design, features, hosting, and ongoing support.",
     "category": "Web Development",
     "readTime": "3 min read",
     "publishedAt": null,
