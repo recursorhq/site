@@ -1,4 +1,6 @@
-export const servicesData = [
+import { extraServicesData } from './extraServicesData.js';
+
+const baseServicesData = [
   {
     slug: 'it-consultancy-lucknow',
     path: '/it-consultancy-lucknow',
@@ -416,5 +418,7 @@ export const servicesData = [
     ],
   },
 ];
+
+export const servicesData = [...baseServicesData, ...extraServicesData];
 
 export const getServiceBySlug = (slug) => servicesData.find((s) => s.slug === slug);

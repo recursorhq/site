@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { servicesData } from '../src/data/servicesData.js';
+import { locationsData } from '../src/data/locationsData.js';
 import { blogPosts } from '../src/data/blogData.js';
 import { projectsData } from '../src/data/projects.js';
 
@@ -386,7 +387,37 @@ function buildRouteMeta() {
     };
   });
 
-  return [...staticPages, ...servicePages, ...blogPages, ...projectPages];
+  const locationPages = locationsData.map((loc) => ({
+    path: loc.path,
+    title: loc.title,
+    description: loc.description,
+    type: 'website',
+    main: {
+      h1: `${loc.h1} ${loc.h1Highlight}`,
+      intro: [loc.heroSubtitle, loc.overview],
+      sections: [
+        {
+          heading: `How We Work With ${loc.navLabel} Businesses`,
+          paragraphs: [loc.badge],
+          bullets: loc.useCases,
+        },
+        {
+          heading: `Services Available for ${loc.navLabel}`,
+          paragraphs: [
+            `Explore software engineering, web development, and AI integration services available for organizations in ${loc.navLabel}, Uttar Pradesh.`,
+          ],
+          bullets: loc.services.map((s) => `${s.label}: ${s.desc}`),
+        },
+      ],
+      links: [
+        ...loc.services.map((s) => ({ path: s.path, label: s.label })),
+        ...(loc.relatedBlogPaths || []).map((b) => ({ path: b.path, label: b.label })),
+        { path: '/contact', label: 'Contact Recursor Technologies' },
+      ],
+    },
+  }));
+
+  return [...staticPages, ...servicePages, ...locationPages, ...blogPages, ...projectPages];
 }
 
 function applyRouteMetadata(baseHtml, route) {

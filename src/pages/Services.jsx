@@ -569,6 +569,10 @@ export default function Services() {
             <Link to="/software-development" className="text-primary hover:underline">Software Development</Link>
             <Link to="/web-development" className="text-primary hover:underline">Web Development</Link>
             <Link to="/custom-software-development" className="text-primary hover:underline">Custom Software</Link>
+            <Link to="/services/crm-development" className="text-primary hover:underline">CRM Development</Link>
+            <Link to="/services/erp-development" className="text-primary hover:underline">ERP Development</Link>
+            <Link to="/services/inventory-management-software" className="text-primary hover:underline">Inventory Software</Link>
+            <Link to="/services/web-application-development" className="text-primary hover:underline">Web Applications</Link>
             <Link to="/ai-integration" className="text-primary hover:underline">AI Integration</Link>
             <Link to="/business-automation" className="text-primary hover:underline">Business Automation</Link>
             <Link to="/it-solutions-small-businesses" className="text-primary hover:underline">Small Business IT</Link>

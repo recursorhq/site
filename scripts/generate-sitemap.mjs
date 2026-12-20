@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { servicesData } from '../src/data/servicesData.js';
+import { locationsData } from '../src/data/locationsData.js';
 import { blogPosts } from '../src/data/blogData.js';
 import { projectsData } from '../src/data/projects.js';
 
@@ -25,6 +26,13 @@ function buildEntries() {
     lastmod: TODAY,
   }));
 
+  const locations = locationsData.map((l) => ({
+    path: l.path,
+    changefreq: 'monthly',
+    priority: '0.8',
+    lastmod: TODAY,
+  }));
+
   const blogs = blogPosts.map((b) => ({
     path: b.path,
     changefreq: 'monthly',
@@ -39,7 +47,7 @@ function buildEntries() {
     lastmod: TODAY,
   }));
 
-  return [...core, ...services, ...blogs, ...projects];
+  return [...core, ...services, ...locations, ...blogs, ...projects];
 }
 
 function renderSitemap(entries) {

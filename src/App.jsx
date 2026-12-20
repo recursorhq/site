@@ -3,6 +3,7 @@ import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Layout from './components/Layout';
 import Home from './pages/Home';
 import { servicesData } from './data/servicesData';
+import { locationsData } from './data/locationsData';
 
 const Services = lazy(() => import('./pages/Services'));
 const About = lazy(() => import('./pages/About'));
@@ -11,6 +12,7 @@ const OurWork = lazy(() => import('./pages/OurWork'));
 const ProjectDetail = lazy(() => import('./pages/ProjectDetail'));
 const ProjectJourney = lazy(() => import('./pages/ProjectJourney'));
 const ServiceDetail = lazy(() => import('./pages/ServiceDetail'));
+const LocationPage = lazy(() => import('./pages/LocationPage'));
 const Blog = lazy(() => import('./pages/Blog'));
 const BlogDetail = lazy(() => import('./pages/BlogDetail'));
 const NotFound = lazy(() => import('./pages/NotFound'));
@@ -41,8 +43,15 @@ function App() {
             {servicesData.map((svc) => (
               <Route
                 key={svc.slug}
-                path={svc.slug}
+                path={svc.path.replace(/^\/+/, '')}
                 element={<ServiceDetail slug={svc.slug} />}
+              />
+            ))}
+            {locationsData.map((loc) => (
+              <Route
+                key={loc.slug}
+                path={loc.slug}
+                element={<LocationPage slug={loc.slug} />}
               />
             ))}
             <Route path="*" element={<NotFound />} />

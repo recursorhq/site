@@ -16,9 +16,20 @@ const footerServices = [
   { path: '/software-development', label: 'Software Development' },
   { path: '/web-development', label: 'Web Development' },
   { path: '/custom-software-development', label: 'Custom Software' },
+  { path: '/services/crm-development', label: 'CRM Development' },
+  { path: '/services/erp-development', label: 'ERP Development' },
+  { path: '/services/inventory-management-software', label: 'Inventory Software' },
+  { path: '/services/web-application-development', label: 'Web Applications' },
   { path: '/ai-integration', label: 'AI Integration' },
   { path: '/business-automation', label: 'Business Automation' },
   { path: '/it-solutions-small-businesses', label: 'Small Business IT' },
+];
+
+const footerLocations = [
+  { path: '/it-company-in-lucknow', label: 'Lucknow (HQ)' },
+  { path: '/software-company-in-sitapur', label: 'Sitapur' },
+  { path: '/software-company-in-biswan', label: 'Biswan' },
+  { path: '/it-company-in-azamgarh', label: 'Azamgarh' },
 ];
 
 export default function Footer({ onOpenQuote }) {
@@ -45,6 +56,14 @@ export default function Footer({ onOpenQuote }) {
             <div className="flex items-center gap-2 mt-4 text-sm text-slate-500">
               <MapPin size={15} className="text-primary shrink-0" />
               <span>Lucknow, India</span>
+            </div>
+            <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 mt-2 text-xs text-slate-500">
+              <span className="font-medium text-slate-600">Service Areas:</span>
+              {footerLocations.map((loc) => (
+                <Link key={loc.path} to={loc.path} className="hover:text-primary transition-colors">
+                  {loc.label}
+                </Link>
+              ))}
             </div>
             
             {/* Social Icons */}
