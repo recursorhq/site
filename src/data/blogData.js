@@ -5,6 +5,8 @@ import { packageBlogPosts } from './packageBlogPosts.js';
 import { masterSeoBlogPosts } from './masterSeoBlogPosts.js';
 import { upLocalBlogPosts } from './upLocalBlogPosts.js';
 import { upStrategyBlogPosts } from './upStrategyBlogPosts.js';
+import { alsoAskedLocalDrafts } from './alsoAskedLocalDrafts.js';
+import { alsoAskedBusinessDrafts } from './alsoAskedBusinessDrafts.js';
 
 const baseBlogPosts = [
   {
@@ -153,6 +155,10 @@ const baseBlogPosts = [
   },
 ];
 
+export const draftBlogPosts = [...alsoAskedLocalDrafts, ...alsoAskedBusinessDrafts];
+
 export const blogPosts = [...upStrategyBlogPosts, ...upLocalBlogPosts, ...masterSeoBlogPosts, ...packageBlogPosts, ...aiCareerBlogPosts, ...secondaryBlogPosts, ...lucknowBlogPosts, ...baseBlogPosts];
 
-export const getBlogBySlug = (slug) => blogPosts.find((post) => post.slug === slug);
+export const getBlogBySlug = (slug) =>
+  blogPosts.find((post) => post.slug === slug) ||
+  draftBlogPosts.find((post) => post.slug === slug);

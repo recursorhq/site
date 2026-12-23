@@ -19,12 +19,14 @@ export default function BlogDetail() {
   const post = getBlogBySlug(slug);
   const [copied, setCopied] = useState(false);
 
+  const isDraft = post?.status === 'draft';
+
   useSeo({
     title: post ? post.title : 'Article Not Found | Recursor',
     description: post ? post.description : 'Requested article could not be found.',
     path: post ? post.path : '/blog',
     type: post ? 'article' : 'website',
-    robots: post ? 'index, follow' : 'noindex, follow',
+    robots: post ? (isDraft ? 'noindex, nofollow' : 'index, follow') : 'noindex, follow',
     jsonLd: post
       ? [
           {
@@ -110,6 +112,11 @@ export default function BlogDetail() {
             </nav>
 
             <div className="flex flex-wrap items-center gap-4 text-xs text-slate-500 mb-4">
+              {isDraft && (
+                <span className="bg-amber-50 text-amber-800 border border-amber-200 font-semibold px-3 py-1 rounded-full">
+                  Draft — Pending Review (noindex)
+                </span>
+              )}
               <span className="bg-blue-50 text-primary font-semibold px-3 py-1 rounded-full">
                 {post.category}
               </span>
@@ -333,6 +340,38 @@ export default function BlogDetail() {
                 </section>
               );
             })}
+
+            {post.faqs && post.faqs.length > 0 && (
+              <section id="faqs" className="pt-6 border-t border-slate-200/80 space-y-5">
+                <h2 className="scroll-mt-28 text-xl sm:text-2xl font-bold text-slate-900">
+                  Frequently Asked Questions
+                </h2>
+                <div className="space-y-4">
+                  {post.faqs.map((faq) => (
+                    <div
+                      key={faq.question}
+                      className="rounded-xl border border-slate-200/80 bg-slate-50/60 p-4 sm:p-5"
+                    >
+                      <h3 className="text-sm sm:text-base font-bold text-slate-900 mb-1.5">
+                        {faq.question}
+                      </h3>
+                      <p className="text-slate-600 text-sm leading-relaxed">{faq.answer}</p>
+                    </div>
+                  ))}
+                </div>
+              </section>
+            )}
+
+            {post.conclusion && (
+              <section id="conclusion" className="pt-6 border-t border-slate-200/80 space-y-3">
+                <h2 className="scroll-mt-28 text-xl sm:text-2xl font-bold text-slate-900">
+                  Conclusion
+                </h2>
+                <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
+                  {post.conclusion}
+                </p>
+              </section>
+            )}
 
             {post.externalReferences && post.externalReferences.length > 0 && (
               <section className="pt-6 border-t border-slate-200/80 space-y-3">

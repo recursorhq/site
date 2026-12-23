@@ -1,0 +1,324 @@
+{
+  "generatedAt": "2026-12-23",
+  "datasetsAnalyzed": [
+    {
+      "file": "alsoasked-it-consultancy-in-lucknow-en-in-lucknow-uttar-pradesh.csv",
+      "rowCount": 29
+    },
+    {
+      "file": "alsoasked-it-consulting-services-for-small-businesses-en-in-lucknow-uttar-pradesh.csv",
+      "rowCount": 27
+    }
+  ],
+  "summary": {
+    "totalQuestionsAnalyzed": 56,
+    "exactDuplicatesRemoved": 5,
+    "duplicatesList": [
+      "Is Deloitte hiring in Lucknow?",
+      "What is the best IT solution for a small business?",
+      "How much should an IT consultant charge?",
+      "What is the difference between IT services and IT consulting?",
+      "How much does an IT consultant cost?"
+    ],
+    "uniqueQuestions": 51,
+    "relevantQuestionsRetained": 18,
+    "irrelevantQuestionsExcluded": 33,
+    "note": "All 10 articles are saved with status='draft' (noindex, nofollow, excluded from public /blog listing and sitemap.xml) pending owner review before publishing."
+  },
+  "articles": [
+    {
+      "id": 1,
+      "title": "Is There Any IT Company in Lucknow? A Guide to IT Companies and Services",
+      "slug": "it-companies-in-lucknow",
+      "url": "/blog/it-companies-in-lucknow",
+      "status": "draft",
+      "primaryKeyword": "IT companies in Lucknow",
+      "secondaryKeywords": [
+        "IT company in Lucknow",
+        "software companies in Lucknow",
+        "IT services in Lucknow",
+        "IT consultancy in Lucknow",
+        "software development company in Lucknow"
+      ],
+      "searchIntent": "Informational / Local discovery",
+      "targetAudience": "Small business owners, startups, educational institutions, organizations in Lucknow",
+      "alsoAskedQuestions": [
+        "IT consultancy in Lucknow",
+        "Is there any IT company in Lucknow?"
+      ],
+      "overlapNote": "Overlaps partially with published /blog/top-it-companies-in-lucknow and /it-company-in-lucknow; review before publishing.",
+      "internalLinks": [
+        "/",
+        "/it-consultancy-lucknow",
+        "/software-development",
+        "/web-development",
+        "/custom-software-development",
+        "/contact"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Is Lucknow an IT City? Exploring Its Growing Technology Ecosystem",
+      "slug": "is-lucknow-an-it-city",
+      "url": "/blog/is-lucknow-an-it-city",
+      "status": "draft",
+      "primaryKeyword": "Is Lucknow an IT city?",
+      "secondaryKeywords": [
+        "Lucknow IT hub",
+        "IT industry in Lucknow",
+        "IT sector in Lucknow",
+        "Lucknow technology companies",
+        "IT development in Uttar Pradesh"
+      ],
+      "searchIntent": "Informational",
+      "targetAudience": "Founders, business leaders, investors, students researching Lucknow's tech ecosystem",
+      "alsoAskedQuestions": [
+        "Is Lucknow an IT city?"
+      ],
+      "overlapNote": "Distinct informational intent from company directory articles.",
+      "internalLinks": [
+        "/",
+        "/it-company-in-lucknow",
+        "/it-consultancy-lucknow",
+        "/software-development",
+        "/contact"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "How to Find the Best IT Company in Lucknow for Your Business",
+      "slug": "best-it-company-in-lucknow",
+      "url": "/blog/best-it-company-in-lucknow",
+      "status": "draft",
+      "primaryKeyword": "Best IT company in Lucknow",
+      "secondaryKeywords": [
+        "best IT companies in Lucknow",
+        "IT services in Lucknow",
+        "software development company in Lucknow",
+        "IT solutions for businesses"
+      ],
+      "searchIntent": "Commercial investigation",
+      "targetAudience": "Business owners and decision-makers shortlisting IT vendors in Lucknow",
+      "alsoAskedQuestions": [
+        "What are the best IT companies in Lucknow?"
+      ],
+      "overlapNote": "Overlaps partially with published /blog/how-to-choose-it-consultancy-in-lucknow; review before publishing.",
+      "internalLinks": [
+        "/",
+        "/it-consultancy-lucknow",
+        "/software-development",
+        "/custom-software-development",
+        "/our-work",
+        "/contact"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "5 IT Consulting and Software Development Companies in Lucknow",
+      "slug": "top-it-consulting-firms-in-lucknow",
+      "url": "/blog/top-it-consulting-firms-in-lucknow",
+      "status": "draft",
+      "primaryKeyword": "IT consulting firms in Lucknow",
+      "secondaryKeywords": [
+        "top IT companies in Lucknow",
+        "IT consulting companies in Lucknow",
+        "software development companies in Lucknow",
+        "IT consultancy services Lucknow"
+      ],
+      "searchIntent": "Commercial investigation",
+      "targetAudience": "Organizations comparing IT consulting and software firms with Lucknow presence",
+      "alsoAskedQuestions": [
+        "What are the top 5 IT consulting firms?"
+      ],
+      "overlapNote": "Presented as a non-ranked shortlist of 5 verifiable organizations.",
+      "internalLinks": [
+        "/",
+        "/it-consultancy-lucknow",
+        "/software-development",
+        "/web-development",
+        "/contact"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "IT Consulting Services for Small Businesses: A Complete Guide",
+      "slug": "it-consulting-services-for-small-businesses",
+      "url": "/blog/it-consulting-services-for-small-businesses",
+      "status": "draft",
+      "primaryKeyword": "IT consulting services for small businesses",
+      "secondaryKeywords": [
+        "IT consulting for small businesses",
+        "IT services for small businesses",
+        "IT solutions for small businesses",
+        "IT consulting services",
+        "business technology solutions"
+      ],
+      "searchIntent": "Informational / Commercial investigation",
+      "targetAudience": "Small business owners and SME managers",
+      "alsoAskedQuestions": [
+        "IT consulting services for small businesses",
+        "What is an IT consulting service?",
+        "What are some examples of IT consulting services?"
+      ],
+      "overlapNote": "Complements service page /it-solutions-small-businesses.",
+      "internalLinks": [
+        "/",
+        "/it-solutions-small-businesses",
+        "/it-consultancy-lucknow",
+        "/ai-integration",
+        "/business-automation",
+        "/contact"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "What Are the Different Types of IT Services? A Complete Business Guide",
+      "slug": "different-types-of-it-services",
+      "url": "/blog/different-types-of-it-services",
+      "status": "draft",
+      "primaryKeyword": "Types of IT services",
+      "secondaryKeywords": [
+        "different types of IT services",
+        "common IT services",
+        "IT services for businesses",
+        "IT consulting services",
+        "IT support services"
+      ],
+      "searchIntent": "Informational",
+      "targetAudience": "Non-technical founders and business owners exploring IT options",
+      "alsoAskedQuestions": [
+        "What IT services are available for businesses?",
+        "What are the most common IT services?",
+        "What are the different types of IT services?",
+        "What is the difference between IT services and IT consulting?"
+      ],
+      "overlapNote": "Distinct informational pillar linking to all major service pages.",
+      "internalLinks": [
+        "/",
+        "/services",
+        "/web-development",
+        "/custom-software-development",
+        "/ai-integration",
+        "/business-automation",
+        "/contact"
+      ]
+    },
+    {
+      "id": 7,
+      "title": "What Are the Best IT Solutions for Small Businesses?",
+      "slug": "best-it-solutions-for-small-businesses",
+      "url": "/blog/best-it-solutions-for-small-businesses",
+      "status": "draft",
+      "primaryKeyword": "Best IT solutions for small businesses",
+      "secondaryKeywords": [
+        "IT solutions for small businesses",
+        "business software solutions",
+        "small business technology solutions",
+        "custom software for small businesses",
+        "business automation solutions"
+      ],
+      "searchIntent": "Commercial investigation",
+      "targetAudience": "Small business owners replacing manual spreadsheets and paper workflows",
+      "alsoAskedQuestions": [
+        "What is the best IT solution for a small business?"
+      ],
+      "overlapNote": "Complements /it-solutions-small-businesses and /blog/custom-software-for-small-businesses.",
+      "internalLinks": [
+        "/",
+        "/it-solutions-small-businesses",
+        "/services/crm-development",
+        "/services/inventory-management-software",
+        "/business-automation",
+        "/contact"
+      ]
+    },
+    {
+      "id": 8,
+      "title": "How Much Does IT Consulting Cost in India?",
+      "slug": "it-consulting-cost-in-india",
+      "url": "/blog/it-consulting-cost-in-india",
+      "status": "draft",
+      "primaryKeyword": "IT consulting cost in India",
+      "secondaryKeywords": [
+        "how much does an IT consultant cost",
+        "what is a normal consulting fee",
+        "how much should an IT consultant charge",
+        "IT consultant fees in India",
+        "IT consulting pricing"
+      ],
+      "searchIntent": "Informational / Commercial investigation",
+      "targetAudience": "Indian SMEs and startups budgeting for IT consulting engagements",
+      "alsoAskedQuestions": [
+        "How much does an IT consultant cost?",
+        "What is a normal consulting fee?",
+        "How much should an IT consultant charge?"
+      ],
+      "overlapNote": "Distinct pricing-model article; avoids copying US rates from AlsoAsked AI overview as Indian rates.",
+      "internalLinks": [
+        "/",
+        "/it-consultancy-lucknow",
+        "/custom-software-development",
+        "/it-solutions-small-businesses",
+        "/contact"
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Is AI Replacing Consulting? The Future of IT Consulting and Business Technology",
+      "slug": "is-ai-replacing-consulting",
+      "url": "/blog/is-ai-replacing-consulting",
+      "status": "draft",
+      "primaryKeyword": "Is AI replacing consulting?",
+      "secondaryKeywords": [
+        "AI in IT consulting",
+        "future of IT consulting",
+        "AI business automation",
+        "AI consulting services",
+        "artificial intelligence in business"
+      ],
+      "searchIntent": "Informational",
+      "targetAudience": "Business owners, consultants, and IT decision-makers evaluating AI impact",
+      "alsoAskedQuestions": [
+        "Is consulting replaced by AI?"
+      ],
+      "overlapNote": "Distinct angle from /blog/what-does-an-ai-software-development-company-do.",
+      "internalLinks": [
+        "/",
+        "/ai-integration",
+        "/business-automation",
+        "/it-consultancy-lucknow",
+        "/contact"
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Top IT Industry Trends Businesses Should Know",
+      "slug": "it-industry-trends",
+      "url": "/blog/it-industry-trends",
+      "status": "draft",
+      "primaryKeyword": "IT industry trends",
+      "secondaryKeywords": [
+        "top IT trends",
+        "IT industry trends in India",
+        "business technology trends",
+        "AI integration trends",
+        "business automation trends",
+        "future of IT services"
+      ],
+      "searchIntent": "Informational",
+      "targetAudience": "SME owners, founders, and technology decision-makers",
+      "alsoAskedQuestions": [
+        "What are the top 3 trends in the IT industry?"
+      ],
+      "overlapNote": "Avoids outdated year-specific hype; focuses on evergreen operational shifts.",
+      "internalLinks": [
+        "/",
+        "/ai-integration",
+        "/business-automation",
+        "/custom-software-development",
+        "/services/web-application-development",
+        "/contact"
+      ]
+    }
+  ]
+}
