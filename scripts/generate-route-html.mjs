@@ -169,7 +169,7 @@ function buildRouteMeta() {
           },
         ],
         links: [
-          ...projectsData.slice(0, 6).map((p) => ({ path: `/our-work/${p.id}`, label: p.name })),
+          ...projectsData.map((p) => ({ path: `/our-work/${p.id}`, label: p.name })),
           { path: '/services', label: 'Explore Services' },
           { path: '/contact', label: 'Start a Project' },
         ],
@@ -282,7 +282,7 @@ function buildRouteMeta() {
           },
         ],
         links: [
-          ...blogPosts.slice(0, 8).map((b) => ({ path: b.path, label: b.h1 })),
+          ...blogPosts.filter((b) => b.status !== 'draft').map((b) => ({ path: b.path, label: b.h1 })),
           { path: '/services', label: 'Explore Services' },
           { path: '/contact', label: 'Contact Us' },
         ],

@@ -7,6 +7,12 @@ import { upLocalBlogPosts } from './upLocalBlogPosts.js';
 import { upStrategyBlogPosts } from './upStrategyBlogPosts.js';
 import { alsoAskedLocalDrafts } from './alsoAskedLocalDrafts.js';
 import { alsoAskedBusinessDrafts } from './alsoAskedBusinessDrafts.js';
+import { highPriorityBatch1 } from './highPriorityBatch1.js';
+import { highPriorityBatch2 } from './highPriorityBatch2.js';
+import { highPriorityBatch3 } from './highPriorityBatch3.js';
+import { highPriorityBatch4 } from './highPriorityBatch4.js';
+import { highPriorityBatch5 } from './highPriorityBatch5.js';
+import { highPriorityBatch6 } from './highPriorityBatch6.js';
 
 const baseBlogPosts = [
   {
@@ -157,7 +163,28 @@ const baseBlogPosts = [
 
 export const draftBlogPosts = [];
 
-export const blogPosts = [...alsoAskedLocalDrafts, ...alsoAskedBusinessDrafts, ...upStrategyBlogPosts, ...upLocalBlogPosts, ...masterSeoBlogPosts, ...packageBlogPosts, ...aiCareerBlogPosts, ...secondaryBlogPosts, ...lucknowBlogPosts, ...baseBlogPosts];
+export const highPriority57Posts = [
+  ...highPriorityBatch1,
+  ...highPriorityBatch2,
+  ...highPriorityBatch3,
+  ...highPriorityBatch4,
+  ...highPriorityBatch5,
+  ...highPriorityBatch6,
+];
+
+export const blogPosts = [
+  ...highPriority57Posts,
+  ...alsoAskedLocalDrafts,
+  ...alsoAskedBusinessDrafts,
+  ...upStrategyBlogPosts,
+  ...upLocalBlogPosts,
+  ...masterSeoBlogPosts,
+  ...packageBlogPosts,
+  ...aiCareerBlogPosts,
+  ...secondaryBlogPosts,
+  ...lucknowBlogPosts,
+  ...baseBlogPosts,
+];
 
 export const getBlogBySlug = (slug) =>
   blogPosts.find((post) => post.slug === slug);

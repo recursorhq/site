@@ -6,45 +6,43 @@ import { blogPosts } from '../src/data/blogData.js';
 import { projectsData } from '../src/data/projects.js';
 
 const SITE_URL = 'https://recursor.in';
-const TODAY = new Date().toISOString().slice(0, 10);
 
 function buildEntries() {
   const core = [
-    { path: '/', changefreq: 'weekly', priority: '1.0', lastmod: TODAY },
-    { path: '/services', changefreq: 'weekly', priority: '0.9', lastmod: TODAY },
-    { path: '/project-journey', changefreq: 'monthly', priority: '0.8', lastmod: TODAY },
-    { path: '/our-work', changefreq: 'weekly', priority: '0.9', lastmod: TODAY },
-    { path: '/blog', changefreq: 'weekly', priority: '0.8', lastmod: TODAY },
-    { path: '/about', changefreq: 'monthly', priority: '0.8', lastmod: TODAY },
-    { path: '/contact', changefreq: 'monthly', priority: '0.8', lastmod: TODAY },
+    { path: '/', changefreq: 'weekly', priority: '1.0' },
+    { path: '/services', changefreq: 'weekly', priority: '0.9' },
+    { path: '/project-journey', changefreq: 'monthly', priority: '0.8' },
+    { path: '/our-work', changefreq: 'weekly', priority: '0.9' },
+    { path: '/blog', changefreq: 'weekly', priority: '0.8' },
+    { path: '/about', changefreq: 'monthly', priority: '0.8' },
+    { path: '/contact', changefreq: 'monthly', priority: '0.8' },
   ];
 
   const services = servicesData.map((s) => ({
     path: s.path,
     changefreq: 'weekly',
     priority: '0.9',
-    lastmod: TODAY,
   }));
 
   const locations = locationsData.map((l) => ({
     path: l.path,
     changefreq: 'monthly',
     priority: '0.8',
-    lastmod: TODAY,
   }));
 
-  const blogs = blogPosts.map((b) => ({
-    path: b.path,
-    changefreq: 'monthly',
-    priority: '0.8',
-    lastmod: b.publishedAt || TODAY,
-  }));
+  const blogs = blogPosts
+    .filter((b) => b.status !== 'draft')
+    .map((b) => ({
+      path: b.path,
+      changefreq: 'monthly',
+      priority: '0.8',
+      lastmod: b.updatedAt || b.publishedAt || null,
+    }));
 
   const projects = projectsData.map((p) => ({
     path: `/our-work/${p.id}`,
     changefreq: 'monthly',
     priority: '0.7',
-    lastmod: TODAY,
   }));
 
   return [...core, ...services, ...locations, ...blogs, ...projects];
@@ -52,14 +50,14 @@ function buildEntries() {
 
 function renderSitemap(entries) {
   const urls = entries
-    .map(
-      (entry) => `  <url>
-    <loc>${SITE_URL}${entry.path}</loc>
-    <lastmod>${entry.lastmod}</lastmod>
+    .map((entry) => {
+      const lastmodTag = entry.lastmod ? `\n    <lastmod>${entry.lastmod}</lastmod>` : '';
+      return `  <url>
+    <loc>${SITE_URL}${entry.path}</loc>${lastmodTag}
     <changefreq>${entry.changefreq}</changefreq>
     <priority>${entry.priority}</priority>
-  </url>`
-    )
+  </url>`;
+    })
     .join('\n');
 
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`;
