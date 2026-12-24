@@ -231,7 +231,7 @@ export default function Home() {
 
             {/* Supporting Copy */}
             <p className="text-base sm:text-lg text-slate-600 mb-8 leading-relaxed">
-              Recursor Technologies is an IT consultancy delivering high-velocity software development, web engineering, and AI-powered IT services in Lucknow and worldwide with 100% IP ownership.
+              Recursor Technologies is a technology consulting and engineering company delivering high-performance software, modern web applications, and AI-powered solutions that help businesses innovate, automate, and scale.
             </p>
 
             {/* Action Buttons */}
@@ -256,7 +256,7 @@ export default function Home() {
             <div className="flex flex-wrap gap-x-5 gap-y-2.5 pt-2 border-t border-slate-200/70">
               {[
                 "50+ Production Systems Shipped",
-                "100% IP & Code Ownership",
+                "End-to-End Technology Solutions",
                 "Software + AI Native",
                 "Zero Vendor Lock-in"
               ].map((chip) => (
