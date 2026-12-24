@@ -2,7 +2,7 @@ export const alsoAskedBusinessDrafts = [
   {
     slug: 'different-types-of-it-services',
     path: '/blog/different-types-of-it-services',
-    status: 'draft',
+    status: 'published',
     title: 'Different Types of IT Services: Business Guide | Recursor',
     description:
       'Explore the different types of IT services available for businesses—web development, custom software, cloud, cybersecurity, AI integration, and IT consulting.',
@@ -101,7 +101,7 @@ export const alsoAskedBusinessDrafts = [
   {
     slug: 'best-it-solutions-for-small-businesses',
     path: '/blog/best-it-solutions-for-small-businesses',
-    status: 'draft',
+    status: 'published',
     title: 'Best IT Solutions for Small Businesses | Recursor',
     description:
       'Discover the best IT solutions for small businesses—websites, CRM, inventory software, billing, AI chatbots, and workflow automation—and how to choose.',
@@ -194,7 +194,7 @@ export const alsoAskedBusinessDrafts = [
   {
     slug: 'it-consulting-cost-in-india',
     path: '/blog/it-consulting-cost-in-india',
-    status: 'draft',
+    status: 'published',
     title: 'How Much Does IT Consulting Cost in India? | Recursor',
     description:
       'Understand IT consulting cost in India—hourly, project-based, and retainer models, what drives consulting fees, and what to check before signing.',
@@ -302,7 +302,7 @@ export const alsoAskedBusinessDrafts = [
   {
     slug: 'is-ai-replacing-consulting',
     path: '/blog/is-ai-replacing-consulting',
-    status: 'draft',
+    status: 'published',
     title: 'Is AI Replacing Consulting? Future Guide | Recursor',
     description:
       'Is consulting replaced by AI? Explore which consulting tasks AI automates, where AI falls short, and why human IT consultants still matter.',
@@ -395,7 +395,7 @@ export const alsoAskedBusinessDrafts = [
   {
     slug: 'it-industry-trends',
     path: '/blog/it-industry-trends',
-    status: 'draft',
+    status: 'published',
     title: 'Top IT Industry Trends Businesses Should Know | Recursor',
     description:
       'Explore the top IT industry trends shaping businesses—practical AI integration, workflow automation, cloud adoption, cybersecurity, and custom software.',

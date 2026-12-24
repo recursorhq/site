@@ -23,7 +23,7 @@
     "uniqueQuestions": 51,
     "relevantQuestionsRetained": 18,
     "irrelevantQuestionsExcluded": 33,
-    "note": "All 10 articles are saved with status='draft' (noindex, nofollow, excluded from public /blog listing and sitemap.xml) pending owner review before publishing."
+    "note": "All 10 articles have been approved and published (status='published', index, follow, included in /blog and sitemap.xml)."
   },
   "articles": [
     {
@@ -31,7 +31,7 @@
       "title": "Is There Any IT Company in Lucknow? A Guide to IT Companies and Services",
       "slug": "it-companies-in-lucknow",
       "url": "/blog/it-companies-in-lucknow",
-      "status": "draft",
+      "status": "published",
       "primaryKeyword": "IT companies in Lucknow",
       "secondaryKeywords": [
         "IT company in Lucknow",
@@ -61,7 +61,7 @@
       "title": "Is Lucknow an IT City? Exploring Its Growing Technology Ecosystem",
       "slug": "is-lucknow-an-it-city",
       "url": "/blog/is-lucknow-an-it-city",
-      "status": "draft",
+      "status": "published",
       "primaryKeyword": "Is Lucknow an IT city?",
       "secondaryKeywords": [
         "Lucknow IT hub",
@@ -89,7 +89,7 @@
       "title": "How to Find the Best IT Company in Lucknow for Your Business",
       "slug": "best-it-company-in-lucknow",
       "url": "/blog/best-it-company-in-lucknow",
-      "status": "draft",
+      "status": "published",
       "primaryKeyword": "Best IT company in Lucknow",
       "secondaryKeywords": [
         "best IT companies in Lucknow",
@@ -117,7 +117,7 @@
       "title": "5 IT Consulting and Software Development Companies in Lucknow",
       "slug": "top-it-consulting-firms-in-lucknow",
       "url": "/blog/top-it-consulting-firms-in-lucknow",
-      "status": "draft",
+      "status": "published",
       "primaryKeyword": "IT consulting firms in Lucknow",
       "secondaryKeywords": [
         "top IT companies in Lucknow",
@@ -144,7 +144,7 @@
       "title": "IT Consulting Services for Small Businesses: A Complete Guide",
       "slug": "it-consulting-services-for-small-businesses",
       "url": "/blog/it-consulting-services-for-small-businesses",
-      "status": "draft",
+      "status": "published",
       "primaryKeyword": "IT consulting services for small businesses",
       "secondaryKeywords": [
         "IT consulting for small businesses",
@@ -175,7 +175,7 @@
       "title": "What Are the Different Types of IT Services? A Complete Business Guide",
       "slug": "different-types-of-it-services",
       "url": "/blog/different-types-of-it-services",
-      "status": "draft",
+      "status": "published",
       "primaryKeyword": "Types of IT services",
       "secondaryKeywords": [
         "different types of IT services",
@@ -208,7 +208,7 @@
       "title": "What Are the Best IT Solutions for Small Businesses?",
       "slug": "best-it-solutions-for-small-businesses",
       "url": "/blog/best-it-solutions-for-small-businesses",
-      "status": "draft",
+      "status": "published",
       "primaryKeyword": "Best IT solutions for small businesses",
       "secondaryKeywords": [
         "IT solutions for small businesses",
@@ -237,7 +237,7 @@
       "title": "How Much Does IT Consulting Cost in India?",
       "slug": "it-consulting-cost-in-india",
       "url": "/blog/it-consulting-cost-in-india",
-      "status": "draft",
+      "status": "published",
       "primaryKeyword": "IT consulting cost in India",
       "secondaryKeywords": [
         "how much does an IT consultant cost",
@@ -267,7 +267,7 @@
       "title": "Is AI Replacing Consulting? The Future of IT Consulting and Business Technology",
       "slug": "is-ai-replacing-consulting",
       "url": "/blog/is-ai-replacing-consulting",
-      "status": "draft",
+      "status": "published",
       "primaryKeyword": "Is AI replacing consulting?",
       "secondaryKeywords": [
         "AI in IT consulting",
@@ -295,7 +295,7 @@
       "title": "Top IT Industry Trends Businesses Should Know",
       "slug": "it-industry-trends",
       "url": "/blog/it-industry-trends",
-      "status": "draft",
+      "status": "published",
       "primaryKeyword": "IT industry trends",
       "secondaryKeywords": [
         "top IT trends",

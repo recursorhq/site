@@ -2,7 +2,7 @@ export const alsoAskedLocalDrafts = [
   {
     slug: 'it-companies-in-lucknow',
     path: '/blog/it-companies-in-lucknow',
-    status: 'draft',
+    status: 'published',
     title: 'Is There Any IT Company in Lucknow? Guide | Recursor',
     description:
       'Yes, Lucknow has multinational IT centers and local software companies. Learn what IT services are available and how to pick a reliable partner.',
@@ -119,7 +119,7 @@ export const alsoAskedLocalDrafts = [
   {
     slug: 'is-lucknow-an-it-city',
     path: '/blog/is-lucknow-an-it-city',
-    status: 'draft',
+    status: 'published',
     title: 'Is Lucknow an IT City? Ecosystem Guide | Recursor',
     description:
       'Is Lucknow an IT city? Explore Lucknow’s IT hub, major tech companies, infrastructure, talent pipeline, and challenges shaping Uttar Pradesh’s capital.',
@@ -220,7 +220,7 @@ export const alsoAskedLocalDrafts = [
   {
     slug: 'best-it-company-in-lucknow',
     path: '/blog/best-it-company-in-lucknow',
-    status: 'draft',
+    status: 'published',
     title: 'How to Find the Best IT Company in Lucknow | Recursor',
     description:
       'Practical framework for evaluating the best IT companies in Lucknow—checking technical expertise, portfolios, code ownership, communication, and support.',
@@ -329,7 +329,7 @@ export const alsoAskedLocalDrafts = [
   {
     slug: 'top-it-consulting-firms-in-lucknow',
     path: '/blog/top-it-consulting-firms-in-lucknow',
-    status: 'draft',
+    status: 'published',
     title: '5 IT Consulting & Software Firms in Lucknow | Recursor',
     description:
       'An informational shortlist of 5 verifiable IT consulting and software development organizations with Lucknow presence, services, and selection criteria.',
@@ -428,7 +428,7 @@ export const alsoAskedLocalDrafts = [
   {
     slug: 'it-consulting-services-for-small-businesses',
     path: '/blog/it-consulting-services-for-small-businesses',
-    status: 'draft',
+    status: 'published',
     title: 'IT Consulting Services for Small Businesses | Recursor',
     description:
       'Learn what IT consulting services for small businesses include—examples, types, benefits, limitations, and how to pick the right technology partner.',
