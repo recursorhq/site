@@ -13,6 +13,7 @@ import { highPriorityBatch3 } from './highPriorityBatch3.js';
 import { highPriorityBatch4 } from './highPriorityBatch4.js';
 import { highPriorityBatch5 } from './highPriorityBatch5.js';
 import { highPriorityBatch6 } from './highPriorityBatch6.js';
+import { upFsdaPharmacyPost } from './upFsdaPharmacyPost.js';
 
 const baseBlogPosts = [
   {
@@ -173,6 +174,7 @@ export const highPriority57Posts = [
 ];
 
 export const blogPosts = [
+  upFsdaPharmacyPost,
   ...highPriority57Posts,
   ...alsoAskedLocalDrafts,
   ...alsoAskedBusinessDrafts,
