@@ -33,7 +33,19 @@ function renderMainHtml({ h1, intro = [], sections = [], links = [] }) {
       const lis = (sec.bullets || []).length
         ? `      <ul>\n${sec.bullets.map((b) => `        <li>${escapeHtml(b)}</li>`).join('\n')}\n      </ul>`
         : '';
-      return `      <h2>${escapeHtml(sec.heading)}</h2>\n${ps}${lis ? `\n${lis}` : ''}`;
+      const tbl = sec.table && sec.table.headers && sec.table.rows
+        ? `      <table>\n        <thead><tr>${sec.table.headers.map((h) => `<th>${escapeHtml(h)}</th>`).join('')}</tr></thead>\n        <tbody>\n${sec.table.rows.map((r) => `          <tr>${r.map((c) => `<td>${escapeHtml(c)}</td>`).join('')}</tr>`).join('\n')}\n        </tbody>\n      </table>`
+        : '';
+      const subs = (sec.subsections || [])
+        .map((sub) => {
+          const sp = (sub.paragraphs || []).map((p) => `      <p>${escapeHtml(p)}</p>`).join('\n');
+          const sl = (sub.bullets || []).length
+            ? `      <ul>\n${sub.bullets.map((b) => `        <li>${escapeHtml(b)}</li>`).join('\n')}\n      </ul>`
+            : '';
+          return `      <h3>${escapeHtml(sub.heading)}</h3>\n${sp}${sl ? `\n${sl}` : ''}`;
+        })
+        .join('\n');
+      return `      <h2>${escapeHtml(sec.heading)}</h2>\n${ps}${lis ? `\n${lis}` : ''}${tbl ? `\n${tbl}` : ''}${subs ? `\n${subs}` : ''}`;
     })
     .join('\n');
   const linksHtml = renderLinkList(links);
@@ -321,7 +333,20 @@ function buildRouteMeta() {
   }));
 
   const blogPages = blogPosts.map((post) => {
-    const firstSections = (post.richSections || post.sections || []).slice(0, 4);
+    const rawSections = post.richSections || post.sections || [];
+    const sections = rawSections.map((s) => ({
+      heading: s.heading,
+      paragraphs: s.paragraphs ? s.paragraphs : s.body ? [s.body] : [],
+      bullets: s.bullets ? s.bullets : [],
+      table: s.table || null,
+      subsections: s.subsections || [],
+    }));
+    if (post.faqs && post.faqs.length) {
+      sections.push({
+        heading: 'Frequently Asked Questions',
+        subsections: post.faqs.map((f) => ({ heading: f.question, paragraphs: [f.answer] })),
+      });
+    }
     return {
       path: post.path,
       title: post.title,
@@ -329,12 +354,8 @@ function buildRouteMeta() {
       type: 'article',
       main: {
         h1: post.h1,
-        intro: post.introParagraphs?.length ? post.introParagraphs.slice(0, 3) : [post.excerpt],
-        sections: firstSections.map((s) => ({
-          heading: s.heading,
-          paragraphs: s.paragraphs ? s.paragraphs.slice(0, 3) : s.body ? [s.body] : [],
-          bullets: s.bullets ? s.bullets.slice(0, 5) : [],
-        })),
+        intro: post.introParagraphs?.length ? post.introParagraphs : [post.excerpt],
+        sections,
         links: [
           ...(post.relatedServices || []).map((s) => ({ path: s.path, label: s.label })),
           { path: '/blog', label: 'All Blog Articles' },
