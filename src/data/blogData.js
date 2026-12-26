@@ -14,6 +14,10 @@ import { highPriorityBatch4 } from './highPriorityBatch4.js';
 import { highPriorityBatch5 } from './highPriorityBatch5.js';
 import { highPriorityBatch6 } from './highPriorityBatch6.js';
 import { upFsdaPharmacyPost } from './upFsdaPharmacyPost.js';
+import { mediumPriorityBatch1 } from './mediumPriorityBatch1.js';
+import { mediumPriorityBatch2 } from './mediumPriorityBatch2.js';
+import { mediumPriorityBatch3 } from './mediumPriorityBatch3.js';
+import { mediumPriorityBatch4 } from './mediumPriorityBatch4.js';
 
 const baseBlogPosts = [
   {
@@ -173,9 +177,17 @@ export const highPriority57Posts = [
   ...highPriorityBatch6,
 ];
 
+export const mediumPriority38Posts = [
+  ...mediumPriorityBatch1,
+  ...mediumPriorityBatch2,
+  ...mediumPriorityBatch3,
+  ...mediumPriorityBatch4,
+];
+
 export const blogPosts = [
   upFsdaPharmacyPost,
   ...highPriority57Posts,
+  ...mediumPriority38Posts,
   ...alsoAskedLocalDrafts,
   ...alsoAskedBusinessDrafts,
   ...upStrategyBlogPosts,

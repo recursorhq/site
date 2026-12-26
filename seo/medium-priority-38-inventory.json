@@ -1,0 +1,693 @@
+{
+  "generatedAt": "2026-12-26",
+  "sourceDocument": "Recursor_Technologies_105_SEO_Blogs_and_FAQs.docx",
+  "totalMediumPriority": 38,
+  "totalFaqsImplemented": 76,
+  "totalPublishedBlogsOnSite": 157,
+  "articles": [
+    {
+      "blogId": 1,
+      "docxId": 5,
+      "priority": "MEDIUM",
+      "title": "LLM API Token Cost Optimization: How to Cut Production AI Bills by 60%",
+      "seoTitle": "LLM API Token Cost Optimization Guide | Recursor",
+      "metaDescription": "Cut production LLM API bills without sacrificing quality—prompt caching, model routing, compact schemas, RAG chunk tuning, and self-hosting thresholds.",
+      "slug": "llm-api-token-cost-optimization-india",
+      "canonicalUrl": "https://recursor.in/blog/llm-api-token-cost-optimization-india",
+      "primaryKeyword": "LLM API token cost optimization",
+      "category": "AI & Automation",
+      "faqCount": 2,
+      "faqs": [
+        "How much do LLM tokens cost monthly for a support bot?",
+        "When should we self-host open-source LLMs?"
+      ],
+      "status": "published"
+    },
+    {
+      "blogId": 2,
+      "docxId": 7,
+      "priority": "MEDIUM",
+      "title": "AI Agent Guardrails & Hallucination Prevention: Engineering Safe Production AI",
+      "seoTitle": "AI Agent Guardrails & Safety Guide | Recursor",
+      "metaDescription": "Engineer safe production AI agents—schema validation, blast-radius caps, grounded citations, prompt-injection defense, and human-in-the-loop approvals.",
+      "slug": "ai-agent-guardrails-hallucination-prevention",
+      "canonicalUrl": "https://recursor.in/blog/ai-agent-guardrails-hallucination-prevention",
+      "primaryKeyword": "AI agent guardrails hallucination prevention",
+      "category": "AI & Automation",
+      "faqCount": 2,
+      "faqs": [
+        "What happens when an AI agent makes a mistake?",
+        "What are blast-radius caps in AI automation?"
+      ],
+      "status": "published"
+    },
+    {
+      "blogId": 3,
+      "docxId": 9,
+      "priority": "MEDIUM",
+      "title": "AI Readiness Audit Checklist for Indian SMEs: Data, APIs & First 30-Day Wins",
+      "seoTitle": "AI Readiness Audit Checklist for SMEs | Recursor",
+      "metaDescription": "Practical AI readiness audit checklist for Indian SMEs—data hygiene, API access, team bottlenecks, and picking high-ROI first 30-day automation wins.",
+      "slug": "ai-readiness-audit-checklist-indian-smes",
+      "canonicalUrl": "https://recursor.in/blog/ai-readiness-audit-checklist-indian-smes",
+      "primaryKeyword": "AI readiness audit checklist Indian SMEs",
+      "category": "AI & Automation",
+      "faqCount": 2,
+      "faqs": [
+        "What data is needed before building an AI workflow?",
+        "Which processes should we automate first?"
+      ],
+      "status": "published"
+    },
+    {
+      "blogId": 4,
+      "docxId": 10,
+      "priority": "MEDIUM",
+      "title": "Predictive Analytics & Customer Segmentation Using ML for Indian Retail & D2C",
+      "seoTitle": "ML Customer Segmentation for D2C India | Recursor",
+      "metaDescription": "How Indian retail and D2C brands use RFM and machine learning customer segmentation for churn prevention, repeat orders, and smarter inventory planning.",
+      "slug": "predictive-analytics-customer-segmentation-ml-retail-d2c",
+      "canonicalUrl": "https://recursor.in/blog/predictive-analytics-customer-segmentation-ml-retail-d2c",
+      "primaryKeyword": "predictive analytics customer segmentation ML India",
+      "category": "AI & Automation",
+      "faqCount": 2,
+      "faqs": [
+        "How much historical data is needed for customer segmentation ML?",
+        "What ROI does churn prediction deliver?"
+      ],
+      "status": "published"
+    },
+    {
+      "blogId": 5,
+      "docxId": 16,
+      "priority": "MEDIUM",
+      "title": "NABH-Aligned EMR & Paperless Hospital Workflow Checklist for Indian Clinics",
+      "seoTitle": "NABH-Aligned EMR & Hospital Checklist | Recursor",
+      "metaDescription": "Practical software checklist for NABH-aligned EMR and paperless workflows in Indian clinics and hospitals—consent trails, RBAC, and billing leakage control.",
+      "slug": "nabh-aligned-emr-paperless-hospital-checklist-india",
+      "canonicalUrl": "https://recursor.in/blog/nabh-aligned-emr-paperless-hospital-checklist-india",
+      "primaryKeyword": "NABH aligned EMR paperless hospital checklist",
+      "category": "Healthcare Technology",
+      "faqCount": 2,
+      "faqs": [
+        "What software features are mandatory for NABH accreditation?",
+        "How do audit trails curb billing leakage?"
+      ],
+      "status": "published"
+    },
+    {
+      "blogId": 6,
+      "docxId": 17,
+      "priority": "MEDIUM",
+      "title": "Telemedicine App Development Cost & Compliance in India (DISHA, DPDP & ABDM)",
+      "seoTitle": "Telemedicine App Cost & Compliance India | Recursor",
+      "metaDescription": "Indicative telemedicine app development cost and compliance overview in India—Telemedicine Practice Guidelines, DPDP readiness, ABDM, and 4G video APIs.",
+      "slug": "telemedicine-app-development-cost-compliance-india",
+      "canonicalUrl": "https://recursor.in/blog/telemedicine-app-development-cost-compliance-india",
+      "primaryKeyword": "telemedicine app development cost compliance India",
+      "category": "Healthcare Technology",
+      "faqCount": 2,
+      "faqs": [
+        "How much does a telemedicine app cost in India?",
+        "What video APIs stay reliable on 4G networks?"
+      ],
+      "status": "published"
+    },
+    {
+      "blogId": 7,
+      "docxId": 18,
+      "priority": "MEDIUM",
+      "title": "Hospital Pharmacy & Medical Store Inventory Software: GST, Batch & Expiry Compliance",
+      "seoTitle": "Pharmacy Inventory Software: GST & Expiry | Recursor",
+      "metaDescription": "How hospital pharmacy and medical store inventory software handles GST slabs, batch numbers, near-expiry FEFO alerts, and IPD ward billing sync.",
+      "slug": "hospital-pharmacy-medical-store-inventory-software-india",
+      "canonicalUrl": "https://recursor.in/blog/hospital-pharmacy-medical-store-inventory-software-india",
+      "primaryKeyword": "hospital pharmacy medical store inventory software",
+      "category": "Healthcare Technology",
+      "faqCount": 2,
+      "faqs": [
+        "How does pharmacy software track near-expiry stock?",
+        "Can it sync with IPD ward billing?"
+      ],
+      "status": "published"
+    },
+    {
+      "blogId": 8,
+      "docxId": 19,
+      "priority": "MEDIUM",
+      "title": "Automating Hospital TPA, Mediclaim & PMJAY Claims with AI Validation",
+      "seoTitle": "Automating Hospital TPA & PMJAY Claims | Recursor",
+      "metaDescription": "How Indian hospitals reduce TPA, Mediclaim, and PMJAY claim rejections using pre-submission AI document validation and structured package billing codes.",
+      "slug": "automating-hospital-tpa-mediclaim-pmjay-claims-ai",
+      "canonicalUrl": "https://recursor.in/blog/automating-hospital-tpa-mediclaim-pmjay-claims-ai",
+      "primaryKeyword": "automating hospital TPA mediclaim PMJAY claims AI",
+      "category": "Healthcare Technology",
+      "faqCount": 2,
+      "faqs": [
+        "How does AI reduce insurance claim rejections?",
+        "Does PMJAY require specific package billing codes?"
+      ],
+      "status": "published"
+    },
+    {
+      "blogId": 9,
+      "docxId": 25,
+      "priority": "MEDIUM",
+      "title": "Custom HRMS, Attendance & Payroll Software for Indian SMEs (PF, ESIC & TDS Ready)",
+      "seoTitle": "Custom HRMS & Payroll Software India | Recursor",
+      "metaDescription": "When Indian SMEs should build custom HRMS, attendance, and payroll software (PF, ESIC, TDS ready) vs subscribing to Keka or Zoho People.",
+      "slug": "custom-hrms-attendance-payroll-software-indian-smes",
+      "canonicalUrl": "https://recursor.in/blog/custom-hrms-attendance-payroll-software-indian-smes",
+      "primaryKeyword": "custom HRMS attendance payroll software India",
+      "category": "ERP & CRM",
+      "faqCount": 2,
+      "faqs": [
+        "When is custom HRMS better than Keka or Zoho People?",
+        "Can it integrate with biometric attendance?"
+      ],
+      "status": "published"
+    },
+    {
+      "blogId": 10,
+      "docxId": 27,
+      "priority": "MEDIUM",
+      "title": "Migrating from Legacy Spreadsheets & Tally to a Unified Cloud ERP Without Downtime",
+      "seoTitle": "Migrating Tally & Excel to Cloud ERP | Recursor",
+      "metaDescription": "How to migrate from legacy spreadsheets and Tally to a unified cloud ERP without downtime—data cleanup, parallel runs, and staff adoption.",
+      "slug": "migrating-legacy-spreadsheets-tally-cloud-erp",
+      "canonicalUrl": "https://recursor.in/blog/migrating-legacy-spreadsheets-tally-cloud-erp",
+      "primaryKeyword": "migrating legacy spreadsheets Tally cloud ERP",
+      "category": "ERP & CRM",
+      "faqCount": 2,
+      "faqs": [
+        "How long does data migration from Tally/Excel take?",
+        "How do you prevent staff resistance during rollout?"
+      ],
+      "status": "published"
+    },
+    {
+      "blogId": 11,
+      "docxId": 31,
+      "priority": "MEDIUM",
+      "title": "Automated Executive Reporting Dashboards: Replacing Weekly Excel Compilations",
+      "seoTitle": "Automated Executive Dashboards Guide | Recursor",
+      "metaDescription": "Replace slow weekly Excel compilations with automated executive reporting dashboards—comparing Power BI vs Metabase vs custom React dashboards.",
+      "slug": "automated-executive-reporting-dashboards-india",
+      "canonicalUrl": "https://recursor.in/blog/automated-executive-reporting-dashboards-india",
+      "primaryKeyword": "automated executive reporting dashboards",
+      "category": "Business Automation",
+      "faqCount": 2,
+      "faqs": [
+        "Should we use Power BI, Metabase or a custom React dashboard?",
+        "How do live dashboards stay fast?"
+      ],
+      "status": "published"
+    },
+    {
+      "blogId": 12,
+      "docxId": 32,
+      "priority": "MEDIUM",
+      "title": "Approval Workflow Automation for Procurement, Expenses & Leave Requests",
+      "seoTitle": "Approval Workflow Automation Guide | Recursor",
+      "metaDescription": "Automate multi-level approval workflows for procurement POs, employee expenses, and leave requests with WhatsApp/email actions and audit logs.",
+      "slug": "approval-workflow-automation-procurement-expenses-leave",
+      "canonicalUrl": "https://recursor.in/blog/approval-workflow-automation-procurement-expenses-leave",
+      "primaryKeyword": "approval workflow automation procurement expenses leave",
+      "category": "Business Automation",
+      "faqCount": 2,
+      "faqs": [
+        "How do multi-level approval workflows curb unauthorized spending?",
+        "Can approvals happen via WhatsApp or email?"
+      ],
+      "status": "published"
+    },
+    {
+      "blogId": 13,
+      "docxId": 33,
+      "priority": "MEDIUM",
+      "title": "API Integration & Middleware Engineering: Connecting Disconnected Business Tools",
+      "seoTitle": "API Integration & Middleware Guide | Recursor",
+      "metaDescription": "Connect disconnected CRM, ERP, payment, shipping, and WhatsApp tools cleanly—idempotent webhooks, retries, logging, and indicative cost factors.",
+      "slug": "api-integration-middleware-engineering-india",
+      "canonicalUrl": "https://recursor.in/blog/api-integration-middleware-engineering-india",
+      "primaryKeyword": "API integration middleware engineering India",
+      "category": "Business Automation",
+      "faqCount": 2,
+      "faqs": [
+        "How much does a third-party API integration cost in India?",
+        "What makes an API webhook idempotent?"
+      ],
+      "status": "published"
+    },
+    {
+      "blogId": 14,
+      "docxId": 36,
+      "priority": "MEDIUM",
+      "title": "Clickable Figma Prototype vs Functional MVP: Which Should You Build to Raise Seed Funding?",
+      "seoTitle": "Figma Prototype vs Functional MVP | Recursor",
+      "metaDescription": "Decide whether to build a clickable Figma prototype or a functional MVP before raising pre-seed/seed funding—cost factors and investor expectations.",
+      "slug": "clickable-figma-prototype-vs-functional-mvp",
+      "canonicalUrl": "https://recursor.in/blog/clickable-figma-prototype-vs-functional-mvp",
+      "primaryKeyword": "clickable Figma prototype vs functional MVP",
+      "category": "Startup Technology",
+      "faqCount": 2,
+      "faqs": [
+        "Can you raise pre-seed funding with only a Figma prototype?",
+        "How much does UI/UX prototyping cost?"
+      ],
+      "status": "published"
+    },
+    {
+      "blogId": 15,
+      "docxId": 38,
+      "priority": "MEDIUM",
+      "title": "How to Build a Technical PRD & Software Scope That Prevents Cost Overruns",
+      "seoTitle": "How to Write a Technical PRD & Scope | Recursor",
+      "metaDescription": "Build a clear technical PRD and software scope before requesting agency quotes—preventing scope creep, surprise bills, and misaligned deliverables.",
+      "slug": "how-to-build-technical-prd-software-scope",
+      "canonicalUrl": "https://recursor.in/blog/how-to-build-technical-prd-software-scope",
+      "primaryKeyword": "technical PRD software scope prevent cost overruns",
+      "category": "Startup Technology",
+      "faqCount": 2,
+      "faqs": [
+        "What must a software PRD include before requesting quotes?",
+        "Why does scope creep increase MVP costs?"
+      ],
+      "status": "published"
+    },
+    {
+      "blogId": 16,
+      "docxId": 41,
+      "priority": "MEDIUM",
+      "title": "Multi-Tenant SaaS Architecture Guide: Database Isolation, RBAC & Scaling on PostgreSQL",
+      "seoTitle": "Multi-Tenant SaaS on PostgreSQL RLS | Recursor",
+      "metaDescription": "Design secure multi-tenant SaaS architecture on PostgreSQL—shared schema vs database-per-tenant, RBAC, Row-Level Security (RLS), and scaling.",
+      "slug": "multi-tenant-saas-architecture-postgresql-rls",
+      "canonicalUrl": "https://recursor.in/blog/multi-tenant-saas-architecture-postgresql-rls",
+      "primaryKeyword": "multi-tenant SaaS architecture PostgreSQL RLS",
+      "category": "SaaS Development",
+      "faqCount": 2,
+      "faqs": [
+        "Should SaaS use shared schema or database-per-tenant?",
+        "How does PostgreSQL RLS protect tenant data?"
+      ],
+      "status": "published"
+    },
+    {
+      "blogId": 17,
+      "docxId": 47,
+      "priority": "MEDIUM",
+      "title": "Multi-Vendor Marketplace Development Cost & Architecture in India (B2B & B2C)",
+      "seoTitle": "Multi-Vendor Marketplace Cost India | Recursor",
+      "metaDescription": "Architecture and indicative cost of B2B and B2C multi-vendor marketplaces in India—split payouts, vendor KYC, GST TCS compliance, and MVP scope.",
+      "slug": "multi-vendor-marketplace-development-cost-india",
+      "canonicalUrl": "https://recursor.in/blog/multi-vendor-marketplace-development-cost-india",
+      "primaryKeyword": "multi-vendor marketplace development cost India",
+      "category": "E-Commerce Development",
+      "faqCount": 2,
+      "faqs": [
+        "How do split payouts and GST TCS work in an Indian marketplace?",
+        "How long does a marketplace MVP take?"
+      ],
+      "status": "published"
+    },
+    {
+      "blogId": 18,
+      "docxId": 48,
+      "priority": "MEDIUM",
+      "title": "Real-Time ERP, Courier & GST Billing Synchronization for Growing Online Stores",
+      "seoTitle": "ERP, Courier & GST Sync for Stores | Recursor",
+      "metaDescription": "Prevent overselling and manual dispatch labels with real-time ERP, courier API (Shiprocket/Delhivery), and GST billing sync for growing online stores.",
+      "slug": "realtime-erp-courier-gst-sync-online-stores",
+      "canonicalUrl": "https://recursor.in/blog/realtime-erp-courier-gst-sync-online-stores",
+      "primaryKeyword": "realtime ERP courier GST sync online stores",
+      "category": "E-Commerce Development",
+      "faqCount": 2,
+      "faqs": [
+        "How do you prevent overselling across channels?",
+        "Can courier APIs auto-generate labels?"
+      ],
+      "status": "published"
+    },
+    {
+      "blogId": 19,
+      "docxId": 50,
+      "priority": "MEDIUM",
+      "title": "Online Food Ordering & Restaurant Direct-Ordering Systems: Commission-Free Alternative to Aggregators",
+      "seoTitle": "Direct Food Ordering App vs Aggregators | Recursor",
+      "metaDescription": "Build a commission-free direct online food ordering website/app for restaurants—hyperlocal delivery APIs, WhatsApp updates, and retaining customer data.",
+      "slug": "online-food-ordering-restaurant-direct-ordering-systems",
+      "canonicalUrl": "https://recursor.in/blog/online-food-ordering-restaurant-direct-ordering-systems",
+      "primaryKeyword": "restaurant direct online food ordering system",
+      "category": "E-Commerce Development",
+      "faqCount": 2,
+      "faqs": [
+        "How much commission can restaurants save with a direct ordering app?",
+        "Can it integrate with hyperlocal delivery?"
+      ],
+      "status": "published"
+    },
+    {
+      "blogId": 20,
+      "docxId": 56,
+      "priority": "MEDIUM",
+      "title": "Progressive Web App (PWA) vs Native Mobile App for Indian Service Businesses",
+      "seoTitle": "PWA vs Native App for Indian Services | Recursor",
+      "metaDescription": "Compare Progressive Web Apps (PWA) vs native mobile apps for Indian service businesses—push notifications, iOS support, offline mode, and budget.",
+      "slug": "progressive-web-app-vs-native-app-indian-services",
+      "canonicalUrl": "https://recursor.in/blog/progressive-web-app-vs-native-app-indian-services",
+      "primaryKeyword": "Progressive Web App PWA vs native app India",
+      "category": "Web Development",
+      "faqCount": 2,
+      "faqs": [
+        "Can a PWA send push notifications on Android and iOS?",
+        "How much cheaper is a PWA than a native app?"
+      ],
+      "status": "published"
+    },
+    {
+      "blogId": 21,
+      "docxId": 57,
+      "priority": "MEDIUM",
+      "title": "B2B Lead-Generation Website Architecture: Conversion Rate Optimization for Indian Agencies & Manufacturers",
+      "seoTitle": "B2B Lead-Gen Website Architecture | Recursor",
+      "metaDescription": "Design high-converting B2B lead-generation websites for Indian agencies and manufacturers—trust signals, WhatsApp widgets, fast forms, and CRO.",
+      "slug": "b2b-lead-generation-website-architecture-cro-india",
+      "canonicalUrl": "https://recursor.in/blog/b2b-lead-generation-website-architecture-cro-india",
+      "primaryKeyword": "B2B lead generation website architecture CRO India",
+      "category": "Web Development",
+      "faqCount": 2,
+      "faqs": [
+        "What elements lift enquiry rates on B2B websites?",
+        "Should Indian B2B sites use WhatsApp widgets?"
+      ],
+      "status": "published"
+    },
+    {
+      "blogId": 22,
+      "docxId": 62,
+      "priority": "MEDIUM",
+      "title": "Firebase vs Custom Node.js/PostgreSQL Backend for Mobile Apps: Cost & Lock-In Guide",
+      "seoTitle": "Firebase vs Node.js PostgreSQL Backend | Recursor",
+      "metaDescription": "Compare Firebase Firestore vs custom Node.js and PostgreSQL backends for mobile apps—read/write cost scaling, relational queries, and migration lock-in.",
+      "slug": "firebase-vs-nodejs-postgresql-backend-mobile-apps",
+      "canonicalUrl": "https://recursor.in/blog/firebase-vs-nodejs-postgresql-backend-mobile-apps",
+      "primaryKeyword": "Firebase vs Node.js PostgreSQL backend mobile apps",
+      "category": "Mobile App Development",
+      "faqCount": 2,
+      "faqs": [
+        "At what scale does Firebase Firestore become expensive?",
+        "Can you migrate from Firebase to PostgreSQL later?"
+      ],
+      "status": "published"
+    },
+    {
+      "blogId": 23,
+      "docxId": 64,
+      "priority": "MEDIUM",
+      "title": "On-Demand Service & Hyperlocal Booking App Development Cost in India",
+      "seoTitle": "Hyperlocal Booking App Cost India | Recursor",
+      "metaDescription": "Indicative development cost and mandatory integrations for three-panel on-demand service and hyperlocal booking apps in India (customer, provider, admin).",
+      "slug": "on-demand-service-hyperlocal-booking-app-cost-india",
+      "canonicalUrl": "https://recursor.in/blog/on-demand-service-hyperlocal-booking-app-cost-india",
+      "primaryKeyword": "on-demand hyperlocal booking app cost India",
+      "category": "Mobile App Development",
+      "faqCount": 2,
+      "faqs": [
+        "How much does a three-panel booking app cost?",
+        "What integrations are mandatory for hyperlocal apps?"
+      ],
+      "status": "published"
+    },
+    {
+      "blogId": 24,
+      "docxId": 69,
+      "priority": "MEDIUM",
+      "title": "Securing MERN & Next.js Web Applications: OWASP Top 10, CSP Headers & RBAC Hardening",
+      "seoTitle": "Securing MERN & Next.js Web Apps | Recursor",
+      "metaDescription": "Harden MERN, React, and Next.js web applications against OWASP Top 10 risks—strict CSP headers, CSRF/XSS defense, server-side RBAC, and secrets hygiene.",
+      "slug": "securing-mern-nextjs-web-apps-owasp-csp-rbac",
+      "canonicalUrl": "https://recursor.in/blog/securing-mern-nextjs-web-apps-owasp-csp-rbac",
+      "primaryKeyword": "securing MERN Next.js OWASP CSP RBAC",
+      "category": "Cybersecurity",
+      "faqCount": 2,
+      "faqs": [
+        "What are common security flaws in Next.js/React apps?",
+        "How does RBAC stop data leaks?"
+      ],
+      "status": "published"
+    },
+    {
+      "blogId": 25,
+      "docxId": 70,
+      "priority": "MEDIUM",
+      "title": "API Security Best Practices for Fintech, Healthcare & Multi-Tenant SaaS Backends",
+      "seoTitle": "API Security Best Practices Guide | Recursor",
+      "metaDescription": "API security best practices for fintech, healthcare, and multi-tenant SaaS backends—preventing BOLA/IDOR, rate limiting, JWT hygiene, and API VAPT.",
+      "slug": "api-security-best-practices-fintech-healthcare-saas",
+      "canonicalUrl": "https://recursor.in/blog/api-security-best-practices-fintech-healthcare-saas",
+      "primaryKeyword": "API security best practices fintech healthcare SaaS",
+      "category": "Cybersecurity",
+      "faqCount": 2,
+      "faqs": [
+        "How do you prevent BOLA in SaaS APIs?",
+        "What does API VAPT cost?"
+      ],
+      "status": "published"
+    },
+    {
+      "blogId": 26,
+      "docxId": 71,
+      "priority": "MEDIUM",
+      "title": "Ransomware Recovery & Automated Cloud Backup Architecture for Indian SMEs",
+      "seoTitle": "Ransomware Recovery & Cloud Backups | Recursor",
+      "metaDescription": "Protect Indian SME ERP and business databases from ransomware using the 3-2-1 immutable cloud backup rule, restore drills, and recovery planning.",
+      "slug": "ransomware-recovery-cloud-backup-indian-smes",
+      "canonicalUrl": "https://recursor.in/blog/ransomware-recovery-cloud-backup-indian-smes",
+      "primaryKeyword": "ransomware recovery cloud backup Indian SMEs",
+      "category": "Cybersecurity",
+      "faqCount": 2,
+      "faqs": [
+        "What is the 3-2-1 immutable backup rule?",
+        "How fast can an SME recover encrypted ERP databases?"
+      ],
+      "status": "published"
+    },
+    {
+      "blogId": 27,
+      "docxId": 75,
+      "priority": "MEDIUM",
+      "title": "Docker, CI/CD Pipelines & Zero-Downtime Deployment: DevOps Setup for Growing Teams",
+      "seoTitle": "Docker & CI/CD Zero-Downtime DevOps | Recursor",
+      "metaDescription": "Right-sized DevOps setup for growing teams—Docker containers, automated GitHub Actions CI/CD pipelines, safe rollbacks, and avoiding Kubernetes overkill.",
+      "slug": "docker-cicd-zero-downtime-deployment-devops",
+      "canonicalUrl": "https://recursor.in/blog/docker-cicd-zero-downtime-deployment-devops",
+      "primaryKeyword": "Docker CI/CD zero downtime deployment DevOps",
+      "category": "Cloud & Infrastructure",
+      "faqCount": 2,
+      "faqs": [
+        "Does a 10-person startup need Kubernetes?",
+        "How do CI/CD pipelines cut bugs?"
+      ],
+      "status": "published"
+    },
+    {
+      "blogId": 28,
+      "docxId": 77,
+      "priority": "MEDIUM",
+      "title": "VPS vs Managed Cloud (AWS/GCP/Vercel): Hosting Cost & Reliability Math for Indian Web Apps",
+      "seoTitle": "VPS vs Managed Cloud Hosting India | Recursor",
+      "metaDescription": "Compare VPS vs managed cloud (AWS, GCP, Vercel) hosting cost and reliability for Indian web apps—SSL, automated backups, and scaling trade-offs.",
+      "slug": "vps-vs-managed-cloud-hosting-cost-india",
+      "canonicalUrl": "https://recursor.in/blog/vps-vs-managed-cloud-hosting-cost-india",
+      "primaryKeyword": "VPS vs managed cloud Vercel AWS hosting cost India",
+      "category": "Cloud & Infrastructure",
+      "faqCount": 2,
+      "faqs": [
+        "Is Vercel or a Mumbai VPS cheaper for a Next.js SaaS?",
+        "How do you handle SSL and automated backups?"
+      ],
+      "status": "published"
+    },
+    {
+      "blogId": 29,
+      "docxId": 81,
+      "priority": "MEDIUM",
+      "title": "Fractional CTO vs IT Consultancy vs In-House Tech Lead: Cost & ROI for Growing SMEs",
+      "seoTitle": "Fractional CTO vs IT Consultancy India | Recursor",
+      "metaDescription": "Compare fractional CTO vs IT consultancy vs full-time in-house tech lead for growing Indian SMEs—cost structure, scope, and first 30-day deliverables.",
+      "slug": "fractional-cto-vs-it-consultancy-vs-in-house-lead",
+      "canonicalUrl": "https://recursor.in/blog/fractional-cto-vs-it-consultancy-vs-in-house-lead",
+      "primaryKeyword": "fractional CTO vs IT consultancy vs tech lead",
+      "category": "IT Consultancy",
+      "faqCount": 2,
+      "faqs": [
+        "How much does a fractional CTO cost in India?",
+        "What does an IT consultant deliver in the first 30 days?"
+      ],
+      "status": "published"
+    },
+    {
+      "blogId": 30,
+      "docxId": 82,
+      "priority": "MEDIUM",
+      "title": "Build vs Buy vs Integrate: A Quantitative 3-Year Framework for Enterprise Software Decisions",
+      "seoTitle": "Build vs Buy vs Integrate Framework | Recursor",
+      "metaDescription": "A quantitative 3-year framework for deciding whether to build custom software, buy SaaS, or integrate existing business tools cleanly.",
+      "slug": "build-vs-buy-vs-integrate-3-year-framework",
+      "canonicalUrl": "https://recursor.in/blog/build-vs-buy-vs-integrate-3-year-framework",
+      "primaryKeyword": "build vs buy vs integrate 3-year software TCO",
+      "category": "IT Consultancy",
+      "faqCount": 2,
+      "faqs": [
+        "When is connecting existing SaaS tools better than building custom?",
+        "How do you calculate 3-year software TCO?"
+      ],
+      "status": "published"
+    },
+    {
+      "blogId": 31,
+      "docxId": 83,
+      "priority": "MEDIUM",
+      "title": "Software RFP Template for Indian Businesses: How to Compare Agency Quotes Apples-to-Apples",
+      "seoTitle": "Software RFP Template for India | Recursor",
+      "metaDescription": "Use a clear software RFP template for Indian businesses to compare agency quotes apples-to-apples and spot hidden exclusions inside lowball bids.",
+      "slug": "software-rfp-template-indian-businesses",
+      "canonicalUrl": "https://recursor.in/blog/software-rfp-template-indian-businesses",
+      "primaryKeyword": "software RFP template Indian businesses compare quotes",
+      "category": "IT Consultancy",
+      "faqCount": 2,
+      "faqs": [
+        "Why can two quotes for the same software differ by 3x?",
+        "What hidden items get omitted from lowball bids?"
+      ],
+      "status": "published"
+    },
+    {
+      "blogId": 32,
+      "docxId": 87,
+      "priority": "MEDIUM",
+      "title": "Logistics, Cold-Storage & Warehouse Management Software (WMS) for Indian Distributors",
+      "seoTitle": "WMS & Cold-Storage Software India | Recursor",
+      "metaDescription": "Custom logistics, cold-storage, and warehouse management software (WMS) for Indian distributors—QR/barcode dispatch, rack bins, and lot expiry tracking.",
+      "slug": "logistics-cold-storage-warehouse-management-wms-india",
+      "canonicalUrl": "https://recursor.in/blog/logistics-cold-storage-warehouse-management-wms-india",
+      "primaryKeyword": "warehouse management software WMS cold storage India",
+      "category": "Software Development",
+      "faqCount": 2,
+      "faqs": [
+        "How does barcode/QR scanning speed up warehouse dispatch?",
+        "What does custom WMS development cost?"
+      ],
+      "status": "published"
+    },
+    {
+      "blogId": 33,
+      "docxId": 91,
+      "priority": "MEDIUM",
+      "title": "Digital Tech Stack for Growing Indian SMEs (Under ₹25,000/Month): Practical Blueprint",
+      "seoTitle": "SME Digital Tech Stack Blueprint | Recursor",
+      "metaDescription": "Practical digital tech stack blueprint for growing 15-person Indian SMEs—email, CRM, accounting, website, security, and prioritizing IT spend.",
+      "slug": "digital-tech-stack-growing-indian-smes-under-25k",
+      "canonicalUrl": "https://recursor.in/blog/digital-tech-stack-growing-indian-smes-under-25k",
+      "primaryKeyword": "digital tech stack Indian SMEs under 25000 month",
+      "category": "Small Business IT Solutions",
+      "faqCount": 2,
+      "faqs": [
+        "What software does a 15-person Indian business need?",
+        "How much should an SME spend on IT?"
+      ],
+      "status": "published"
+    },
+    {
+      "blogId": 34,
+      "docxId": 93,
+      "priority": "MEDIUM",
+      "title": "Billing, Inventory & Multi-Branch POS Software for Indian Retail Chains",
+      "seoTitle": "Multi-Branch POS Software India | Recursor",
+      "metaDescription": "How cloud POS, GST billing, and multi-branch inventory software handles offline billing, inter-branch stock transfers, and central reporting.",
+      "slug": "billing-inventory-multi-branch-pos-retail-chains-india",
+      "canonicalUrl": "https://recursor.in/blog/billing-inventory-multi-branch-pos-retail-chains-india",
+      "primaryKeyword": "multi-branch POS billing inventory software India",
+      "category": "Small Business IT Solutions",
+      "faqCount": 2,
+      "faqs": [
+        "How does cloud POS handle offline billing?",
+        "Can POS sync stock across five branches?"
+      ],
+      "status": "published"
+    },
+    {
+      "blogId": 35,
+      "docxId": 95,
+      "priority": "MEDIUM",
+      "title": "AgriTech, Mandi & Crop-Health Software Solutions for Uttar Pradesh Agribusinesses",
+      "seoTitle": "AgriTech & Crop-Health Software UP | Recursor",
+      "metaDescription": "AgriTech, mandi procurement, and AI crop-health software solutions for Uttar Pradesh agribusinesses—informed by Recursor’s CropDetection case study.",
+      "slug": "agritech-mandi-crop-health-software-uttar-pradesh",
+      "canonicalUrl": "https://recursor.in/blog/agritech-mandi-crop-health-software-uttar-pradesh",
+      "primaryKeyword": "AgriTech mandi crop health software Uttar Pradesh",
+      "category": "Small Business IT Solutions",
+      "faqCount": 2,
+      "faqs": [
+        "What grants does UP Startup Policy 2026 offer AgriTech startups?",
+        "How does AI crop detection work offline?"
+      ],
+      "status": "published"
+    },
+    {
+      "blogId": 36,
+      "docxId": 96,
+      "priority": "MEDIUM",
+      "title": "Agentic AI in 2027: How Autonomous Multi-Step Workflows Are Replacing Static RPA",
+      "seoTitle": "Agentic AI vs Traditional RPA (2027) | Recursor",
+      "metaDescription": "Understand how Agentic AI multi-step workflows differ from traditional brittle RPA scripts—and which business workflows are actually ready today.",
+      "slug": "agentic-ai-2027-multi-step-workflows-vs-rpa",
+      "canonicalUrl": "https://recursor.in/blog/agentic-ai-2027-multi-step-workflows-vs-rpa",
+      "primaryKeyword": "Agentic AI 2027 autonomous workflows vs RPA",
+      "category": "IT Industry & Trends",
+      "faqCount": 2,
+      "faqs": [
+        "How is Agentic AI different from traditional RPA?",
+        "Which business workflows are ready for AI agents?"
+      ],
+      "status": "published"
+    },
+    {
+      "blogId": 37,
+      "docxId": 98,
+      "priority": "MEDIUM",
+      "title": "Global Capability Centers (GCCs) Moving to Tier-2 India: Why Lucknow & UP Are Next",
+      "seoTitle": "GCCs Moving to Tier-2 India & Lucknow | Recursor",
+      "metaDescription": "Why Global Capability Centers (GCCs) are expanding into Tier-2 India including Lucknow and UP—talent retention, costs, and official UP GCC Policy context.",
+      "slug": "gccs-moving-tier-2-india-lucknow-up",
+      "canonicalUrl": "https://recursor.in/blog/gccs-moving-tier-2-india-lucknow-up",
+      "primaryKeyword": "GCCs moving Tier-2 India Lucknow UP policy",
+      "category": "IT Industry & Trends",
+      "faqCount": 2,
+      "faqs": [
+        "What incentives does the UP GCC Policy target?",
+        "Why are global firms expanding beyond Bengaluru?"
+      ],
+      "status": "published"
+    },
+    {
+      "blogId": 38,
+      "docxId": 105,
+      "priority": "MEDIUM",
+      "title": "Hospitality, Temple-Tourism & Travel Booking Software for Varanasi, Ayodhya & Prayagraj",
+      "seoTitle": "Direct Booking Software: Varanasi & Ayodhya | Recursor",
+      "metaDescription": "Hospitality, homestay, and travel booking software for Varanasi, Ayodhya, and Prayagraj—cutting OTA commissions with direct bookings and WhatsApp sync.",
+      "slug": "hospitality-temple-tourism-booking-software-varanasi-ayodhya-prayagraj",
+      "canonicalUrl": "https://recursor.in/blog/hospitality-temple-tourism-booking-software-varanasi-ayodhya-prayagraj",
+      "primaryKeyword": "hotel direct booking software Varanasi Ayodhya Prayagraj",
+      "category": "Local IT Ecosystem",
+      "faqCount": 2,
+      "faqs": [
+        "How can hotels cut OTA commissions with direct booking portals?",
+        "Can booking engines sync with WhatsApp?"
+      ],
+      "status": "published"
+    }
+  ]
+}
