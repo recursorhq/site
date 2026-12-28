@@ -5,7 +5,7 @@ const baseServicesData = [
     slug: 'it-consultancy-lucknow',
     path: '/it-consultancy-lucknow',
     navLabel: 'IT Consultancy in Lucknow',
-    title: 'IT Consultancy in Lucknow | Recursor Technologies',
+    title: 'IT Consultancy in Lucknow | Custom Software & AI',
     description:
       'Strategic IT consultancy in Lucknow helping businesses plan software architecture, modernize legacy systems, integrate AI, and scale securely.',
     primaryKeyword: 'IT consultancy in Lucknow',
@@ -183,7 +183,7 @@ const baseServicesData = [
     slug: 'custom-software-development',
     path: '/custom-software-development',
     navLabel: 'Custom Software',
-    title: 'Custom Software Development | Recursor Technologies',
+    title: 'Custom Software Development | Full Code Ownership',
     description:
       'Custom software development tailored to your workflows—enterprise portals, healthcare systems, inventory tools, and cloud backends built in Lucknow.',
     primaryKeyword: 'Custom software development',
@@ -242,7 +242,7 @@ const baseServicesData = [
     slug: 'ai-integration',
     path: '/ai-integration',
     navLabel: 'AI Integration',
-    title: 'AI Integration Services | Recursor Technologies',
+    title: 'AI Integration Services | Private RAG & AI Agents',
     description:
       'Production AI integration services including private RAG knowledge search, document OCR, autonomous AI agents, and LLM workflows for businesses.',
     primaryKeyword: 'AI integration services',
@@ -301,7 +301,7 @@ const baseServicesData = [
     slug: 'business-automation',
     path: '/business-automation',
     navLabel: 'Business Automation',
-    title: 'Business Automation Services | Recursor Technologies',
+    title: 'Business Automation Services | API & AI Workflows',
     description:
       'Business automation services to remove manual data entry, link CRM and ERP APIs, and streamline workflows in Lucknow and globally.',
     primaryKeyword: 'Business automation services',

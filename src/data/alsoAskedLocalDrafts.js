@@ -330,9 +330,9 @@ export const alsoAskedLocalDrafts = [
     slug: 'top-it-consulting-firms-in-lucknow',
     path: '/blog/top-it-consulting-firms-in-lucknow',
     status: 'published',
-    title: 'How to Choose the Right IT Consultancy in Lucknow (2026 Guide)',
+    title: 'How to Choose an IT Consultancy in Lucknow (2026 Guide)',
     description:
-      'Looking for an IT consultancy in Lucknow? Learn how to evaluate IT consultants, compare software development services, understand project costs and choose the right technology partner.',
+      'Looking for an IT consultancy in Lucknow? Compare consulting services, software evaluation factors, cost drivers, and how to pick the right tech partner.',
     category: 'IT Strategy',
     readTime: '10 min read',
     publishedAt: '2026-12-23',

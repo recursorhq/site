@@ -3,7 +3,7 @@ export const extraServicesData = [
     slug: 'crm-development',
     path: '/services/crm-development',
     navLabel: 'CRM Development',
-    title: 'CRM Software Development Services | Recursor',
+    title: 'Custom CRM Development | Sales & Dealer Pipelines',
     description:
       'Custom CRM software development to track leads, dealer inquiries, follow-ups, and sales pipelines without per-seat SaaS bloat.',
     primaryKeyword: 'CRM software development',
@@ -59,7 +59,7 @@ export const extraServicesData = [
     slug: 'erp-development',
     path: '/services/erp-development',
     navLabel: 'ERP Development',
-    title: 'Custom ERP Software Development | Recursor',
+    title: 'Custom ERP Development | GST, HR & Inventory',
     description:
       'Custom ERP software development unifying finance, HR, inventory, and reporting in one secure platform built for growing businesses.',
     primaryKeyword: 'ERP software development',
@@ -171,7 +171,7 @@ export const extraServicesData = [
     slug: 'web-application-development',
     path: '/services/web-application-development',
     navLabel: 'Web Applications',
-    title: 'Web Application Development Services | Recursor',
+    title: 'Web Application Development | SaaS & Portals',
     description:
       'Scalable web application development using React, Next.js, Node.js, and Python—secure portals, SaaS dashboards, and real-time platforms.',
     primaryKeyword: 'Web application development',
